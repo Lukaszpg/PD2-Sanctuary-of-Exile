@@ -4044,6 +4044,49 @@ PROFANE SIGIL FORM																																																														
 Lazarus access sigil	1			100					4	sfoa,qty=1	sfod,qty=1	sfob,qty=1	sfor,qty=1				lzps																																																																																							0
 																																																																																																								0
 #### INFERNAL KILN #####																																																																																																								0
+CORRUPTED ESSENCES - OUTCOME																																																																																																								0
+Perfect Essence of Abrasion to Essence of Hysteria	1			100					4	hffd	es03,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Alacrity to Essence of Hysteria	1			100					4	hffd	es06,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Antitoxin to Essence of Hysteria	1			100					4	hffd	es09,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Battle to Essence of Hysteria	1			100					4	hffd	es12,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Electricity to Essence of Hysteria	1			100					4	hffd	es15,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Enhancement to Essence of Hysteria	1			100					4	hffd	es18,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Flames to Essence of Hysteria	1			100					4	hffd	es21,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Grounding to Essence of Hysteria	1			100					4	hffd	es24,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Haste to Essence of Hysteria	1			100					4	hffd	es27,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Ice to Essence of Hysteria	1			100					4	hffd	es30,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Insulation to Essence of Hysteria	1			100					4	hffd	es34,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Rage to Essence of Hysteria	1			100					4	hffd	es37,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Scorn to Essence of Hysteria	1			100					4	hffd	es40,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Seeking to Essence of Hysteria	1			100					4	hffd	es43,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Sorcery to Essence of Hysteria	1			100					4	hffd	es46,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Spite to Essence of Hysteria	1			100					4	hffd	es49,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Thawing to Essence of Hysteria	1			100					4	hffd	es52,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of Venom to Essence of Hysteria	1			100					4	hffd	es55,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of the Body to Essence of Hysteria	1			100					4	hffd	es58,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+Perfect Essence of the Mind to Essence of Hysteria	1			100					4	hffd	es61,qty=1	hfcr,qty=1	key,qty=1				es62,qty=1																													hffd	99																																																									0
+																																																																																																								0
+Perfect Essence of Abrasion to Essence of Insanity	1			100					3	hffd	es03,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Alacrity to Essence of Insanity	1			100					3	hffd	es06,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Antitoxin to Essence of Insanity	1			100					3	hffd	es09,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Battle to Essence of Insanity	1			100					3	hffd	es12,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Electricity to Essence of Insanity	1			100					3	hffd	es15,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Enhancement to Essence of Insanity	1			100					3	hffd	es18,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Flames to Essence of Insanity	1			100					3	hffd	es21,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Grounding to Essence of Insanity	1			100					3	hffd	es24,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Haste to Essence of Insanity	1			100					3	hffd	es27,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Ice to Essence of Insanity	1			100					3	hffd	es30,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Insulation to Essence of Insanity	1			100					3	hffd	es34,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Rage to Essence of Insanity	1			100					3	hffd	es37,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Scorn to Essence of Insanity	1			100					3	hffd	es40,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Seeking to Essence of Insanity	1			100					3	hffd	es43,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Sorcery to Essence of Insanity	1			100					3	hffd	es46,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Spite to Essence of Insanity	1			100					3	hffd	es49,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Thawing to Essence of Insanity	1			100					3	hffd	es52,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of Venom to Essence of Insanity	1			100					3	hffd	es55,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of the Body to Essence of Insanity	1			100					3	hffd	es58,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+Perfect Essence of the Mind to Essence of Insanity	1			100					3	hffd	es61,qty=1	hfcr,qty=1					es31,qty=1																													hffd	99																																																									0
+																																																																																																								0
 RE-ROLL HATE ORB TYPE - ROLL																																																																																																								0
 Hatred Orb of Equipment (25% occurence rate)	1	2		100	18	361	0		3	hffd	hor1,qty=1	hfcr,qty=25					useitem			100	corruptnum	100		0	99																					hor1,qty=1																													hfcr,qty=26																													0
 Hatred Orb of Accessories (21% occurence rate)	1	2		100	18	361	0		3	hffd	hor2,qty=1	hfcr,qty=25					useitem			100	corruptnum	100		0	99																					hor2,qty=1																													hfcr,qty=26																													0
@@ -6780,51 +6823,6 @@ Essence of Insanity	1			100	18	360	0	dru	2	"amu,rar"	"es31,qty=1"						"usetype,
 Essence of Insanity	1			100	18	360	0	nec	2	"amu,rar"	"es31,qty=1"						"usetype,rar,pre=571"			100																																																																																				0
 Essence of Insanity	1			100	18	360	0	pal	2	"amu,rar"	"es31,qty=1"						"usetype,rar,pre=565"			100																																																																																				0
 Essence of Insanity	1			100	18	360	0	sor	2	"amu,rar"	"es31,qty=1"						"usetype,rar,pre=575"			100																																																																																				0
-																																																																																																								0
-CORRUPTED ESSENCES																																																																																																								0
-ESSENCE OF INSANITY																																																																																																								0
-Perfect Essence of Abrasion to Essence of Insanity	1			100					2	es03,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Alacrity to Essence of Insanity	1			100					2	es06,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Antitoxin to Essence of Insanity	1			100					2	es09,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Battle to Essence of Insanity	1			100					2	es12,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Electricity to Essence of Insanity	1			100					2	es15,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Enhancement to Essence of Insanity	1			100					2	es18,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Flames to Essence of Insanity	1			100					2	es21,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Grounding to Essence of Insanity	1			100					2	es24,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Haste to Essence of Insanity	1			100					2	es27,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Ice to Essence of Insanity	1			100					2	es30,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Insulation to Essence of Insanity	1			100					2	es34,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Rage to Essence of Insanity	1			100					2	es37,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Scorn to Essence of Insanity	1			100					2	es40,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Seeking to Essence of Insanity	1			100					2	es43,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Sorcery to Essence of Insanity	1			100					2	es46,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Spite to Essence of Insanity	1			100					2	es49,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Thawing to Essence of Insanity	1			100					2	es52,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of Venom to Essence of Insanity	1			100					2	es55,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of the Body to Essence of Insanity	1			100					2	es58,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-Perfect Essence of the Mind to Essence of Insanity	1			100					2	es61,qty=1	wss,qty=1						es31,qty=1																																																																																							0
-																																																																																																								0
-ESSENCE OF HYSTERIA																																																																																																								0
-Perfect Essence of Abrasion to Essence of Hysteria	1			100					3	es03,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Alacrity to Essence of Hysteria	1			100					3	es06,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Antitoxin to Essence of Hysteria	1			100					3	es09,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Battle to Essence of Hysteria	1			100					3	es12,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Electricity to Essence of Hysteria	1			100					3	es15,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Enhancement to Essence of Hysteria	1			100					3	es18,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Flames to Essence of Hysteria	1			100					3	es21,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Grounding to Essence of Hysteria	1			100					3	es24,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Haste to Essence of Hysteria	1			100					3	es27,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Ice to Essence of Hysteria	1			100					3	es30,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Insulation to Essence of Hysteria	1			100					3	es34,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Rage to Essence of Hysteria	1			100					3	es37,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Scorn to Essence of Hysteria	1			100					3	es40,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Seeking to Essence of Hysteria	1			100					3	es43,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Sorcery to Essence of Hysteria	1			100					3	es46,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Spite to Essence of Hysteria	1			100					3	es49,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Thawing to Essence of Hysteria	1			100					3	es52,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of Venom to Essence of Hysteria	1			100					3	es55,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of the Body to Essence of Hysteria	1			100					3	es58,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
-Perfect Essence of the Mind to Essence of Hysteria	1			100					3	es61,qty=1	wss,qty=1	key,qty=1					es62,qty=1																																																																																							0
 																																																																																																								0
 Essence of Abrasion UPGRADE																																																																																																								0
 Essence of Abrasion -> Greater Essence of Abrasion	1			100					1	"es01,qty=48"							"es02,qty=16"																																																																																							0
