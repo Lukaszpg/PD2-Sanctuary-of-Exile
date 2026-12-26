@@ -212,7 +212,7 @@ dmg-fire/time	1			18	item_fire_damagemax_bytime																									Fire Dam
 dmg-ltng/time	1			18	item_ltng_damagemax_bytime																									Lightning Damage Max / time inc.	center period	min	max	209	0
 dmg-pois/time	1			18	item_pois_damagemax_bytime																									Poison Damage Max / time inc.	center period	min	max	210	0
 res-cold/time	1			18	item_resist_cold_bytime																									Resist Cold / time inc.	center period	min	max	211	0
-res-fire/time	1			18	item_resist_fire_bytime																									Resist Fire / time inc.	center period	min	max	212	0
+map-mon-dropclassitems	1			8	map_mon_dropclassitems																													212	0
 res-ltng/time	1			18	item_resist_ltng_bytime																									Resist Lightning / time inc	center period	min	max	213	0
 res-pois/time	1			18	item_resist_pois_bytime																									Resist Poison / time inc	center period	min	max	214	0
 abs-cold/time	1			18	item_absorb_cold_bytime																									Absorb Cold / time inc.	center period	min	max	215	0
@@ -259,7 +259,7 @@ cheap	1			1	item_reducedprices																									reduces vendor prices		mi
 rip	1			1	item_restinpeace																									slain monsters' corpses can't be used		1	1	256	0
 att-mon%	1			24	attack_vs_montype																									attack% vs. monster type	mon type	min	max	257	0
 dmg-mon%	1			24	damage_vs_montype																									damage% vs. monster type	mon type	min	max	258	0
-kill-skill	1			11	item_skillonkill																									Proc Skill on killing something	Skill #	% Chance	Level	259	0
+kill-skill	1			11	item_skillonkill			11	item_skillonkill_display																					Proc Skill on killing something	Skill #	% Chance	Level	259	0
 death-skill	1			11	item_skillondeath																									Proc Skill on getting killed	Skill #	% Chance	Level	260	0
 levelup-skill	1			11	item_skillonlevelup																									Proc Skill on level up	Skill #	% Chance	Level	261	0
 skill-rand	1			12	item_singleskill																									Bonus to random skill	Level	min Skill #	max Skill #	262	0
@@ -302,10 +302,10 @@ map-mon-extra-pois	1			1	map_mon_passive_pois_mastery																											
 map-mon-att-cast-speed	1			8	map_mon_fasterattackrate			8	map_mon_fastercastrate																									299	0
 map-mon-att-pierce	1			1	map_mon_tohit			3	map_mon_pierce																									300	0
 map-mon-ac%	1			1	map_mon_ac%																													301	0
-map-mon-abs-fire%	1			1	map_mon_absorbcold_percent																													302	0
+map-mon-abs-fire%	1			1	map_mon_absorbfire_percent																													302	0
 map-mon-abs-ltng%	1			1	map_mon_absorbmagic_percent																													303	0
 map-mon-abs-mag%	1			1	map_mon_absorblight_percent																													304	0
-map-mon-abs-cold%	1			1	map_mon_absorbfire_percent																													305	0
+map-mon-abs-cold%	1			1	map_mon_absorbcold_percent																													305	0
 map-mon-red-dmg	1			1	map_mon_normal_damage_reduction																													306	0
 map-mon-velocity%	1			1	map_mon_velocitypercent																													307	0
 map-mon-regen	1			1	map_mon_hpregen																													308	0
@@ -340,7 +340,7 @@ map-mon-phys-as-extra-fire	1			1	map_mon_phys_as_extra_fire																					
 map-mon-phys-as-extra-pois	1			1	map_mon_phys_as_extra_pois																													337	0
 map-mon-phys-as-extra-mag	1			1	map_mon_phys_as_extra_mag																													338	0
 map-glob-add-mon-doll	1			1	map_glob_add_mon_doll																													339	0
-map-glob-add-mon-succ	1			1	map_glob_add_mon_succ																													340	0
+map-glob-add-mon-hatred	1			1	map_glob_add_mon_hatred																													340	0
 map-glob-add-mon-vamp	1			1	map_glob_add_mon_vamp																													341	0
 map-glob-add-mon-cow	1			1	map_glob_add_mon_cow																													342	0
 map-glob-add-mon-horde	1			1	map_glob_add_mon_horde																													343	0
@@ -398,16 +398,16 @@ lifesteal-cap	1			1	lifedrain_percentcap																													396	0
 splash%/missinghp%	1			17	inc_splash_radius_permissinghp																													397	0
 eaglehorn-raven	1			1	eaglehorn_raven																													398	0
 map-glob-skirmish-mode	1			1	map_glob_skirmish_mode																													399	0
-hatred-orb-accessories	1			8	hatred_orb_accessories																													400	0
-hatred-orb-equipment	1			8	hatred_orb_equipment																													401	0
-hatred-orb-essences	1			8	hatred_orb_essences																													402	0
-hatred-orb-currency	1			8	hatred_orb_currency																													403	0
+hatred-orb-accessories	1			8	hatred_orb_accessories			1	map_hatred_level																									400	0
+hatred-orb-equipment	1			8	hatred_orb_equipment			1	map_hatred_level																									401	0
+hatred-orb-essences	1			8	hatred_orb_essences			1	map_hatred_level																									402	0
+hatred-orb-currency	1			8	hatred_orb_currency			1	map_hatred_level																									403	0
 map-glob-extra-boss	1			1	map_glob_extra_boss																													404	0
 map-glob-add-mon-shriek	1			1	map_glob_add_mon_shriek																													405	0
 map-force-event	1			1	map_force_event																													406	0
 uber-difficulty	1			1	uber_difficulty																													407	0
 deep-wounds	1			1	deep_wounds																													408	0
-hatred-orb-runes	1			8	hatred_orb_runes																													409	0
+hatred-orb-runes	1			8	hatred_orb_runes			1	map_hatred_level																									409	0
 map-glob-dropcorrupted	1			8	map_glob_dropcorrupted																													410	0
 curse-effectiveness	1			1	curse_effectiveness																													411	0
 map-glob-boss-dropskillers	1			1	map_glob_boss_dropskillers																													412	0
@@ -415,13 +415,13 @@ map-glob-boss-dropcorruptedunique	1			1	map_glob_boss_dropcorruptedunique							
 equipped-skill	1			22	item_skillonequip			24	item_skillonequip_display																									414	0
 mindmg/energy	1			17	item_mindamage_energy																									Min Damage per energy	(8ths)			415	0
 map-glob-boss-dropfacet	1			1	map_glob_boss_dropfacet																													416	0
-hatred-orb-fate-cards	1			8	hatred_orb_fate_cards																													417	0
+hatred-orb-fate-cards	1			8	hatred_orb_fate_cards			1	map_hatred_level																									417	0
 es-efficiency	1			1	es_efficiency																									Extra efficiency as base points to ES	(16ths)			418	0
 sorc-skill-rand-ctc	1			25																										Bonus to random skill + CTC on cast skill	Skill Bonus	CTC Chance	CTC Level	419	0
 str-and-vit	1			1	strength			1	vitality																									420	0
 block-skill	1			11	item_skillonblock																									Proc Skill on Block	Skill #	% Chance	Level	421	0
 map-glob-sundermonsters	1			1	map_glob_sundermonsters																													422	0
-crit-skill	1			11	item_skilloncrit																									Proc Skill on Crit	Skill #	% Chance	Level	423	0
+crit-skill	1			11	item_skilloncrit																									Proc Skill on Crit with a cooldown	Skill #	Internal Cooldown in frames	Level	423	0
 pierce-skill	1			11	item_skillonpierce																									Proc Skill on Pierce	Skill #	% Chance	Level	424	0
 dummydesecraterownum1	1																																	999	0
 dummydesecraterownum2	1																																	1090	0
@@ -444,9 +444,17 @@ deadly-strike-multiplier	1			1	item_ds_multiplier																													44
 crit-strike-chance	1			1	item_crit_chance																													443	0
 map-glob-dropbonus	1			8	map_glob_dropbonus																													444	0
 map-glob-dropethereal	1			8	map_glob_dropethereal																													445	0
-treacherous	1			1	treacherous																													272	0
-map-mon-att	1			1	map_mon_att																													300	0
-map-glob-bossdropstreasure	1			8	map_glob_bossdropstreasure																													444	0
+treacherous	1			1	treacherous																													446	0
+map-mon-att	1			1	map_mon_att																													447	0
+map-glob-bossdropstreasure	1			8	map_glob_bossdropstreasure																													448	0
+phasing	1			8	phasing			24	state	phasing	1	1																						449	0
+zon-ear-drops	1			8	map_glob_monsterrarity			8	zon_ear_drops																									450	0
+sin-ear-drops	1			8	map_glob_monsterrarity			8	sin_ear_drops																									451	0
+barb-ear-drops	1			8	map_glob_monsterrarity			8	barb_ear_drops																									452	0
+druid-ear-drops	1			8	map_glob_monsterrarity			8	map_mon_dropclassitems																									453	0
+necro-ear-drops	1			8	map_glob_monsterrarity			8	necro_ear_drops																									454	0
+paladin-ear-drops	1			8	map_glob_monsterrarity			8	paladin_ear_drops																									455	0
+sorc-ear-drops	1			8	map_glob_monsterrarity			8	sorc_ear_drops																									456	0
 pierce-mag	1			1	passive_mag_pierce																									Negates % of Enemy Magic Resistance		min	max	360	0
 all-ele-pierce	1			1	passive_fire_pierce			1	passive_cold_pierce			1	passive_ltng_pierce			1	passive_pois_pierce																		0
 all-ele-mastery	1			1	passive_fire_mastery			3	passive_cold_mastery			3	passive_ltng_mastery			3	passive_pois_mastery																		0
@@ -502,4 +510,83 @@ map-hatred	1			1	map_hatred_level																														0
 aura-hidden	1			22	item_aura																													125	0
 ascendancy-scaling	1			1	ascendancy_scaling																														0
 max-traps	1			1	max_traps																														0
-map-mon-hatred-mods	1			1	map_mon_fasterattackrate			3	map_mon_fastercastrate			3	map_mon_ed%			3	map_mon_fastergethitrate																	307	0
+map-mon-hatred-mods	1			1	map_mon_fasterattackrate			3	map_mon_fastercastrate			3	map_mon_ed%																					307	0
+skill-buff-duration	1			1	buff_effect			3	skill_duration																										0
+max-frenzy-charge	1			1	max_frenzy_charge																														0
+max-power-charge	1			1	max_power_charge																														0
+max-power-charge-asc-scaling	1			1	max_power_charge			1	ascendancy_scaling																										0
+max-rage	1			1	max_rage																														0
+map-mon-hatred-mods-2	1			1	map_mon_absorbfire_percent			3	map_mon_absorbmagic_percent			3	map_mon_absorblight_percent			3	map_mon_absorbcold_percent																	307	0
+res-phys-max-absorb%	1			1	item_absorbphys_percent			3	item_maxphysresist																										0
+magic-jewel-effect	1			1	item_magic_jewel_effect																														0
+jewel-limit	1			24	item_jewel_limit																														0
+max-spirit	1			1	max_spirit																														0
+max-spirit-%	1			1	item_max_spirit_percent																														0
+spirit-efficiency	1			1	item_spirit_efficiency																														0
+static-modifier-display-jewel	1			24	static_modifier_display_jewel																														0
+voices-slots	1			1	item_voices_slots																														0
+projectile-att-dmg	1			1	projectile_attack_dmg																														0
+melee-attack-dmg	1			1	melee_attack_dmg																														0
+dot-increase	1			1	dot_increase																														0
+pathfinder-extra-wither	1			1	pathfinder_extra_wither																														0
+asc-tier-path-wither	1			1	ascendancy_tier			3	pathfinder_extra_wither																										0
+poison-faster	1			1	item_poison_faster																														0
+grand-spectrum	1			1	grand_spectrum																														0
+grand-spectrum-life	1			1	grand_spectrum_life																														0
+grand-spectrum-mana	1			1	grand_spectrum_mana																														0
+grand-spectrum-spirit	1			1	grand_spectrum_spirit																														0
+kill-skill-hidden	1			11	item_skillonkill																														0
+open-wounds-stacks	1			1	item_open_wounds_stacks																														0
+faster-open-wounds	1			1	faster_open_wounds																														0
+explode-phys	1			26	explode_on_kill_phys																									Proc explosion on killing something	Radius	% Chance	Life damage %		0
+explode-fire	1			26	explode_on_kill_fire																									Proc explosion on killing something	Radius	% Chance	Life damage %		0
+explode-cold	1			26	explode_on_kill_cold																									Proc explosion on killing something	Radius	% Chance	Life damage %		0
+explode-ltng	1			26	explode_on_kill_ltng																									Proc explosion on killing something	Radius	% Chance	Life damage %		0
+explode-mag	1			26	explode_on_kill_mag																									Proc explosion on killing something	Radius	% Chance	Life damage %		0
+no-spirit	1			1	no_spirit																														0
+aura-exclusive	1			24	item_aura_exclusive																									If this is on char/merc stat list, other auras are disabled	ID of whitelisted aura				0
+phys-taken-as-fire	1			1	item_physical_taken_as_fire																														0
+phys-taken-as-cold	1			1	item_physical_taken_as_cold																														0
+phys-taken-as-ltng	1			1	item_physical_taken_as_lightning																														0
+phys-taken-as-mag	1			1	item_physical_taken_as_magic																														0
+fire-taken-as-phys	1			1	item_fire_taken_as_physical																														0
+fire-taken-as-cold	1			1	item_fire_taken_as_cold																														0
+fire-taken-as-ltng	1			1	item_fire_taken_as_lightning																														0
+fire-taken-as-mag	1			1	item_fire_taken_as_magic																														0
+cold-taken-as-phys	1			1	item_cold_taken_as_physical																														0
+cold-taken-as-fire	1			1	item_cold_taken_as_fire																														0
+cold-taken-as-ltng	1			1	item_cold_taken_as_lightning																														0
+cold-taken-as-mag	1			1	item_cold_taken_as_magic																														0
+ltng-taken-as-phys	1			1	item_lightning_taken_as_physical																														0
+ltng-taken-as-fire	1			1	item_lightning_taken_as_fire																														0
+ltng-taken-as-cold	1			1	item_lightning_taken_as_cold																														0
+ltng-taken-as-mag	1			1	item_lightning_taken_as_magic																														0
+mag-taken-as-phys	1			1	item_magic_taken_as_physical																														0
+mag-taken-as-fire	1			1	item_magic_taken_as_fire																														0
+mag-taken-as-cold	1			1	item_magic_taken_as_cold																														0
+mag-taken-as-ltng	1			1	item_magic_taken_as_lightning																														0
+twice-corrupted	1			1	twice_corrupted																														0
+charge-duration	1			1	charge_duration																														0
+random-pool	1			27	item_aura																									The func doesn't matter; check modifierpools.txt file					0
+no-reroll	1			1	no_reroll																														0
+no-in-parent-tooltip-display	1			1	no_in_parent_tooltip_display																														0
+add-xp-per-socket	1			17	item_addexperience_per_filled_socket																														0
+map-mon-pdr%	1			1	map_mon_damageresist																														0
+map-mon-hatred-pdr-psn	1			1	map_mon_damageresist			3	map_mon_poisonlength																										0
+map-mon-pois-length	1			1	map_mon_poisonlength																														0
+skill-quality	1			22	item_skill_quality																									Skill-specific quality (test only)	Skill ID	Quality min	Quality max		0
+global-skill-quality	1			1	item_global_skill_quality																									Global quality (test only)		Quality min	Quality max		0
+projectile-crit-chance	1			1	item_projectile_crit_chance																									Projectile Attack Critical Strike Chance		Min %	Max %		0
+melee-crit-chance	1			1	item_melee_crit_chance																									Melee Attack Critical Strike Chance		Min %	Max %		0
+spell-crit-chance	1			1	item_spell_crit_chance																									Spell Critical Strike Chance		Min %	Max %		0
+additional-crit-chance	1			1	item_additional_crit_chance																									to Base Critical Strike Chance		Min %	Max %		0
+summon-additional-crit-chance	1			1	item_summon_additional_crit_chance																									to Summon Base Critical Strike Chance		Min %	Max %		0
+summon-crit-chance	1			1	item_summon_crit_chance																									Summon Increased Critical Strike Chance		Min %	Max %		0
+projectile-crit-multiplier	1			1	item_projectile_crit_multiplier																									Projectile Attack Critical Strike Multiplier		Min %	Max %		0
+melee-crit-multiplier	1			1	item_melee_crit_multiplier																									Melee Attack Critical Strike Multiplier		Min %	Max %		0
+spell-crit-multiplier	1			1	item_spell_crit_multiplier																									Spell Critical Strike Multiplier		Min %	Max %		0
+summon-crit-multiplier	1			1	item_summon_crit_multiplier																									Summon Critical Strike Multiplier		Min %	Max %		0
+max-consumed-souls	1			1	item_max_consumed_souls																														0
+trigger-cd-recovery	1			1	item_trigger_cooldown_recovery																														0
+annointed	1			1	item_annointed																														0
+map-infernal	1			1	map_infernal																														0

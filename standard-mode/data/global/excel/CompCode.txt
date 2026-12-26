@@ -144,3 +144,28 @@ longstaff	lst
 greatsword	gsd
 yewwand	ywn
 bonewand	bwn
+D1 roster variant v00	v00
+D1 roster variant v01	v01
+D1 roster variant v02	v02
+D1 roster variant v03	v03
+D1 roster variant v04	v04
+D1 roster variant v05	v05
+D1 roster variant v06	v06
+D1 roster variant v07	v07
+D1 roster variant v08	v08
+D1 roster variant v09	v09
+Hatred Herald v1	bk1
+Hatred Herald v2	bk2
+Hatred Herald v3	bk3
+Hatred Herald v4	bk4
+Hatred Herald v5	bk5
+Hatred Herald v6	bk6
+Hatred Herald v8	bk8
+Hatred Herald v9	bk9
+Hatred Herald sw v1	bks
+Hatred Herald sw v2	grd
+Hatred Herald sw v3	dks
+Hatred Herald sw v4	lgs
+Hatred Herald sh v1	bkd
+Hatred Herald sh v2	bkr
+Hatred Herald sh v3	bsh

@@ -91,27 +91,27 @@ Mythic or Charms			1					0	mjw	1	cm4	1																				0
 Runes 1			1						r01s	3	r02s	2																				0
 Runes 2			1						r03s	3	r04s	2	Runes 1	2																		0
 Runes 3			1						r05s	3	r06s	2	Runes 2	3																		0
-Runes 4			1						r07s	3	r08s	2	Runes 3	4																		0
-Runes 5			1						r09s	3	r10s	2	Runes 4	4																		0
-Runes 6			1						r11s	3	r12s	2	Runes 5	6																		0
-Runes 7			1						r13s	3	r14s	2	Runes 6	8																		0
-Runes 8			1						r15s	3	r16s	2	Runes 7	18																		0
-Runes 9			1						r17s	3	r18s	2	Runes 8	36																		0
-Runes 10			1						r19s	3	r20s	2	Runes 9	72																		0
-Runes 11			1						r21s	3	r22s	2	Runes 10	144																		0
-Runes 12			1						r23s	3	r24s	2	Runes 11	212																		0
-Runes 13			1						r25s	3	r26s	2	Runes 12	151																		0
-Runes 14			1						r27s	3	r28s	2	Runes 13	302																		0
-Runes 15			1						r29s	3	r30s	2	Runes 14	588																		0
-Runes 16			1						r31s	3	r32s	2	Runes 15	790																		0
-Runes 17			1						r33s	1	Runes 16	1034																				0
-Runes 12 equiv			1						r23s	3	r24s	2	Runes 11	212																		0
-Runes 13 equiv			1						r25s	3	r26s	2	Runes 12 equiv	302																		0
-Runes 14 equiv			1						r27s	3	r28s	2	Runes 13 equiv	434																		0
-Runes 15 equiv			1						r29s	3	r30s	2	Runes 14 equiv	588																		0
-Runes 16 equiv			1						r31s	3	r32s	2	Runes 15 equiv	790																		0
-Runes 17 equiv			1						r33s	1	Runes 16 equiv	1034																				0
-T3 Map Drop Infernal			1			10000			tm1i	1	tm2i	1	tm3i	1	tm4i	1	tm5i	1	tm6i	1	tm7i	1	tm8i	1	tm9i	1						0
+Runes 4			1						r07s	3	r08s	2	Runes 3	5																		0
+Runes 5			1						r09s	3	r10s	2	Runes 4	7																		0
+Runes 6			1						r11s	3	r12s	2	Runes 5	9																		0
+Runes 7			1						r13s	3	r14s	2	Runes 6	11																		0
+Runes 8			1						r15s	3	r16s	2	Runes 7	22																		0
+Runes 9			1						r17s	3	r18s	2	Runes 8	45																		0
+Runes 10			1						r19s	3	r20s	2	Runes 9	90																		0
+Runes 11			1						r21s	3	r22s	2	Runes 10	180																		0
+Runes 12			1						r23s	3	r24s	2	Runes 11	266																		0
+Runes 13			1						r25s	3	r26s	2	Runes 12	379																		0
+Runes 14			1						r27s	3	r28s	2	Runes 13	542																		0
+Runes 15			1						r29s	3	r30s	2	Runes 14	735																		0
+Runes 16			1						r31s	3	r32s	2	Runes 15	989																		0
+Runes 17			1						r33s	1	Runes 16	1292																				0
+Runes 12 equiv			1						r23s	3	r24s	2	Runes 11	266																		0
+Runes 13 equiv			1						r25s	3	r26s	2	Runes 12 equiv	379																		0
+Runes 14 equiv			1						r27s	3	r28s	2	Runes 13 equiv	542																		0
+Runes 15 equiv			1						r29s	3	r30s	2	Runes 14 equiv	735																		0
+Runes 16 equiv			1						r31s	3	r32s	2	Runes 15 equiv	989																		0
+Runes 17 equiv			1						r33s	1	Runes 16 equiv	1292																				0
+T3 Map Drop Infernal			1			10000			im01	1	im02	1	im03	1	im04	1	im05	1	im06	1	im07	1	im08	1	im09	1						0
 Map Tier 1			1			10000			t23	1	t15	1	t12	1	t26	1	t25	1	t22	1	t36	1	t17	1								0
 Map Tier 2			1			10000			t34	1	t31	1	t24	1	t11	1	t33	1	t13	1	t27	1	t28	1								0
 Map Tier 3			1			10000			t3a	2	t38	2	t39	2	t37	2	t14	2	t21	2	t32	2	t16	2	t35	2						0
@@ -1742,26 +1742,26 @@ REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
+Hatred Runes 1			1						r01s	3	r02s	2																				0
+Hatred Runes 2			1						r03s	3	r04s	2	Hatred Runes 1	2																		0
+Hatred Runes 3			1						r05s	3	r06s	2	Hatred Runes 2	4																		0
+Hatred Runes 4			1						r07s	3	r08s	2	Hatred Runes 3	5																		0
+Hatred Runes 5			1						r09s	3	r10s	2	Hatred Runes 4	6																		0
+Hatred Runes 6			1						r11s	3	r12s	2	Hatred Runes 5	11																		0
+Hatred Runes 7			1						r13s	3	r14s	2	Hatred Runes 6	22																		0
+Hatred Runes 8			1						r15s	3	r16s	2	Hatred Runes 7	45																		0
+Hatred Runes 9			1						r17s	3	r18s	2	Hatred Runes 8	90																		0
+Hatred Runes 10			1						r19s	3	r20s	2	Hatred Runes 9	180																		0
+Hatred Runes 11			1						r21s	3	r22s	2	Hatred Runes 10	360																		0
+Hatred Runes 12			1						r23s	3	r24s	2	Hatred Runes 11	533																		0
+Hatred Runes 13			1						r25s	3	r26s	2	Hatred Runes 12	759																		0
+Hatred Runes 14			1						r27s	3	r28s	2	Hatred Runes 13	1085																		0
+Hatred Runes 15			1						r29s	3	r30s	2	Hatred Runes 14	1470																		0
+Hatred Runes 16			1						r31s	3	r32s	2	Hatred Runes 15	1978																		0
+Hatred Runes 17			1						r33s	1	Hatred Runes 16	2585																				0
 Larzuk Puzzlebox N				0																												0
-Larzuk Puzzlebox NM				4000	10																											0
-Larzuk Puzzlebox H				2000	10																											0
+Larzuk Puzzlebox NM				2000	10																											0
+Larzuk Puzzlebox H				1000	10																											0
 Orb of Extraction N				0																												0
 Orb of Extraction NM				3000	10																											0
 Orb of Extraction H				1000	10																											0
@@ -1800,7 +1800,7 @@ T4MidMapBoss		90	6	970	960	990	1024	0	Act 5 (H) Equip C	800	Jewelry C	100	Runes 
 T4FinalMapBoss		90	6	980	960	990	1024	0	Act 5 (H) Equip C	800	Jewelry C	100	Runes 17 equiv	30	wss	25	T3 Map Drop No Infernal No T4	10	T2 Map Drop	10	Fate Card T4 Map	26	unpj	7								0
 LucionChestLow		90	6	800	900	990	1024	0	Act 5 (H) Equip C	200	Act 5 (H) Good	100	Runes 15 equiv	30	wss	25	Fate Card T2 Map	15	Hatred Orbs T2 Map	15												0
 LucionChestHigh		90	6	960	970	990	1024	0	Act 5 (H) Equip C	800	Jewelry C	100	Runes 17 equiv	30	New orbs T3	8	Mythic or Charms	12	Fate Card T3 Map	20	Hatred Orbs T3 Map	20	unpj	4								0
-Demonic Cube N				3000	10																											0
+Demonic Cube N				0	0																											0
 Demonic Cube NM				2000	10																											0
 Demonic Cube H				1000	10																											0
 Corrupted Zone T1 Maps				150	1																											0
@@ -1809,7 +1809,7 @@ ShadowOfMendeln		90	6	970	980	990	1024	0	Act 5 (H) Equip C	787	Act 5 (H) Good	45
 Hatred Orb Accessories			1						rin	2	amu	2	jew	3	cm4	1	cm3	2	cm2	2	cm1	2	mjw	1								0
 Hatred Orb Equipment			1						Act 5 (H) Weap C	1	Act 5 (H) Armo C	1																				0
 Hatred Orb Essences			1						Perfect Tier Essences	15	Greater Tier Essences	35	Base Tier Essences	50																		0
-Hatred Orb Currency			1						etor	1	csor	200	ooal	259	Chisels	270	Scarabs	270														0
-Hatred Orb Runes			1						Runes 17 equiv	1																						0
+Hatred Orb Currency			1						etor	1	imrn	25	lbox	50	csor	200	ooal	259	Chisels	270	Scarabs	270										0
+Hatred Orb Runes			1						Hatred Runes 17	1																						0
 Unused Mapstat			1						wss	1																						0
 Hatred Orb Fate Cards			1						Fate Card Tier 0	1	Fate Card Tier 1	6	Fate Card Tier 2	14	Fate Card Tier 3	22	Fate Card Tier 4	26	Fate Card Tier 5	31												0

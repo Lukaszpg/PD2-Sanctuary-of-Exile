@@ -38,7 +38,7 @@ of Anthrax		100	1	1	33		25				2	305	pois-min		600	600	pois-max		750	750	pois-len
 Medium		100	1	1	1		1				1	306	move1		-5	-5											armo	weap													0
 Heavy		100	1	1	1		1				1	307	move1		-10	-10											armo	weap													0
 Splashing		100	1	1	1		1				1	308	splash	358	100	1											armo	weap													0
-Piercing		100	1	1	1		1				1	309	splash	358	100	1	deadly		20	20							armo	weap													0
+Piercing		100	0	1	1		1				1	309	splash	358	100	1	deadly		20	20							armo	weap													0
 Stabbing		100	1	1	1		1				1	310	pierce-phys		5	5											armo	weap													0
 Staff Tier 1		100	1	1	1		1				1	312	cast2		10	10	splash	358	100	1							armo	weap													0
 Staff Tier 2		100	1	1	1		1				1	313	cast2		30	30	splash	358	100	1							armo	weap													0
@@ -63,10 +63,38 @@ Drake's		100	1	1	34		26				2	329	mana		31	40	mana%		6	6							tors														
 Dragon's		100	1	1	45		37				1	329	mana		41	60	mana%		8	8							tors														0
 Wyrm's		100	1	1	56		48				2	330	mana		61	80	mana%		10	10							tors														0
 Great Wyrm's		100	1	1	67		59				1	330	mana		81	100	mana%		12	12							tors														0
-Infernal Map		100	1	1	1		1				1	334	map-glob-add-monsters	1404	1360	1360											t5m														0
+Infernal Map		100	1	1	1		1				1	334	map-glob-add-monsters	1404	1360	1360	map-glob-arealevel		1	1	map-infernal		1	1			t3m														0
 Abyss t1 lesser		100	1	1	1		1				4	331	map-glob-add-monsters	1403	1361	1361											t1m														0
 Abyss t1 greater		100	1	1	1		1				1	331	map-glob-add-monsters	1402	1364	1364											t1m														0
 Abyss t2 lesser		100	1	1	1		1				4	332	map-glob-add-monsters	1403	1362	1362											t2m														0
 Abyss t2 greater		100	1	1	1		1				1	332	map-glob-add-monsters	1402	1365	1365											t2m														0
 Abyss t3 lesser		100	1	1	1		1				4	333	map-glob-add-monsters	1403	1363	1363											t3m														0
 Abyss t3 greater		100	1	1	1		1				1	333	map-glob-add-monsters	1402	1366	1366											t3m														0
+Iron Ring		100	1	1	1		1				1	335	dmg-min		1	2	dmg-max		3	4							ring														0
+Lazuli Ring		100	1	1	1		1				1	336	mana		20	25											ring														0
+Ruby Ring		100	1	1	1		1				1	337	res-fire		16	20											ring														0
+Sapphire Ring		100	1	1	1		1				1	338	res-cold		16	20											ring														0
+Topaz Ring		100	1	1	1		1				1	339	res-ltng		16	20											ring														0
+Amethyst Ring		100	1	1	1		1				1	340	res-pois		16	20											ring														0
+Pearl Ring		100	1	1	1		1				1	341	cast3		3	5											ring														0
+Prismatic Ring		100	1	1	1		1				1	342	res-all		8	10											ring														0
+Gold Ring		100	1	1	1		1				1	343	gold%		15	20	mag%		5	10							ring														0
+Unset Ring		100	1	1	1		1				1	344	sock		1	1											rins														0
+Two-Stone Ring		100	1	1	1		1				1	345	res-fire		10	15	res-cold		10	15							ring														0
+Two-Stone Ring		100	1	1	1		1				1	346	res-fire		10	15	res-ltng		10	15							ring														0
+Two-Stone Ring		100	1	1	1		1				1	347	res-ltng		10	15	res-cold		10	15							ring														0
+Bloodstone Ring		100	1	1	1		1				1	348	hp		10	20											ring														0
+Emerald Ring		100	1	1	1		1				1	349	att		30	50											ring														0
+Gold Amulet		100	1	1	1		1				1	350	gold%		20	25	mag%		10	15							amul														0
+Crimson Amulet		100	1	1	1		1				1	351	regen		5	10											amul														0
+Azure Amulet		100	1	1	1		1				1	352	regen-mana		20	30											amul														0
+Amber Amulet		100	1	1	1		1				1	353	str		10	15											amul														0
+Jade Amulet		100	1	1	1		1				1	354	dex		10	15											amul														0
+Bloodstone Amulet		100	1	1	1		1				1	355	hp		15	25											amul														0
+Stellar Amulet		100	1	1	1		1				1	356	all-stats		5	8											amul														0
+Pearlescent Amulet		100	1	1	1		1				1	357	res-all		12	16											amul														0
+Lapis Amulet		100	1	1	1		1				1	358	enr		10	15											amul														0
+Solar Amulet		100	1	1	1		1				1	359	max-spirit		10	15											amul														0
+Piercing	Normal daggers	100	1	1	1		1				1	360	splash	358	100	1	crit-strike-chance		30	30							weap														0
+Piercing	Exceptional daggers	100	1	1	1		1				1	361	splash	358	100	1	crit-strike-chance		40	40							weap														0
+Piercing	Elite daggers	100	1	1	1		1				1	362	splash	358	100	1	crit-strike-chance		50	50							weap														0

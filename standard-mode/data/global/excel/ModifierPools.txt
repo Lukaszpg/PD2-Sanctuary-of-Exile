@@ -1,0 +1,174 @@
+*Pool Name	Pool	Modifier	*Modifier Name	Weight	prop1	par1	min1	max1	prop2	par2	min2	max2	prop3	par3	min3	max3	prop4	par4	min4	max4	prop5	par5	min5	max5	prop6	par6	min6	max6	prop7	par7	min7	max7	*eol
+Terrors Eye	1	1	Holy Shock 1: +25% Lightning Mastery	100	aura-hidden	766	1	1	static-modifier-display	2085	1	1																					0
+Terrors Eye	1	2	Holy Shock 2: -15% Enemy Lightning Resistance	100	aura-hidden	767	1	1	static-modifier-display	2086	1	1																					0
+Terrors Eye	1	3	Holy Shock 3: Adds 1-1500 Lightning Damage	100	aura-hidden	768	1	1	static-modifier-display	2087	1	1																					0
+Terrors Eye	1	4	Holy Shock 4: Gain 10% of Fire and Cold Masteries as Lightning Mastery	100	aura-hidden	769	1	1	static-modifier-display	2088	1	1																					0
+Terrors Eye	1	5	Holy Fire 1: +25% Fire Mastery	100	aura-hidden	770	1	1	static-modifier-display	2089	1	1																					0
+Terrors Eye	1	6	Holy Fire 2: -15% Enemy Fire Resistance	100	aura-hidden	771	1	1	static-modifier-display	2090	1	1																					0
+Terrors Eye	1	7	Holy Fire 3: Adds 300-500 Fire Damage	100	aura-hidden	772	1	1	static-modifier-display	2091	1	1																					0
+Terrors Eye	1	8	Holy Fire 4: Gain 10% of Cold and Lightning Masteries as Fire Mastery	100	aura-hidden	773	1	1	static-modifier-display	2092	1	1																					0
+Terrors Eye	1	9	Holy Freeze 1: +25% Cold Mastery	100	aura-hidden	774	1	1	static-modifier-display	2093	1	1																					0
+Terrors Eye	1	10	Holy Freeze 2: -15% Enemy Cold Resistance	100	aura-hidden	775	1	1	static-modifier-display	2094	1	1																					0
+Terrors Eye	1	11	Holy Freeze 3: Adds 300-500 Cold Damage	100	aura-hidden	776	1	1	static-modifier-display	2095	1	1																					0
+Terrors Eye	1	12	Holy Freeze 4: Gain 10% of Fire and Lightning Masteries as Cold Mastery	100	aura-hidden	777	1	1	static-modifier-display	2096	1	1																					0
+Terrors Eye	1	13	Blessed Aim 1: +10% Melee Attack Damage Multiplier	100	aura-hidden	778	1	1	static-modifier-display	2097	1	1																					0
+Terrors Eye	1	14	Blessed Aim 2: 30% Increased Attack Speed	100	aura-hidden	779	1	1	static-modifier-display	2098	1	1																					0
+Terrors Eye	1	15	Blessed Aim 3: +20% Melee Splash Radius	100	aura-hidden	780	1	1	static-modifier-display	2099	1	1																					0
+Terrors Eye	1	16	Blessed Aim 4: +25% Critical Strike Damage Multiplier	100	aura-hidden	781	1	1	static-modifier-display	2100	1	1																					0
+Terrors Eye	1	17	Might 1: +100% Increased Melee Critical Strike Chance	100	aura-hidden	782	1	1	static-modifier-display	2101	1	1																					0
+Terrors Eye	1	18	Might 2: +50% Crushing Blow	100	aura-hidden	783	1	1	static-modifier-display	2102	1	1																					0
+Terrors Eye	1	19	Might 3: -5% Enemy Physical Resistance	100	aura-hidden	784	1	1	static-modifier-display	2103	1	1																					0
+Terrors Eye	1	20	Might 4: +1 to Attack Strikes	100	aura-hidden	785	1	1	static-modifier-display	2104	1	1																					0
+Terrors Eye	1	21	Prayer 1: You have life regeneration equal to 10% of your Maximum Life	100	aura-hidden	786	1	1	static-modifier-display	2105	1	1																					0
+Terrors Eye	1	22	Prayer 2: +1 to Life after enemy hit	100	aura-hidden	787	1	1	static-modifier-display	2106	1	1																					0
+Terrors Eye	1	23	Prayer 3: +1 to Maximum Life per 10 Vitality	100	aura-hidden	788	1	1	static-modifier-display	2107	1	1																					0
+Terrors Eye	1	24	Prayer 4: +1% Maximum Life per 20 Vitality	100	aura-hidden	789	1	1	static-modifier-display	2108	1	1																					0
+Terrors Eye	1	25	Resist Fire 1: 10% Fire Absorb	100	aura-hidden	790	1	1	static-modifier-display	2109	1	1																					0
+Terrors Eye	1	26	Resist Fire 2: 15% of Cold and Lightning Damage taken as Fire Damage	100	aura-hidden	791	1	1	static-modifier-display	2110	1	1																					0
+Terrors Eye	1	27	Resist Fire 3: 10% of Physical Damage taken as Fire Damage	100	aura-hidden	792	1	1	static-modifier-display	2111	1	1																					0
+Terrors Eye	1	28	Resist Fire 4: +4% to Maximum Fire Resistance	100	aura-hidden	793	1	1	static-modifier-display	2112	1	1																					0
+Terrors Eye	1	29	Resist Cold 1: 10% Cold Absorb	100	aura-hidden	794	1	1	static-modifier-display	2113	1	1																					0
+Terrors Eye	1	30	Resist Cold 2: 15% of Fire and Lightning Damage taken as Cold Damage	100	aura-hidden	795	1	1	static-modifier-display	2114	1	1																					0
+Terrors Eye	1	31	Resist Cold 3: 10% of Physical Damage taken as Cold Damage	100	aura-hidden	796	1	1	static-modifier-display	2115	1	1																					0
+Terrors Eye	1	32	Resist Cold 4: +4% to Maximum Cold Resistance	100	aura-hidden	797	1	1	static-modifier-display	2116	1	1																					0
+Terrors Eye	1	33	Resist Lightning 1: 10% Lightning Absorb	100	aura-hidden	798	1	1	static-modifier-display	2117	1	1																					0
+Terrors Eye	1	34	Resist Lightning 2: 15% of Fire and Cold Damage taken as Lightning Damage	100	aura-hidden	799	1	1	static-modifier-display	2118	1	1																					0
+Terrors Eye	1	35	Resist Lightning 3: 10% of Physical Damage taken as Lightning Damage	100	aura-hidden	800	1	1	static-modifier-display	2119	1	1																					0
+Terrors Eye	1	36	Resist Lightning 4: +4% to Maximum Lightning Resistance	100	aura-hidden	801	1	1	static-modifier-display	2120	1	1																					0
+Terrors Eye	1	37	Thorns 1: +1 to Open Wounds stacks	100	aura-hidden	802	1	1	static-modifier-display	2121	1	1																					0
+Terrors Eye	1	38	Thorns 2: Open Wounds deals damage 10% faster	100	aura-hidden	803	1	1	static-modifier-display	2122	1	1																					0
+Terrors Eye	1	39	Thorns 3: +500 Open Wounds Damage per Second	100	aura-hidden	804	1	1	static-modifier-display	2123	1	1																					0
+Terrors Eye	1	40	Thorns 4: 5% of Physical Damage taken as Fire, Cold and Lightning Damage	100	aura-hidden	805	1	1	static-modifier-display	2124	1	1																					0
+Terrors Eye	1	41	Defiance 1: Physical Damage reduced by 10%	100	aura-hidden	806	1	1	static-modifier-display	2125	1	1																					0
+Terrors Eye	1	42	Defiance 2: +200 to Defense / +150 Defense vs Missiles	100	aura-hidden	807	1	1	static-modifier-display	2126	1	1																					0
+Terrors Eye	1	43	Defiance 3: +40% Increased Chance of Blocking	100	aura-hidden	808	1	1	static-modifier-display	2127	1	1																					0
+Terrors Eye	1	44	Defiance 4: +30% Faster Hit Recovery	100	aura-hidden	809	1	1	static-modifier-display	2128	1	1																					0
+Terrors Eye	1	45	Concentration 1: +10% Projectile Attack Damage Multiplier	100	aura-hidden	810	1	1	static-modifier-display	2129	1	1																					0
+Terrors Eye	1	46	Concentration 2: +75% Increased Projectile Attack Critical Strike Chance	100	aura-hidden	811	1	1	static-modifier-display	2130	1	1																					0
+Terrors Eye	1	47	Concentration 3: -5% Enemy Physical Resistance	100	aura-hidden	812	1	1	static-modifier-display	2131	1	1																					0
+Terrors Eye	1	48	Concentration 4: +1 to Attack Projectiles	100	aura-hidden	813	1	1	static-modifier-display	2132	1	1																					0
+Terrors Eye	1	49	Vigor 1: +30% Faster Cast Rate	100	aura-hidden	814	1	1	static-modifier-display	2133	1	1																					0
+Terrors Eye	1	50	Vigor 2: +20% Aura Effect	100	aura-hidden	815	1	1	static-modifier-display	2134	1	1																					0
+Terrors Eye	1	51	Vigor 3: +40% Increased Attack Speed	100	aura-hidden	816	1	1	static-modifier-display	2135	1	1																					0
+Terrors Eye	1	52	Vigor 4: +10% to Skill Frequency	100	aura-hidden	817	1	1	static-modifier-display	2136	1	1																					0
+Terrors Eye	1	53	Sanctuary 1: -10% to Enemy Magic Resistance	100	aura-hidden	818	1	1	static-modifier-display	2137	1	1																					0
+Terrors Eye	1	54	Sanctuary 2: +200-400 Magic Damage	100	aura-hidden	819	1	1	static-modifier-display	2138	1	1																					0
+Terrors Eye	1	55	Sanctuary 3: +20% to Magic Mastery	100	aura-hidden	820	1	1	static-modifier-display	2139	1	1																					0
+Terrors Eye	1	56	Sanctuary 4: Gain 5% of Fire, Cold and Lightning Masteries as Magic Mastery	100	aura-hidden	821	1	1	static-modifier-display	2140	1	1																					0
+Terrors Eye	1	57	Meditation 1: You have mana recovery equal to 10% of your Max Mana	100	aura-hidden	822	1	1	static-modifier-display	2141	1	1																					0
+Terrors Eye	1	58	Meditation 2: +5 to Mana after each kill	100	aura-hidden	823	1	1	static-modifier-display	2142	1	1																					0
+Terrors Eye	1	59	Meditation 3: +1 to Maximum Mana per 5 Energy	100	aura-hidden	824	1	1	static-modifier-display	2143	1	1																					0
+Terrors Eye	1	60	Meditation 4: +1% Maximum Mana per 10 Energy	100	aura-hidden	825	1	1	static-modifier-display	2144	1	1																					0
+Terrors Eye	1	61	Fanaticism 1: +40% Crushing Blow Efficiency	100	aura-hidden	826	1	1	static-modifier-display	2145	1	1																					0
+Terrors Eye	1	62	Fanaticism 2: +250 to Attack Rating	100	aura-hidden	827	1	1	static-modifier-display	2146	1	1																					0
+Terrors Eye	1	63	Fanaticism 3: +5% Mana and Life steal	100	aura-hidden	828	1	1	static-modifier-display	2147	1	1																					0
+Terrors Eye	1	64	Fanaticism 4: +5 to Maximum Rage	100	aura-hidden	829	1	1	static-modifier-display	2148	1	1																					0
+Terrors Eye	1	65	Malevolence 1: +25% Poison Mastery	100	aura-hidden	830	1	1	static-modifier-display	2149	1	1																					0
+Terrors Eye	1	66	Malevolence 2: +10% Damage Over Time Multiplier	100	aura-hidden	831	1	1	static-modifier-display	2150	1	1																					0
+Terrors Eye	1	67	Malevolence 3: Poison deals damage 10% faster	100	aura-hidden	832	1	1	static-modifier-display	2151	1	1																					0
+Terrors Eye	1	68	Malevolence 4: -15% to Enemy Poison Resistance	100	aura-hidden	833	1	1	static-modifier-display	2152	1	1																					0
+Terrors Eye	1	69	Conviction 1: +1 to Spell Projectiles	100	aura-hidden	834	1	1	static-modifier-display	2153	1	1																					0
+Terrors Eye	1	70	Conviction 2: +3 to Fire, Cold, Lightning and Skills	100	aura-hidden	835	1	1	static-modifier-display	2154	1	1																					0
+Terrors Eye	1	71	Conviction 3: +100% Increased Spell Critical Strike Chance	100	aura-hidden	836	1	1	static-modifier-display	2155	1	1																					0
+Terrors Eye	1	72	Conviction 4: Gain 15% of Magic Mastery as Fire, Cold and Lightning Masteries	100	aura-hidden	837	1	1	static-modifier-display	2156	1	1																					0
+Terrors Eye	1	73	Salvation 1: +5% to Fire, Cold and Lightning Absorb	100	aura-hidden	838	1	1	static-modifier-display	2157	1	1																					0
+Terrors Eye	1	74	Salvation 2: +15 to Fire, Cold and Lightning Absorb	100	aura-hidden	839	1	1	static-modifier-display	2158	1	1																					0
+Terrors Eye	1	75	Salvation 3: +15% Magic Resistance	100	aura-hidden	840	1	1	static-modifier-display	2159	1	1																					0
+Terrors Eye	1	76	Salvation 4: +3% to All Maximum Elemental Resistances	100	aura-hidden	841	1	1	static-modifier-display	2160	1	1																					0
+Terrors Eye	1	77	Frailty 1: +5% to Melee Attack Damage Multiplier	100	aura-hidden	842	1	1	static-modifier-display	2161	1	1																					0
+Terrors Eye	1	78	Frailty 2: +5% to Projectile Attack Damage Multiplier	100	aura-hidden	843	1	1	static-modifier-display	2162	1	1																					0
+Terrors Eye	1	79	Frailty 3: +100% to Attack Rating	100	aura-hidden	844	1	1	static-modifier-display	2163	1	1																					0
+Terrors Eye	1	80	Frailty 4: +25% to Global Critical Damage Multiplier	100	aura-hidden	845	1	1	static-modifier-display	2164	1	1																					0
+Terrors Eye	1	81	Dispersion 1: +3 to Magic Skills	100	aura-hidden	846	1	1	static-modifier-display	2165	1	1																					0
+Terrors Eye	1	82	Dispersion 2: 10% of Fire, Cold and Lightning Damage taken as Magic Damage	100	aura-hidden	847	1	1	static-modifier-display	2166	1	1																					0
+Terrors Eye	1	83	Dispersion 3: +10% Magic Absorb	100	aura-hidden	848	1	1	static-modifier-display	2167	1	1																					0
+Terrors Eye	1	84	Dispersion 4: 10% of Physical Damage taken as Magic Damage	100	aura-hidden	849	1	1	static-modifier-display	2168	1	1																					0
+Singularity	2	1	Holy Fire	1	aura-hidden	738	1	1	static-modifier-display	2058	1	1	aura-exclusive	102	1	1																	0
+Singularity	2	2	Blessed Aim	1	aura-hidden	739	1	1	static-modifier-display	2059	1	1	aura-exclusive	108	1	1																	0
+Singularity	2	3	Holy Shock	1	aura-hidden	740	1	1	static-modifier-display	2060	1	1	aura-exclusive	118	1	1																	0
+Singularity	2	4	Might	1	aura-hidden	741	1	1	static-modifier-display	2061	1	1	aura-exclusive	98	1	1																	0
+Singularity	2	5	Prayer	1	aura-hidden	742	1	1	static-modifier-display	2062	1	1	aura-exclusive	99	1	1																	0
+Singularity	2	6	Resist Fire	1	aura-hidden	743	1	1	static-modifier-display	2063	1	1	aura-exclusive	100	1	1																	0
+Singularity	2	7	Thorns	1	aura-hidden	744	1	1	static-modifier-display	2064	1	1	aura-exclusive	103	1	1																	0
+Singularity	2	8	Defiance	1	aura-hidden	745	1	1	static-modifier-display	2065	1	1	aura-exclusive	104	1	1																	0
+Singularity	2	9	Resist Cold	1	aura-hidden	746	1	1	static-modifier-display	2066	1	1	aura-exclusive	105	1	1																	0
+Singularity	2	10	Cleansing	1	aura-hidden	747	1	1	static-modifier-display	2067	1	1	aura-exclusive	109	1	1																	0
+Singularity	2	11	Resist Lightning	1	aura-hidden	748	1	1	static-modifier-display	2068	1	1	aura-exclusive	110	1	1																	0
+Singularity	2	12	Concentration	1	aura-hidden	749	1	1	static-modifier-display	2069	1	1	aura-exclusive	113	1	1																	0
+Singularity	2	13	Holy Freeze	1	aura-hidden	750	1	1	static-modifier-display	2070	1	1	aura-exclusive	114	1	1																	0
+Singularity	2	14	Vigor	1	aura-hidden	751	1	1	static-modifier-display	2071	1	1	aura-exclusive	115	1	1																	0
+Singularity	2	15	Sanctuary	1	aura-hidden	752	1	1	static-modifier-display	2072	1	1	aura-exclusive	119	1	1																	0
+Singularity	2	16	Meditation	1	aura-hidden	753	1	1	static-modifier-display	2073	1	1	aura-exclusive	120	1	1																	0
+Singularity	2	17	Fanaticism	1	aura-hidden	754	1	1	static-modifier-display	2074	1	1	aura-exclusive	122	1	1																	0
+Singularity	2	18	Conviction	1	aura-hidden	755	1	1	static-modifier-display	2075	1	1	aura-exclusive	123	1	1																	0
+Singularity	2	19	Redemption	1	aura-hidden	756	1	1	static-modifier-display	2076	1	1	aura-exclusive	124	1	1																	0
+Singularity	2	20	Salvation	1	aura-hidden	757	1	1	static-modifier-display	2077	1	1	aura-exclusive	125	1	1																	0
+Singularity	2	21	Frailty	1	aura-hidden	758	1	1	static-modifier-display	2078	1	1	aura-exclusive	632	1	1																	0
+Singularity	2	22	Dispersion	1	aura-hidden	759	1	1	static-modifier-display	2079	1	1	aura-exclusive	721	1	1																	0
+Singularity	2	23	Malevolence	1	aura-hidden	764	1	1	static-modifier-display	2082	1	1	aura-exclusive	763	1	1																	0
+Emanation	3	1	Vigor	4	aura	115	10	14	jewel-limit	9	1	1																					0
+Emanation	3	2	Holy Shock	2	aura	118	16	18	jewel-limit	10	2	2																					0
+Emanation	3	3	Conviction	1	aura	123	12	14	jewel-limit	11	1	1																					0
+Emanation	3	4	Holy Fire	2	aura	102	16	18	jewel-limit	12	2	2																					0
+Emanation	3	5	Cleansing	4	aura	109	14	16	jewel-limit	13	1	1																					0
+Emanation	3	6	Defiance	2	aura	104	12	14	jewel-limit	14	1	1																					0
+Emanation	3	7	Redemption	3	aura	124	8	10	jewel-limit	15	1	1																					0
+Emanation	3	8	Holy Freeze	2	aura	114	16	18	jewel-limit	16	2	2																					0
+Emanation	3	9	Salvation	2	aura	125	10	12	jewel-limit	17	1	1																					0
+Emanation	3	10	Sanctuary	2	aura	119	16	18	jewel-limit	18	1	1																					0
+Emanation	3	11	Concentration	2	aura	113	16	18	jewel-limit	19	1	1																					0
+Emanation	3	12	Might	2	aura	98	15	17	jewel-limit	20	1	1																					0
+Emanation	3	13	Fanaticism	1	aura	122	11	13	jewel-limit	21	1	1																					0
+Emanation	3	14	Meditation	3	aura	120	10	14	jewel-limit	22	1	1																					0
+Emanation	3	15	Prayer	4	aura	99	10	12	jewel-limit	23	1	1																					0
+Emanation	3	16	Frailty	1	aura	632	11	15	jewel-limit	24	1	1																					0
+Emanation	3	17	Blessed Aim	3	aura	108	10	14	jewel-limit	25	1	1																					0
+Emanation	3	18	Thorns	3	aura	103	16	18	jewel-limit	26	1	1																					0
+Emanation	3	19	Dispersion	2	aura	721	13	16	jewel-limit	27	1	1																					0
+Emanation	3	20	Resist Fire	4	aura	100	16	18	jewel-limit	28	1	1																					0
+Emanation	3	21	Resist Cold	4	aura	105	16	18	jewel-limit	29	1	1																					0
+Emanation	3	22	Resist Lightning	4	aura	110	16	18	jewel-limit	30	1	1																					0
+Emanation	3	23	Malevolence	1	aura	763	12	14	jewel-limit	31	1	1																					0
+Power Charge	4	1	10% chance to cast Level 1 Power Charge on kill	105	kill-skill	701	10	1																									0
+Power Charge	4	2	Gain 3% Increased Attack Speed and Faster Cast Rate per Power Charge	100	aura-hidden	851	1	1	static-modifier-display	2169	1	1																					0
+Power Charge	4	3	Gain 1% Projectile Attack Damage Multiplier per Power Charge	70	aura-hidden	852	1	1	static-modifier-display	2170	1	1																					0
+Power Charge	4	4	+1 to Maximum Power Charges	80	max-power-charge		1	1																									0
+Power Charge	4	5	Gain 1% Melee Attack Damage Multiplier per Power Charge	70	aura-hidden	853	1	1	static-modifier-display	2171	1	1																					0
+Power Charge	4	6	Gain 1% Physical Damage Reduction per Power Charge	100	aura-hidden	854	1	1	static-modifier-display	2172	1	1																					0
+Power Charge	4	7	+20-40% Charge Duration	80	charge-duration		20	40																									0
+Power Charge	4	8	Gain 1% Increased Run/Walk Speed per Power Charge	100	aura-hidden	855	1	1	static-modifier-display	2173	1	1																					0
+Power Charge	4	9	Regenerate 0.3% of Maximum Life per Power Charge	100	aura-hidden	856	1	1	static-modifier-display	2174	1	1																					0
+Power Charge	4	10	Gain 3% Critical Damage Multiplier per Power Charge	80	aura-hidden	857	1	1	static-modifier-display	2175	1	1																					0
+Endurance Charge	5	1	10% chance to cast Level 1 Endurance Charge on kill	105	kill-skill	665	10	1																									0
+Endurance Charge	5	2	Gain 3% Increased Attack Speed and Faster Cast Rate per Endurance Charge	100	aura-hidden	858	1	1	static-modifier-display	2176	1	1																					0
+Endurance Charge	5	3	Gain 8% Enhanced Defense per Endurance Charge	90	aura-hidden	859	1	1	static-modifier-display	2177	1	1																					0
+Endurance Charge	5	4	Gain 1% Increased Run/Walk Speed per Endurance Charge	100	aura-hidden	860	1	1	static-modifier-display	2178	1	1																					0
+Endurance Charge	5	5	+1 to Maximum Endurance Charges	80	max-endurance-charge		1	1																									0
+Endurance Charge	5	6	Gain +3% Magic Resistance per Endurance Charge	100	aura-hidden	861	1	1	static-modifier-display	2179	1	1																					0
+Endurance Charge	5	7	Regenerate 0.3% of Maximum Life per Endurance Charge	100	aura-hidden	862	1	1	static-modifier-display	2180	1	1																					0
+Endurance Charge	5	8	+20-40% Charge Duration	80	charge-duration		20	40																									0
+Endurance Charge	5	9	Gain 1% Melee Attack Damage Multiplier per Endurance Charge	70	aura-hidden	863	1	1	static-modifier-display	2181	1	1																					0
+Endurance Charge	5	10	Gain 2% Increased Block Chance per Endurance Charge	100	aura-hidden	864	1	1	static-modifier-display	2182	1	1																					0
+Frenzy Charge	6	1	10% chance to cast Level 1 Frenzy Charge on kill	105	kill-skill	695	10	1																									0
+Frenzy Charge	6	2	Gain +10% Attack Rating per Frenzy Charge	100	aura-hidden	865	1	1	static-modifier-display	2183	1	1																					0
+Frenzy Charge	6	3	+1 to Maximum Frenzy Charges	80	max-frenzy-charge		1	1																									0
+Frenzy Charge	6	4	Regenerate 0.3% of Maximum Life per Frenzy Charge	100	aura-hidden	866	1	1	static-modifier-display	2184	1	1																					0
+Frenzy Charge	6	5	+20-40% Charge Duration	80	charge-duration		20	40																									0
+Frenzy Charge	6	6	Gain Onslaught on hit for 4 seconds while at Maximum Frenzy Charges	90	hit-skill-hidden	867	100	1	static-modifier-display	2185	1	1	cast-skill-hidden	867	100	1																	0
+Frenzy Charge	6	7	Gain +5% Magic Mastery per Frenzy Charge	100	aura-hidden	868	1	1	static-modifier-display	2186	1	1																					0
+Frenzy Charge	6	8	Gain 1% Increased Run/Walk Speed per Frenzy Charge	100	aura-hidden	869	1	1	static-modifier-display	2187	1	1																					0
+Frenzy Charge	6	9	Gain 1% Physical Damage Reduction per Frenzy Charge	90	aura-hidden	870	1	1	static-modifier-display	2188	1	1																					0
+Frenzy Charge	6	10	Gain 1% Projectile Attack Damage Multiplier Per Frenzy Charge	70	aura-hidden	871	1	1	static-modifier-display	2189	1	1																					0
+Screams Defensive	7	1		8	aura-hidden	688	1	1	static-modifier-display	1985	1	1																					0
+Screams Defensive	7	2		1	res-all		35	35	res-all-max		5	5																					0
+Screams Defensive	7	3		5	hp%		35	35	skill-aoe		30	30																					0
+Screams Defensive	7	4		6	aura-hidden	689	1	1	static-modifier-display	1986	1	1	regen-mana		400	400																	0
+Screams Defensive	7	5		9	allskills		2	2																									0
+Screams Defensive	7	6		4	global-skill-quality		10	10																									0
+Screams Defensive	7	7		2	skill-aoe-flat		1	1																									0
+Screams Offensive	8	1		3	skill-frequency		15	15	action-speed		5	5	move3		35	35	cast3		30	30													0
+Screams Offensive	8	2		1	summon-additional-crit-chance		3	3	additional-crit-chance		3	3																					0
+Screams Offensive	8	3		5	extra-magi		35	40																									0
+Screams Offensive	8	4		5	all-ele-mastery		35	40																									0
+Screams Offensive	8	5		2	dot-increase		15	15	poison-faster		15	15	faster-open-wounds		15	15																	0
+Screams Offensive	8	6		2	projectile-att-dmg		15	15	melee-attack-dmg		15	15																					0

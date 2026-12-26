@@ -172,5 +172,25 @@ Light Bolts	aqv
 Shabby Hood	sh1
 Tattered Robe	tro1
 Field Belt	flbe
-ring	rin
-amulet	amu
+Iron Ring	irin
+Lazuli Ring	lzrg
+Ruby Ring	rbrg
+Sapphire Ring	sprg
+Topaz Ring	tprg
+Amethyst Ring	atrg
+Pearl Ring	plrg
+Prismatic Ring	prrg
+Gold Ring	gdrg
+Two-Stone Ring	twr1
+Two-Stone Ring	twr2
+Two-Stone Ring	twr3
+Bloodstone Ring	bstr
+Gold Amulet	gdam
+Crimson Amulet	cram
+Azure Amulet	azam
+Amber Amulet	abam
+Jade Amulet	jdam
+Bloodstone Amulet	blam
+Stellar Amulet	sllm
+Pearlscent Amulet	pram
+Lapis Amulet	lsam

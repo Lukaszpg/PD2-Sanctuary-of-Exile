@@ -72,3 +72,6 @@ pst4	passivestat field
 pst5	passivestat field
 pets	petmax field
 skpt	skill points field
+qual	skill local quality
+gqal	global skill quality
+tqal	total skill quality (local+global)
