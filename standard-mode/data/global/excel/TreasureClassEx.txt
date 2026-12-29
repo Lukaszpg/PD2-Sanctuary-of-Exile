@@ -1,6 +1,21 @@
 Treasure Class	group	level	Picks	Unique	Set	Rare	Magic	NoDrop	Item1	Prob1	Item2	Prob2	Item3	Prob3	Item4	Prob4	Item5	Prob5	Item6	Prob6	Item7	Prob7	Item8	Prob8	Item9	Prob9	Item10	Prob10	SumItems	TotalProb	DropChance	Term
 Gold			1						gld	1																						0
 Amulets			1						gdam	2	cram	2	azam	2	lsam	2	abam	1	jdam	1	pram	1	sllm	1	blam	1	slrm	1				
+Rings A1 Normal			1						irin	1	lzrg	1	rbrg	1	sprg	1	gdrg	1														
+Rings A2 Normal			1						irin	1	lzrg	1	rbrg	1	sprg	1	tprg	1	gdrg	1												
+Rings A3 Normal			1						irin	1	lzrg	1	rbrg	1	sprg	1	tprg	1	atrg	1	gdrg	1										
+Rings A4 Normal			1						irin	1	lzrg	1	rbrg	1	sprg	1	tprg	1	atrg	1	emdr	1	gdrg	1								
+Rings A5 Normal			1						irin	2	lzrg	2	rbrg	2	sprg	2	tprg	2	atrg	2	emdr	2	gdrg	2	prrg	1						
+Amulets A1 Normal			1						cram	1	azam	1	abam	1	jdam	1	lsam	1	gdam	1												
+Amulets A2 Normal			1						cram	1	azam	1	abam	1	jdam	1	lsam	1	gdam	1												
+Amulets A3 Normal			1						cram	1	azam	1	abam	1	jdam	1	lsam	1	gdam	1												
+Amulets A4 Normal			1						cram	1	azam	1	abam	1	jdam	1	lsam	1	gdam	1	sllm	1										
+Amulets A5 Normal			1						cram	2	azam	2	abam	2	jdam	2	lsam	2	gdam	2	sllm	2	blam	1	pram	1						
+Jewelry A1 Normal			1						Rings A1 Normal	8	Amulets A1 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
+Jewelry A2 Normal			1						Rings A2 Normal	8	Amulets A2 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
+Jewelry A3 Normal			1						Rings A3 Normal	8	Amulets A3 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
+Jewelry A4 Normal			1						Rings A4 Normal	8	Amulets A4 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
+Jewelry A5 Normal			1						Rings A5 Normal	8	Amulets A5 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
 Rings 1			1						irin	2	lzrg	2	sprg	2	atrg	2	bstr	1	plrg	1	utrg	1										
 Rings 2			1						rbrg	2	gdrg	2	emdr	2	tprg	2	twr1	1	twr2	1	twr3	1	prrg	1								
 Rings			1						Rings 1	1	Rings 2	1																				
@@ -293,11 +308,11 @@ Act 4 (H) Magic B	4	80	1						tsc	2	isc	4	mp4	2	mp5	4																0
 Act 5 (H) Magic A	4	82	1						tsc	2	isc	4	mp4	2	mp5	4																0
 Act 5 (H) Magic B	4	83	1						tsc	2	isc	4	mp4	2	mp5	4																0
 Act 5 (H) Magic C	4	85	1						tsc	2	isc	4	mp4	2	mp5	4																0
-Act 1 Good	5	0	1						Jewelry A	60	Chipped Gem	48	wss	4	New orbs	3	Base Tier Essences	4														0
-Act 2 Good	5	12	1						Jewelry B	80	Chipped Gem	44	Flawed Gem	16	wss	4	New orbs	4	Base Tier Essences	5												0
-Act 3 Good	5	18	1						Jewelry C	80	Chipped Gem	28	Flawed Gem	32	wss	4	Runes 3	12	Runes 4	12	Fate Card Normal	16	New orbs	5	Base Tier Essences	14						0
-Act 4 Good	5	26	1						Jewelry C	100	Normal Gem	22	Flawless Gem	56	Runes 5	28	Runes 6	14	wss	8	Fate Card Normal	20	New orbs	5	Base Tier Essences	28						0
-Act 5 Good	5	32	1						Jewelry C	100	Normal Gem	22	Flawless Gem	56	Runes 7	28	New orbs	6	wss	8	Fate Card Normal	20	Base Tier Essences	30								0
+Act 1 Good	5	0	1						Jewelry A1 Normal	60	Chipped Gem	48	wss	4	New orbs	3	Base Tier Essences	4														0
+Act 2 Good	5	12	1						Jewelry A2 Normal	80	Chipped Gem	44	Flawed Gem	16	wss	4	New orbs	4	Base Tier Essences	5												0
+Act 3 Good	5	18	1						Jewelry A3 Normal	80	Chipped Gem	28	Flawed Gem	32	wss	4	Runes 3	12	Runes 4	12	Fate Card Normal	16	New orbs	5	Base Tier Essences	14						0
+Act 4 Good	5	26	1						Jewelry A4 Normal	100	Normal Gem	22	Flawless Gem	56	Runes 5	28	Runes 6	14	wss	8	Fate Card Normal	20	New orbs	5	Base Tier Essences	28						0
+Act 5 Good	5	32	1						Jewelry A5 Normal	100	Normal Gem	22	Flawless Gem	56	Runes 7	28	New orbs	6	wss	8	Fate Card Normal	20	Base Tier Essences	30								0
 Act 1 (N) Good	5	38	1						Jewelry C	60	Normal Gem	10	Flawless Gem	28	Runes 8	14	New orbs	6	wss	8	Fate Card Nightmare	10	Base Tier Essences	16								0
 Act 2 (N) Good	5	42	1						Jewelry C	60	Normal Gem	10	Flawless Gem	28	Runes 9	14	New orbs	6	wss	8	Fate Card Nightmare	10	Base Tier Essences	16								0
 Act 3 (N) Good	5	46	1						Jewelry C	60	Normal Gem	10	Flawless Gem	28	Runes 10	14	New orbs	6	wss	8	Fate Card Nightmare	10	Base Tier Essences	16								0
@@ -1334,22 +1349,7 @@ Herald Unique T1	41	87	-3					0	Herald Uitem t1	1	Act 5 (H) Cpot C	2												
 Herald Unique T2	42	88	-3					0	Herald Uitem t2	1	Act 5 (H) Cpot C	2																				0
 Herald Unique T3	43	89	-3					0	Herald Uitem t3	1	Act 5 (H) Cpot C	2																				0
 Herald Unique T4	43	89	-3					0	Herald Uitem t4	1	Act 5 (H) Cpot C	2																				0
-Emotions T0			1					0	le13	10	le12	30	le11	60																		0
-Emotions T1			1					0	le10	20	le09	35	le08	45																		0
-Emotions T2			1					0	le07	25	le06	25	le05	25	le04	25																0
-Emotions T3			1					0	le03	33	le02	33	le01	33																		0
-Emotions			1					0	Emotions T0	2	Emotions T1	16	Emotions T2	31	Emotions T3	51																0
-T3 Frag Terror or Resurrection			1					0	frtr	1	frrt	1																				0
-T3 Frag Decay or Void			1					0	frde	1	frvd	1																				0
-T4 All Frags			1					0	frtr	1	frrt	1	frvd	1	frde	1																0
 SoE SPECIFIC DROPS END																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
@@ -1780,7 +1780,7 @@ Lillith Mirror H				5000	100																											0
 Vial of Lightsong N				22500	100																											0
 Vial of Lightsong NM				11250	100																											0
 Vial of Lightsong H				1000	100																											0
-Corrupted Zone WSS				25	1																											0
+Corrupted Zone WSS				75																												0
 Unique Map Monsters				3650	10																											0
 Unique Map MapBoss				3000	1																											0
 Rathma Jawbone N				0	100																											0
@@ -1805,7 +1805,7 @@ Demonic Cube NM				12000	1																											0
 Demonic Cube H				4000	1																											0
 Corrupted Zone T1 Maps				150	1																											0
 UberAncients		90	6	980	985	990	1024	0	Act 5 (H) Equip C	800	Jewelry C	100	Runes 17 equiv	30	T3 Map Drop	10	T2 Map Drop	10	New orbs T3	5	Mythic or Charms	8	Fate Card T3 Map	20	Hatred Orbs T3 Map	20	unpj	3				0
-ShadowOfMendeln		90	6	970	980	990	1024	0	Act 5 (H) Equip C	787	Act 5 (H) Good	45	Act 5 (H) Junk	75	Runes 17 equiv	10	wss	15	Jewelry C	30	rtmv	30	dvo	6	Fate Card T3 Map	8						0
+ShadowOfMendeln		90	6	970	980	990	1024	0	Act 5 (H) Equip C	787	Act 5 (H) Good	45	Act 5 (H) Junk	75	Runes 17 equiv	10	wss	15	Jewelry C	30	dvo	4	Fate Card T3 Map	6								0
 Hatred Orb Accessories			1						Rings	2	Amulets	2	jew	3	cm4	1	cm3	2	cm2	2	cm1	2	mywn	1	mywz	1	mywp	1				0
 Hatred Orb Equipment			1						Act 5 (H) Weap C	1	Act 5 (H) Armo C	1																				0
 Hatred Orb Essences			1						Perfect Tier Essences	15	Greater Tier Essences	35	Base Tier Essences	50																		0
@@ -1813,3 +1813,11 @@ Hatred Orb Currency			1						etor	1	dvo	22	imrn	40	lbox	80	mfo	160	csor	170	ooal
 Hatred Orb Runes			1						Hatred Runes 17	1																						0
 Unused Mapstat			1						wss	1																						0
 Hatred Orb Fate Cards			1						Fate Card Tier 0	1	Fate Card Tier 1	6	Fate Card Tier 2	14	Fate Card Tier 3	22	Fate Card Tier 4	26	Fate Card Tier 5	31												0
+Emotions T0			1					0	le13	10	le12	30	le11	60																		0
+Emotions T1			1					0	le10	20	le09	35	le08	45																		0
+Emotions T2			1					0	le07	25	le06	25	le05	25	le04	25																0
+Emotions T3			1					0	le03	33	le02	33	le01	33																		0
+Emotions			1					0	Emotions T0	2	Emotions T1	16	Emotions T2	31	Emotions T3	51																0
+T3 Frag Terror or Resurrection			1					0	frtr	1	frrt	1																				0
+T3 Frag Decay or Void			1					0	frde	1	frvd	1																				0
+T4 All Frags			1					0	frtr	1	frrt	1	frvd	1	frde	1																0

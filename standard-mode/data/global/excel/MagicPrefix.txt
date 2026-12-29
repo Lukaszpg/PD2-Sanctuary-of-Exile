@@ -1,5 +1,5 @@
 Name	*comment	version	spawnable	rare	level	maxlevel	levelreq	classspecific	class	classlevelreq	frequency	group	mod1code	mod1param	mod1min	mod1max	mod2code	mod2param	mod2min	mod2max	mod3code	mod3param	mod3min	mod3max	transform	transformcolor	itype1	itype2	itype3	itype4	itype5	itype6	itype7	etype1	etype2	etype3	etype4	etype5	divide	multiply	add
-																																									0
+	0																																								0
 Sturdy	1	0	1	1	4		3				0	101	ac%		20	30											armo														0
 Strong	2	0	1	1	9		6				0	101	ac%		31	40											armo														0
 Glorious	3	0	1	1	19		14				0	101	ac%		41	50											armo														0
@@ -777,8 +777,8 @@ Shaman's	774	100	1	1	36		27	dru			10	125	dru		1	1											tors	shld	helm						
 Magekiller's	775	100	1	1	36		27	ass			10	125	ass		1	1											tors	shld	helm												20000
 Cerulean	776	100	1	1	49		41				20	115	mana		21	30									1	cblu	jewl	mjwp	mjwz	mjwd											0
 Lancer's	777	100	1		60		45	ama			10	125	skilltab	2	3	3									1	lgld	amul														0
-Souless	778	1	1	1	1		1				10	169	map-glob-add-mon-souls		918	918	map-glob-density		25	30	map-play-mag-gold%		50	60			t1m	t2m	t3m					t4m							0
-Shamanic	779	1	1	1	1		1				10	169	map-glob-add-mon-fetish		785	785	map-glob-density		20	25	map-play-mag-gold%		25	30			t1m	t2m	t3m					t4m							0
+Souless	778	1	0	1	1		1				0	169	map-glob-add-mon-souls		918	918	map-glob-density		25	30	map-play-mag-gold%		50	60			t1m	t2m	t3m					t4m							0
+Shamanic	779	1	0	1	1		1				0	169	map-glob-add-mon-fetish		785	785	map-glob-density		20	25	map-play-mag-gold%		25	30			t1m	t2m	t3m					t4m							0
 Strange	780	100	1		32		24				50	110	att		151	300									1	lgld	misl														0
 Unearthly	781	100	1		25		18				10	123	att-demon		101	150	dmg-demon		51	100							misl														0
 Plague	782	100	1	1	50		37				10	140	dmg-pois	150	626	626									1	dgrn	weap	misl						orb	staf	wand					0
@@ -794,7 +794,7 @@ Pure	791	100	1		25		18				30	142	att-undead		76	175	dmg-undead		76	125					1	lgl
 Duplicated	792	1	1	1	1		1				10	169	map-glob-extra-boss		1	1											t1m	t2m													0
 Champion's	793	1	1	1	1		1				20	150	map-glob-monsterrarity		40	50											t2m	t3m													0
 Champion's	794	1	1	1	1		1				20	150	map-glob-monsterrarity		50	60											t3m	t4m													0
-Rampant	795	1	1	1	1		1				10	169	map-glob-add-mon-shriek		1169	1169	map-glob-density		25	30	map-play-mag-gold%		20	30			t1m	t2m	t3m					t4m							0
+Rampant	795	1	0	1	1		1				0	169	map-glob-add-mon-shriek		1169	1169	map-glob-density		25	30	map-play-mag-gold%		20	30			t1m	t2m	t3m					t4m							0
 Crimson	796	100	1	1	38		30				40	103	dmg-min		5	8									1	dred	misl														0
 Serpent's	797	1	1	1	14		10				30	115	mana		11	20											ring	amul	belt												0
 Serpent's	798	1	1	1	37		27				20	115	mana		11	20											boot	glov													0
@@ -990,55 +990,55 @@ Tempestguard's	987	102	1	1	70		67				15	316	res-ltng-max		3	5									1	dgld	shl
 Frostwarded	988	101	1	1	60		52				15	316	res-cold-max		2	3									1	dblue	belt	shld													0
 Winterlord's	989	102	1	1	70		67				15	316	res-cold-max		3	5									1	dblue	shld														0
 Scintillating	990	100	1	1	50		42				20	201	extra-magi		3	5											jewl	mjwz	mjwd												0
-Impenetrable		100	1	1	87		85				10	101	ac		79	92									1	whit	mjwp	mjwd													
-Merciless		100	1	1	89		85				10	105	dmg%		41	50									1	dred	mjwn	mjwd													0
-Tempered		100	1	1	89		85				10	103	dmg-min		9	12									1	dred	mjwn	mjwd													0
-Flaring		100	1	1	89		85				10	104	dmg-max		16	20									1	dred	mjwn	mjwd													0
-Enthropic		100	1	1	87		85				10	107	dmg-to-mana		13	18											mjwp	mjwd													0
-Mercenary		100	1	1	87		85				10	110	att		140	179											mjwn	mjwd													0
-Zaffre		100	1	1	87		85				10	115	mana		31	40											mjwp	mjwd													0
-Opalescent		100	1	1	89		85				10	116	res-all		16	20									1	lpur	mjwp	mjwd													0
-Haast		100	1	1	89		85				10	117	res-cold		31	45									1	lblu	mjwp	mjwd													0
-Magma		100	1	1	89		85				10	117	res-fire		31	45									1	lred	mjwp	mjwd													0
-Maelstorm		100	1	1	89		85				10	117	res-ltng		31	45									1	lyel	mjwp	mjwd													0
-Explusion		100	1	1	89		85				10	117	res-pois		31	45									1	cgrn	mjwp	mjwd													0
-Retention		100	1	1	89		85				10	121	mana-kill		4	6											mjwn	mjwz	mjwd												0
-Masterstroke		100	1	1	89		85				10	200	heal-kill		4	6											mjwn	mjwz	mjwd												0
-Hemorrhaging		100	1	1	87		85				10	170	openwounds		9	9	deep-wounds		157	187							mjwn	mjwd													0
-Virile		100	1	1	90		85				10	316	hp%		4	5											mjwp	mjwd													0
-Humming		102	1	1	91		42				10	201	extra-ltng		6	7											mjwz	mjwd													0
-Rimeing		102	1	1	91		42				10	201	extra-cold		6	7											mjwz	mjwd													0
-Blazing		102	1	1	91		42				10	201	extra-fire		6	7											mjwz	mjwd													0
-Venomous		102	1	1	91		42				10	201	extra-pois		6	7											mjwz	mjwd													0
-Exuberant		102	1	1	91		28				10	201	extra-magi		6	7											mjwz	mjwd													0
-																																									0
-Impenetrable		100	1	1	87		85				20	101	ac		100	140											ocha														0
-Tempered		100	1	1	89		85				20	103	dmg-min		8	9									1	dred	ocha														0
-Flaring		100	1	1	89		85				20	104	dmg-max		14	15									1	blac	ocha														0
-Mercenary		100	1	1	87		85				20	110	att		133	147											ocha														0
-Emperor		100	1	1	89		85				20	111	att		77	104	dmg-max		11	14							ocha														0
-Zaffre		100	1	1	87		85				20	115	mana		60	67											ocha														0
-Opalescent		100	1	1	89		85				10	116	res-all		16	18									1	lpur	ocha													0	0
-Haast		100	1	1	89		85				10	117	res-cold		31	35									1	lblu	ocha														0
-Magma		100	1	1	89		85				10	118	res-fire		31	35									1	lred	ocha														0
-Maelstorm		100	1	1	89		85				10	119	res-ltng		31	35									1	lyel	ocha														0
-Explusion		100	1	1	89		85				10	120	res-pois		31	35									1	cgrn	ocha														0
-Entombing		100	1	1	92		85				10	137	cold-len		36	36	cold-min		36	41	cold-max		74	93	1	lblu	ocha														0
-Cremating		100	1	1	90		85				10	138	fire-min		52	76	fire-max		79	103					1	lred	ocha														0
-Discharging		100	1	1	91		85				10	139	ltng-min		1	1	ltng-max		136	187					1	whit	ocha														0
-																																									
-Lady's		100	1	1	25	32	15				50	414	max-spirit		5	10											tors														
-Baronness'		100	1	1	33	45	23				50	414	max-spirit		11	15											tors														
-Viscountess'		100	1	1	46	53	36				50	414	max-spirit		16	20											tors														
-Marchioness'		100	1	1	54		44				50	414	max-spirit		21	25											tors														
-Countess'		100	1	1	60		50				40	414	max-spirit		26	30											tors														
-Duchess'		100	1	1	73		63				30	414	max-spirit		31	35											tors														
-Princess'		100	1	1	85		75				20	414	max-spirit		36	40											tors														
-Queen's		100	1	1	91		84				10	414	max-spirit		41	45											tors														
-																																									
-Lady's		100	1	1	25	32	15				50	414	max-spirit		5	10											amul														
-Baronness'		100	1	1	33	45	23				50	414	max-spirit		11	15											amul														
-Viscountess'		100	1	1	46		36				40	414	max-spirit		16	20											amul														
-Marchioness'		100	1	1	54		44				30	414	max-spirit		21	25											amul														
-Countess'		100	1	1	60		50				20	414	max-spirit		26	30											amul														
-Duchess'		100	1	1	73		63				10	414	max-spirit		31	35											amul														
+Impenetrable	991	100	1	1	87		85				10	101	ac		79	92									1	whit	mjwp	mjwd													
+Merciless	992	100	1	1	89		85				10	105	dmg%		41	50									1	dred	mjwn	mjwd													0
+Tempered	993	100	1	1	89		85				10	103	dmg-min		9	12									1	dred	mjwn	mjwd													0
+Flaring	994	100	1	1	89		85				10	104	dmg-max		16	20									1	dred	mjwn	mjwd													0
+Enthropic	995	100	1	1	87		85				10	107	dmg-to-mana		13	18											mjwp	mjwd													0
+Mercenary	996	100	1	1	87		85				10	110	att		140	179											mjwn	mjwd													0
+Zaffre	997	100	1	1	87		85				10	115	mana		31	40											mjwp	mjwd													0
+Opalescent	998	100	1	1	89		85				10	116	res-all		16	20									1	lpur	mjwp	mjwd													0
+Haast	999	100	1	1	89		85				10	117	res-cold		31	45									1	lblu	mjwp	mjwd													0
+Magma	1000	100	1	1	89		85				10	117	res-fire		31	45									1	lred	mjwp	mjwd													0
+Maelstorm	1001	100	1	1	89		85				10	117	res-ltng		31	45									1	lyel	mjwp	mjwd													0
+Explusion	1002	100	1	1	89		85				10	117	res-pois		31	45									1	cgrn	mjwp	mjwd													0
+Retention	1003	100	1	1	89		85				10	121	mana-kill		4	6											mjwn	mjwz	mjwd												0
+Masterstroke	1004	100	1	1	89		85				10	200	heal-kill		4	6											mjwn	mjwz	mjwd												0
+Hemorrhaging	1005	100	1	1	87		85				10	170	openwounds		9	9	deep-wounds		157	187							mjwn	mjwd													0
+Virile	1006	100	1	1	90		85				10	316	hp%		4	5											mjwp	mjwd													0
+Humming	1007	102	1	1	91		42				10	201	extra-ltng		6	7											mjwz	mjwd													0
+Rimeing	1008	102	1	1	91		42				10	201	extra-cold		6	7											mjwz	mjwd													0
+Blazing	1009	102	1	1	91		42				10	201	extra-fire		6	7											mjwz	mjwd													0
+Venomous	1010	102	1	1	91		42				10	201	extra-pois		6	7											mjwz	mjwd													0
+Exuberant	1011	102	1	1	91		28				10	201	extra-magi		6	7											mjwz	mjwd													0
+	1012																																								0
+Impenetrable	1013	100	1	1	87		85				20	101	ac		100	140											ocha														0
+Tempered	1014	100	1	1	89		85				20	103	dmg-min		8	9									1	dred	ocha														0
+Flaring	1015	100	1	1	89		85				20	104	dmg-max		14	15									1	blac	ocha														0
+Mercenary	1016	100	1	1	87		85				20	110	att		133	147											ocha														0
+Emperor	1017	100	1	1	89		85				20	111	att		77	104	dmg-max		11	14							ocha														0
+Zaffre	1018	100	1	1	87		85				20	115	mana		60	67											ocha														0
+Opalescent	1019	100	1	1	89		85				10	116	res-all		16	18									1	lpur	ocha													0	0
+Haast	1020	100	1	1	89		85				10	117	res-cold		31	35									1	lblu	ocha														0
+Magma	1021	100	1	1	89		85				10	118	res-fire		31	35									1	lred	ocha														0
+Maelstorm	1022	100	1	1	89		85				10	119	res-ltng		31	35									1	lyel	ocha														0
+Explusion	1023	100	1	1	89		85				10	120	res-pois		31	35									1	cgrn	ocha														0
+Entombing	1024	100	1	1	92		85				10	137	cold-len		36	36	cold-min		36	41	cold-max		74	93	1	lblu	ocha														0
+Cremating	1025	100	1	1	90		85				10	138	fire-min		52	76	fire-max		79	103					1	lred	ocha														0
+Discharging	1026	100	1	1	91		85				10	139	ltng-min		1	1	ltng-max		136	187					1	whit	ocha														0
+	1027																																								
+Lady's	1028	100	1	1	25	32	15				50	414	max-spirit		5	10											tors														
+Baronness'	1029	100	1	1	33	45	23				50	414	max-spirit		11	15											tors														
+Viscountess'	1030	100	1	1	46	53	36				50	414	max-spirit		16	20											tors														
+Marchioness'	1031	100	1	1	54		44				50	414	max-spirit		21	25											tors														
+Countess'	1032	100	1	1	60		50				40	414	max-spirit		26	30											tors														
+Duchess'	1033	100	1	1	73		63				30	414	max-spirit		31	35											tors														
+Princess'	1034	100	1	1	85		75				20	414	max-spirit		36	40											tors														
+Queen's	1035	100	1	1	91		84				10	414	max-spirit		41	45											tors														
+	1036																																								
+Lady's	1037	100	1	1	25	32	15				50	414	max-spirit		5	10											amul														
+Baronness'	1038	100	1	1	33	45	23				50	414	max-spirit		11	15											amul														
+Viscountess'	1039	100	1	1	46		36				40	414	max-spirit		16	20											amul														
+Marchioness'	1040	100	1	1	54		44				30	414	max-spirit		21	25											amul														
+Countess'	1041	100	1	1	60		50				20	414	max-spirit		26	30											amul														
+Duchess'	1042	100	1	1	73		63				10	414	max-spirit		31	35											amul														
