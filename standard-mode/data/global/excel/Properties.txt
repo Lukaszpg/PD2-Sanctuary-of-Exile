@@ -166,8 +166,8 @@ abs-fire/lvl	1			17	item_absorb_fire_perlevel																									Absorb Fir
 abs-ltng/lvl	1			17	item_absorb_ltng_perlevel																									Absorb Lightning Dmg per Player Lvl	(8ths)			163	0
 abs-pois/lvl	1			17	item_absorb_pois_perlevel																									Absorb Poison Dmg per Player Lvl	(8ths)			164	0
 thorns/lvl	1			17	item_thorns_perlevel																									Damage to Attacker per Player Lvl	(8ths)			165	0
-gold%/lvl	1			17	item_find_gold_perlevel																									+% Gold Dropped per Player Lvl	(8ths)			166	0
-mag%/lvl	1			17	item_find_magic_perlevel																									+% Magical per Player Lvl	(8ths)			167	0
+unused3	1																													+% Gold Dropped per Player Lvl	(8ths)			166	0
+unused	1			17																										+% Magical per Player Lvl	(8ths)			167	0
 regen-stam/lvl	1			17	item_regenstamina_perlevel																									+% Stamina Regeneration per Player Lvl	(8ths)			168	0
 stam/lvl	1			17	item_stamina_perlevel																									Stamina per Player Level	(8ths)			169	0
 dmg-dem/lvl	1			17	item_damage_demon_perlevel																									Damage to Demons % per Player Level	(8ths)			170	0
@@ -261,7 +261,7 @@ att-mon%	1			24	attack_vs_montype																									attack% vs. monster ty
 dmg-mon%	1			24	damage_vs_montype																									damage% vs. monster type	mon type	min	max	258	0
 kill-skill	1			11	item_skillonkill			11	item_skillonkill_display																					Proc Skill on killing something	Skill #	% Chance	Level	259	0
 death-skill	1			11	item_skillondeath																									Proc Skill on getting killed	Skill #	% Chance	Level	260	0
-levelup-skill	1			11	item_skillonlevelup																									Proc Skill on level up	Skill #	% Chance	Level	261	0
+unused2	1																													Proc Skill on level up	Skill #	% Chance	Level	261	0
 skill-rand	1			12	item_singleskill																									Bonus to random skill	Level	min Skill #	max Skill #	262	0
 fade	1			17	fade																									only use on monprop	fade type			263	0
 levelreq	1			1	item_levelreq																													264	0
@@ -376,8 +376,8 @@ plague-fcr-pierce	1			8	item_fastercastrate			1	passive_pois_pierce													
 grims-extra-skele-mage	1			1	grims_extra_skele_mage																													375	0
 map-play-lightradius	1			1	map_play_lightradius																													376	0
 blood-warp-life-reduction	1			1	blood_warp_life_reduction																													377	0
-map-glob-add-mon-souls	1			1	map_glob_add_mon_souls																													378	0
-map-glob-add-mon-fetish	1			1	map_glob_add_mon_fetish																													379	0
+unused6	1																																	378	0
+unused5	1																																	379	0
 dclone-clout	1			1	dclone_clout																													380	0
 maxlevel-clout	1			1	maxlevel_clout																													381	0
 dev-clout	1			1	dev_clout																													382	0
@@ -403,7 +403,7 @@ hatred-orb-equipment	1			8	hatred_orb_equipment			1	map_hatred_level												
 hatred-orb-essences	1			8	hatred_orb_essences			1	map_hatred_level																									402	0
 hatred-orb-currency	1			8	hatred_orb_currency			1	map_hatred_level																									403	0
 map-glob-extra-boss	1			1	map_glob_extra_boss																													404	0
-map-glob-add-mon-shriek	1			1	map_glob_add_mon_shriek																													405	0
+unused4	1																																	405	0
 map-force-event	1			1	map_force_event																													406	0
 uber-difficulty	1			1	uber_difficulty																													407	0
 deep-wounds	1			1	deep_wounds																													408	0

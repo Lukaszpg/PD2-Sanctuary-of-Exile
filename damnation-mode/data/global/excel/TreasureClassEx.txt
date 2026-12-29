@@ -1,13 +1,32 @@
 Treasure Class	group	level	Picks	Unique	Set	Rare	Magic	NoDrop	Item1	Prob1	Item2	Prob2	Item3	Prob3	Item4	Prob4	Item5	Prob5	Item6	Prob6	Item7	Prob7	Item8	Prob8	Item9	Prob9	Item10	Prob10	SumItems	TotalProb	DropChance	Term
 Gold			1						gld	1																						0
-Jewelry A			1						rin	8	amu	4	jew	2	cm3	2	cm2	2	cm1	2												0
-Jewelry B			1						rin	8	amu	4	jew	2	cm3	2	cm2	2	cm1	2												0
-Jewelry C			1						rin	8	amu	4	jew	2	cm3	2	cm2	2	cm1	2												0
+Amulets			1						gdam	2	cram	2	azam	2	lsam	2	abam	1	jdam	1	pram	1	sllm	1	blam	1	slrm	1				
+Rings A1 Normal			1						irin	1	lzrg	1	rbrg	1	sprg	1	gdrg	1														
+Rings A2 Normal			1						irin	1	lzrg	1	rbrg	1	sprg	1	tprg	1	gdrg	1												
+Rings A3 Normal			1						irin	1	lzrg	1	rbrg	1	sprg	1	tprg	1	atrg	1	gdrg	1										
+Rings A4 Normal			1						irin	1	lzrg	1	rbrg	1	sprg	1	tprg	1	atrg	1	emdr	1	gdrg	1								
+Rings A5 Normal			1						irin	2	lzrg	2	rbrg	2	sprg	2	tprg	2	atrg	2	emdr	2	gdrg	2	prrg	1						
+Amulets A1 Normal			1						cram	1	azam	1	abam	1	jdam	1	lsam	1	gdam	1												
+Amulets A2 Normal			1						cram	1	azam	1	abam	1	jdam	1	lsam	1	gdam	1												
+Amulets A3 Normal			1						cram	1	azam	1	abam	1	jdam	1	lsam	1	gdam	1												
+Amulets A4 Normal			1						cram	1	azam	1	abam	1	jdam	1	lsam	1	gdam	1	sllm	1										
+Amulets A5 Normal			1						cram	2	azam	2	abam	2	jdam	2	lsam	2	gdam	2	sllm	2	blam	1	pram	1						
+Jewelry A1 Normal			1						Rings A1 Normal	8	Amulets A1 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
+Jewelry A2 Normal			1						Rings A2 Normal	8	Amulets A2 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
+Jewelry A3 Normal			1						Rings A3 Normal	8	Amulets A3 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
+Jewelry A4 Normal			1						Rings A4 Normal	8	Amulets A4 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
+Jewelry A5 Normal			1						Rings A5 Normal	8	Amulets A5 Normal	4	jew	2	cm3	2	cm2	2	cm1	2												
+Rings 1			1						irin	2	lzrg	2	sprg	2	atrg	2	bstr	1	plrg	1	utrg	1										
+Rings 2			1						rbrg	2	gdrg	2	emdr	2	tprg	2	twr1	1	twr2	1	twr3	1	prrg	1								
+Rings			1						Rings 1	1	Rings 2	1																				
+Jewelry A			1						Rings	8	Amulets	4	jew	2	cm3	2	cm2	2	cm1	2												0
+Jewelry B			1						Rings	8	Amulets	4	jew	2	cm3	2	cm2	2	cm1	2												0
+Jewelry C			1						Rings	8	Amulets	4	jew	2	cm3	2	cm2	2	cm1	2												0
 Chipped Gem			1						gcv	3	gcy	3	gcb	3	gcg	3	gcr	3	gcw	3	skc	2										0
 Flawed Gem			1						gfv	3	gfy	3	gfb	3	gfg	3	gfr	3	gfw	3	skf	2										0
 Normal Gem			1						gsv	3	gsy	3	gsb	3	gsg	3	gsr	3	gsw	3	sku	2										0
-Flawless Gem			1						gzvs	3	glys	3	glbs	3	glgs	3	glrs	3	glws	3	skls	2										0
-Perfect Gem			1						gpvs	3	gpys	3	gpbs	3	gpgs	3	gprs	3	gpws	3	skzs	2										0
+Flawless Gem			1						gzv	3	gly	3	glb	3	glg	3	glr	3	glw	3	skl	2										0
+Perfect Gem			1						gpv	3	gpy	3	gpb	3	gpg	3	gpr	3	gpw	3	skz	2										0
 Misc 0			1						key	3	tsc	3	isc	3	tpfs	2	tpgs	2	tpcs	2	tpls	2										0
 Misc 1			1						key	3	tsc	3	isc	3	tpfm	2	tpgm	2	tpcm	2	tplm	2										0
 Misc 2			1						key	3	tsc	3	isc	3	tpfl	2	tpgl	2	tpcl	2	tpll	2										0
@@ -37,8 +56,8 @@ Treasure Fallen Gem H			2					10	Perfect Gem	4	Flawless Gem	1																			
 Treasure Fallen Rune H			2					12	Runes 17	7																						0
 Treasure Fallen Craft H			1					12	crfb	1	crfc	1	crfs	1	crfh	1	crfv	1	crfu	1	crfp	1										0
 Fate Card Tier 0			1					0	fa01	1	fa03	2	fa06	2	fa07	1	fa08	1	fa09	2	fa10	1	fa12	3								0
-Fate Card Tier 1			1					0	fa13	1	fa14	1	fa15	1	fa16	1	fa17	1	fa18	1	fa19	1	fa20	1	fa21	1						0
-Fate Card Tier 2			1					0	fa22	1	fa23	1	fa24	1	fa25	1	fa26	1	fa27	1	fa28	1	fa29	1	fa30	1	fa31	1				0
+Fate Card Tier 1			1					0	fa13	1	fa14	1	fa15	1	fa16	1	fa17	1	fa18	1	fa19	1	fa20	1	fa21	1	fa25	1				0
+Fate Card Tier 2			1					0	fa22	1	fa23	1	fa24	1	fa26	1	fa27	1	fa28	1	fa29	1	fa30	1	fa31	1						0
 Fate Card Tier 3a			1					0	fa32	1	fa33	1	fa34	1	fa35	1	fa36	1	fa37	1	fa38	1	fa39	1	fa40	1	fa41	1				0
 Fate Card Tier 3b			1					0	fa42	1	fa43	1	fa44	1	fa45	1	fa46	1	fa47	1	fa48	1	fa49	1	fa50	1	fa51	1				0
 Fate Card Tier 3c			1					7	fa52	1	fa53	1	fa54	1																		0
@@ -87,30 +106,30 @@ New orbs T1			1					0	etor	1	csor	39	ooal	60																		0
 New orbs T2			1					0	etor	1	csor	43	ooal	50																		0
 New orbs T3			1					0	etor	1	csor	47	ooal	52																		0
 New orbs fallen			1					0	etor	1	csor	39	ooal	60																		0
-Mythic or Charms			1					0	mjw	1	cm4	1																				0
-Runes 1			1						r01s	3	r02s	2																				0
-Runes 2			1						r03s	3	r04s	2	Runes 1	2																		0
-Runes 3			1						r05s	3	r06s	2	Runes 2	3																		0
-Runes 4			1						r07s	3	r08s	2	Runes 3	5																		0
-Runes 5			1						r09s	3	r10s	2	Runes 4	7																		0
-Runes 6			1						r11s	3	r12s	2	Runes 5	9																		0
-Runes 7			1						r13s	3	r14s	2	Runes 6	11																		0
-Runes 8			1						r15s	3	r16s	2	Runes 7	22																		0
-Runes 9			1						r17s	3	r18s	2	Runes 8	45																		0
-Runes 10			1						r19s	3	r20s	2	Runes 9	90																		0
-Runes 11			1						r21s	3	r22s	2	Runes 10	180																		0
-Runes 12			1						r23s	3	r24s	2	Runes 11	266																		0
-Runes 13			1						r25s	3	r26s	2	Runes 12	379																		0
-Runes 14			1						r27s	3	r28s	2	Runes 13	542																		0
-Runes 15			1						r29s	3	r30s	2	Runes 14	735																		0
-Runes 16			1						r31s	3	r32s	2	Runes 15	989																		0
-Runes 17			1						r33s	1	Runes 16	1292																				0
-Runes 12 equiv			1						r23s	3	r24s	2	Runes 11	266																		0
-Runes 13 equiv			1						r25s	3	r26s	2	Runes 12 equiv	379																		0
-Runes 14 equiv			1						r27s	3	r28s	2	Runes 13 equiv	542																		0
-Runes 15 equiv			1						r29s	3	r30s	2	Runes 14 equiv	735																		0
-Runes 16 equiv			1						r31s	3	r32s	2	Runes 15 equiv	989																		0
-Runes 17 equiv			1						r33s	1	Runes 16 equiv	1292																				0
+Mythic or Charms			1					0	cm4	1	mywn	1	mywz	1	mywp	1																0
+Runes 1			1						r01	3	r02	2																				0
+Runes 2			1						r03	3	r04	2	Runes 1	2																		0
+Runes 3			1						r05	3	r06	2	Runes 2	3																		0
+Runes 4			1						r07	3	r08	2	Runes 3	4																		0
+Runes 5			1						r09	3	r10	2	Runes 4	5																		0
+Runes 6			1						r11	3	r12	2	Runes 5	8																		0
+Runes 7			1						r13	3	r14	2	Runes 6	18																		0
+Runes 8			1						r15	3	r16	2	Runes 7	36																		0
+Runes 9			1						r17	3	r18	2	Runes 8	72																		0
+Runes 10			1						r19	3	r20	2	Runes 9	144																		0
+Runes 11			1						r21	3	r22	2	Runes 10	288																		0
+Runes 12			1						r23	3	r24	2	Runes 11	426																		0
+Runes 13			1						r25	3	r26	2	Runes 12	606																		0
+Runes 14			1						r27	3	r28	2	Runes 13	868																		0
+Runes 15			1						r29	3	r30	2	Runes 14	1176																		0
+Runes 16			1						r31	3	r32	2	Runes 15	1582																		0
+Runes 17			1						r33	1	Runes 16	2068																				0
+Runes 12 equiv			1						r23	3	r24	2	Runes 11	426																		0
+Runes 13 equiv			1						r25	3	r26	2	Runes 12 equiv	606																		0
+Runes 14 equiv			1						r27	3	r28	2	Runes 13 equiv	868																		0
+Runes 15 equiv			1						r29	3	r30	2	Runes 14 equiv	1176																		0
+Runes 16 equiv			1						r31	3	r32	2	Runes 15 equiv	1582																		0
+Runes 17 equiv			1						r33	1	Runes 16 equiv	2068																				0
 T3 Map Drop Infernal			1			10000			im01	1	im02	1	im03	1	im04	1	im05	1	im06	1	im07	1	im08	1	im09	1						0
 Map Tier 1			1			10000			t23	1	t15	1	t12	1	t26	1	t25	1	t22	1	t36	1	t17	1								0
 Map Tier 2			1			10000			t34	1	t31	1	t24	1	t11	1	t33	1	t13	1	t27	1	t28	1								0
@@ -289,11 +308,11 @@ Act 4 (H) Magic B	4	80	1						tsc	2	isc	4	mp4	2	mp5	4																0
 Act 5 (H) Magic A	4	82	1						tsc	2	isc	4	mp4	2	mp5	4																0
 Act 5 (H) Magic B	4	83	1						tsc	2	isc	4	mp4	2	mp5	4																0
 Act 5 (H) Magic C	4	85	1						tsc	2	isc	4	mp4	2	mp5	4																0
-Act 1 Good	5	0	1						Jewelry A	60	Chipped Gem	48	wss	4	New orbs	2	Base Tier Essences	4														0
-Act 2 Good	5	12	1						Jewelry B	80	Chipped Gem	44	Flawed Gem	16	wss	4	New orbs	3	Base Tier Essences	5												0
-Act 3 Good	5	18	1						Jewelry C	80	Chipped Gem	28	Flawed Gem	32	wss	4	Runes 3	12	Runes 4	12	Fate Card Normal	16	New orbs	4	Base Tier Essences	14						0
-Act 4 Good	5	26	1						Jewelry C	120	Normal Gem	22	Flawless Gem	56	Runes 5	28	Runes 6	14	wss	8	Fate Card Normal	20	New orbs	4	Base Tier Essences	28						0
-Act 5 Good	5	32	1						Jewelry C	120	Normal Gem	22	Flawless Gem	56	Runes 7	28	New orbs	5	wss	8	Fate Card Normal	20	Base Tier Essences	30								0
+Act 1 Good	5	0	1						Jewelry A1 Normal	60	Chipped Gem	48	wss	4	New orbs	3	Base Tier Essences	4														0
+Act 2 Good	5	12	1						Jewelry A2 Normal	80	Chipped Gem	44	Flawed Gem	16	wss	4	New orbs	4	Base Tier Essences	5												0
+Act 3 Good	5	18	1						Jewelry A3 Normal	80	Chipped Gem	28	Flawed Gem	32	wss	4	Runes 3	12	Runes 4	12	Fate Card Normal	16	New orbs	5	Base Tier Essences	14						0
+Act 4 Good	5	26	1						Jewelry A4 Normal	120	Normal Gem	22	Flawless Gem	56	Runes 5	28	Runes 6	14	wss	8	Fate Card Normal	20	New orbs	5	Base Tier Essences	28						0
+Act 5 Good	5	32	1						Jewelry A5 Normal	120	Normal Gem	22	Flawless Gem	56	Runes 7	28	New orbs	6	wss	8	Fate Card Normal	20	Base Tier Essences	30								0
 Act 1 (N) Good	5	38	1						Jewelry C	70	Normal Gem	10	Flawless Gem	28	Runes 8	14	New orbs	6	wss	8	Fate Card Nightmare	10	Base Tier Essences	16								0
 Act 2 (N) Good	5	42	1						Jewelry C	70	Normal Gem	10	Flawless Gem	28	Runes 9	14	New orbs	6	wss	8	Fate Card Nightmare	10	Base Tier Essences	16								0
 Act 3 (N) Good	5	46	1						Jewelry C	70	Normal Gem	10	Flawless Gem	28	Runes 10	14	New orbs	6	wss	8	Fate Card Nightmare	10	Base Tier Essences	16								0
@@ -484,9 +503,9 @@ Act 4 (H) Miss B	9	80	1					95	gld	271	Act 4 (H) Equip B	196	Act 1 (H) Junk	271	
 Act 5 (H) Miss A	9	81	1					95	gld	271	Act 5 (H) Equip A	196	Act 1 (H) Junk	271	Act 5 (H) Good	30	Act 5 (H) Bow A	90	Ammo(H)	20												0
 Act 5 (H) Miss B	9	83	1					95	gld	271	Act 5 (H) Equip B	196	Act 1 (H) Junk	271	Act 5 (H) Good	30	Act 5 (H) Bow B	90	Ammo(H)	20												0
 Act 5 (H) Miss C	9	85	1					95	gld	271	Act 5 (H) Equip C	196	Act 1 (H) Junk	271	Act 5 (H) Good	30	Act 5 (H) Bow B	90	Ammo(H)	20												0
-Map Miss t1	23	85	1					95	gld	271	Act 5 (H) Equip C	196	Act 1 (H) Junk	271	Map Good t1	30	Act 5 (H) Bow B	90	Ammo(H)	40												0
-Map Miss t2	23	85	1					95	gld	271	Act 5 (H) Equip C	196	Act 1 (H) Junk	271	Map Good t2	30	Act 5 (H) Bow B	90	Ammo(H)	40												0
-Map Miss t3	23	85	1					95	gld	271	Act 5 (H) Equip C	196	Act 1 (H) Junk	271	Map Good t3	30	Act 5 (H) Bow B	90	Ammo(H)	40												0
+Map Miss t1	23	85	1					95	gld	271	Act 5 (H) Equip C	196	Act 1 (H) Junk	271	Map Good t1	30	Act 5 (H) Bow B	90	Ammo(H)	20												0
+Map Miss t2	23	85	1					95	gld	271	Act 5 (H) Equip C	196	Act 1 (H) Junk	271	Map Good t2	30	Act 5 (H) Bow B	90	Ammo(H)	20												0
+Map Miss t3	23	85	1					95	gld	271	Act 5 (H) Equip C	196	Act 1 (H) Junk	271	Map Good t3	30	Act 5 (H) Bow B	90	Ammo(H)	20												0
 Act 1 Wraith A	10	0	1					195	Act 1 Good	111	Act 1 Magic A	693																				0
 Act 1 Wraith B	10	5	1					195	Act 1 Good	111	Act 1 Magic B	693																				0
 Act 1 Wraith C	10	9	1					195	Act 1 Good	111	Act 1 Magic C	693																				0
@@ -770,7 +789,7 @@ Quill 2 (H)	16	62	1					242	gld	351	Act 1 (H) Junk	351	Act 1 (H) Good	55								
 Quill 3 (H)	16	65	1					242	gld	351	Act 1 (H) Junk	351	Act 1 (H) Good	55																		0
 Quill 4 (H)	16	68	1					242	gld	351	Act 1 (H) Junk	351	Act 1 (H) Good	55																		0
 Quill 5 (H)	16	85	1					242	gld	351	Act 3 (H) Junk	351	Act 3 (H) Good	55																		0
-Map Quill t1	27	85	1					242	gld	351	Act 3 (H) Junk	351	Map Good t1	32																		0
+Map Quill t1	27	85	1					242	gld	351	Act 3 (H) Junk	351	Map Good t1	55																		0
 Map Quill t2	27	85	1					242	gld	351	Act 3 (H) Junk	351	Map Good t2	55																		0
 Map Quill t3	27	85	1					242	gld	351	Act 3 (H) Junk	351	Map Good t3	55																		0
 Swarm 1	17	0	1					415	Potion 2	292	Misc 1	143	Act 2 Good	23	Act 2 Magic A	143																0
@@ -1012,17 +1031,6 @@ Act 4 (H) Armo C	1	82	1						weap72	0	armo72	1	weap75	0	armo75	3	weap78	0	armo78
 Act 5 (H) Armo A	1	83	1						weap75	0	armo75	1	weap78	0	armo78	3	weap81	0	armo81	7	weap84	0	armo84	1	Act 4 (H) Armo B	1530			12	1542	0.977	0
 Act 5 (H) Armo B	1	84	1						weap78	0	armo78	1	weap81	0	armo81	3	weap84	0	armo84	7	weap87	0	armo87	1	Act 5 (H) Armo A	1530			12	1542	0.977	0
 Act 5 (H) Armo C	1	85	1						weap81	0	armo81	1	weap84	0	armo84	3	weap87	0	armo87	7	weap87	0	armo87	1	Act 5 (H) Armo B	1530			12	1542	0.9776	0
-Uber Baal			1					0	Ascendancy Tier 4	1																						
-UberDiablo Card			1					99	fa02	1																						
-UberDiablo Uniques			1					15	Overlords Helm	1	Dark Abyss	1	Aidans Scar	1	Itheraels Path	1	Hadriels Hand	1														
-UberDiablo			-3					0	UberDiablo Uniques	1	UberDiablo Card	1	Ascendancy Tier 4	1																		0
-Rathma Items			1					11	The Third Eye	1	Band of Skulls	1	Cage of the Unsullied	1	Rathmas Hand	1																
-RathmaNew			-2					0	Rathma Items	1	Ascendancy Tier 4	1																				0
-MendelnNew			1					92	Melding of the flesh	5	Gaze of the Abyss	3																				0
-UberLucion Card			1					99	fa05	1																						
-UberLucion Orb			1					75	dsno	25																						0
-UberLucion Uniques			1					90	Original Sin	3	Voices	5	Progenesis	2																		0
-UberLucion			-4					0	UberLucion Uniques	1	UberLucion Orb	1	UberLucion Card	1	Ascendancy Tier 4	1																0
 InvaderLightArmor			1	850	850	1307	200		uul	1	uea	1	ula	1	utu	1	urs	1	utp	1												0
 InvaderMediumArmor			1	850	850	1307	200		ung	1	ucl	1	uhn	1	upl	1																0
 InvaderHeavyArmor			1	850	850	1307	200		ult	2	uul	2	uar	1	uth	2	uld	2														0
@@ -1032,8 +1040,8 @@ InvaderBodyMedHeavy			1	850	850	1307	200		InvaderMediumArmor	1	InvaderHeavyArmor
 InvaderGloves			1	850	850	1307	200		ulg	1	uvg	1	umg	1	utg	1	uhg	1														0
 InvaderBoots			1	850	850	1307	200		ulb	1	uvb	1	umb	1	utb	1	uhb	1														0
 InvaderBelt			1	850	850	1307	200		ulc	1	uvc	1	umc	1	utc	1	uhc	1														0
-InvaderRing			1	850	850	1307	200		rin	1																						0
-InvaderAmulet			1	850	850	1307	200		amu	1																						0
+InvaderRing			1	850	850	1307	200		Rings	1																						0
+InvaderAmulet			1	850	850	1307	200		Amulets	1																						0
 InvaderGenericHelm			1	850	850	1307	200		uap	1	ukp	1	ulm	1	uhl	1	usk	1	uh9	1	uhm	1	urn	1	ci3	1						0
 InvaderGenericShield			1	850	850	1307	200		uuc	1	uml	1	urg	1	upk	1	uit	1	ush	1	uow	1	uts	1								0
 InvaderAmazonBow			1	850	850	1307	200		6sb	1	6hb	1	6lb	1	6cb	1	6s7	1	6l7	1	6sw	1	6lw	1	amb	1	amc	1				0
@@ -1050,7 +1058,7 @@ InvaderBarbarianHelm			1	850	850	1307	200		bab	1	bac	1	bad	1	bae	1	baf	1								
 InvaderBarbarianThrow			1	850	850	1307	200		7tk	1	7ta	1	7bk	1	7b8	1	7ja	1	7pi	1	7s7	1	7gl	1	7ts	1						0
 Invader1hAxe			1	850	850	1307	200		7ha	1	7ax	1	72a	1	7mp	1	7wa	1														0
 Invader1hMace			1	850	850	1307	200		7ma	1	7mt	1	7fl	1	7wh	1																0
-Invader1hSword			1	850	850	1307	200		7ss	1	7sm	1	7sb	1	7fc	1	7cr	1	7bs	1	7ls	1	7wd	1								0
+Invader1hSword			1	850	850	1307	200		7ss	1	7sm	1	7sb	1	7fc	1	7cr	1	7bs	1	7ls	1	7wd									0
 InvaderBarbarian1h			1	850	850	1307	200		Invader1hAxe	1	Invader1hMace	1	Invader1hSword	1	Invader2hSword	1																0
 Invader2hAxe			1	850	850	1307	200		7la	1	7ba	1	7bt	1	7ga	1	7gi	1														0
 Invader2hMace			1	850	850	1307	200		7m7	1	7gm	1																				0
@@ -1067,6 +1075,60 @@ InvaderSorc1hWeapon			1	850	850	1307	200		obb	1	obc	1	obd	1	obe	1	obf	1									
 Invader1hScepter			1	850	850	1307	200		7sc	1	7qs	1	7ws	1																		0
 InvaderPaladinWeapon			1	850	850	1307	200		Invader1hSword	2	Invader1hMace	2	Invader1hAxe	1	Invader1hScepter	4																0
 InvaderPaladinShield			1	850	850	1307	200		pab	1	pac	1	pad	1	pae	1	paf	1														0
+Paladin Ear Drop A			1						xuc	1539	xml	1081	xrg	818	xit	909	xow	688	xts	1645	xsh	929	xpk	613	uuc	924	uml	853				0
+Paladin Ear Drop B			1						urg	1975	uit	1384	uow	1020	uts	812	ush	442	upk	963	pa6	1627	pa7	432	pa8	982	pa9	364				0
+Paladin Ear Drop C			1						paa	1699	ne6	1621	ne7	744	ne8	469	ne9	355	nea	497	pab	1175	pac	1351	pad	1296	pae	793				0
+Paladin Ear Drop D			1						paf	1489	neb	2434	neg	1600	ned	2462	nee	1271	nef	744												0
+Paladin Ear Drop			1						Paladin Ear Drop A	3817	Paladin Ear Drop B	3610	Paladin Ear Drop C	1849	Paladin Ear Drop D	724																0
+Sorc Ear Drop A			1						9wn	898	9yw	501	9bw	435	9gw	436	8ss	2491	8ls	1576	8cs	1002	8bs	775	8ws	902	7wn	983				0
+Sorc Ear Drop B			1						7yw	658	7bw	735	7gw	184	6ss	1637	6ls	1315	6cs	1469	6bs	765	6ws	368	ob6	1563	ob7	1307				0
+Sorc Ear Drop C			1						ob8	770	ob9	1195	oba	1444	obb	1246	obc	1802	obd	1678	obe	1165	obf	700								0
+Sorc Ear Drop			1						Sorc Ear Drop A	2733	Sorc Ear Drop B	3142	Sorc Ear Drop C	4126																		0
+Necro Ear Drop A			1						Rings	1661	Amulets	831	xlg	1264	xvg	580	xmg	732	xtg	831	xhg	1551	xlb	1239	xvb	580	xmb	732				0
+Necro Ear Drop B			1						xtb	950	xhb	1773	zlb	1417	zvb	664	zmb	837	ztb	633	zhb	1330	ulg	757	uvg	524	umg	1117				0
+Necro Ear Drop C			1						utg	1187	uhg	1070	ulb	875	uvb	885	umb	1240	utb	1370	uhb	1070	ulc	539	uvc	575	umc	1190				0
+Necro Ear Drop D			1						utc	4754	uhc	5246																				0
+Necro Ear Drop			1						Necro Ear Drop A	3503	Necro Ear Drop B	3064	Necro Ear Drop C	2977	Necro Ear Drop D	455																0
+Barb Ear Drop A			1						xap	668	xkp	1252	xlm	710	xhl	789	xhm	597	xrn	1428	xsk	1613	xui	668	xea	1336	xla	939				0
+Barb Ear Drop B			1						xtu	705	xng	705	xcl	784	xhn	784	xrs	1603	xpl	593	xlt	831	xld	1419	xth	1593	xul	981				0
+Barb Ear Drop C			1						xar	2016	xtp	1993	xh9	371	ci2	353	ci3	152	uap	498	ukp	1228	ulm	1310	uhl	1039	uhm	1041				0
+Barb Ear Drop D			1						urn	561	usk	1247	uui	464	uea	603	ula	904	utu	1299	ung	1299	ucl	1247	uhn	1130	urs	1247				0
+Barb Ear Drop E			1						upl	1218	ult	1218	uld	1406	uth	1119	uul	1119	uar	823	utp	1119	uh9	559	dr6	1122	dr7	298				0
+Barb Ear Drop F			1						dr8	892	dr9	330	dra	790	ba6	3016	ba7	1385	ba8	873	ba9	661	baa	925	drb	546	drc	583				0
+Barb Ear Drop G			1						drd	551	dre	506	drf	372	bab	2436	bac	2463	bad	1656	bae	1272	baf	745								0
+Barb Ear Drop			1						Barb Ear Drop A	1976	Barb Ear Drop B	1988	Barb Ear Drop C	1590	Barb Ear Drop D	1727	Barb Ear Drop E	1177	Barb Ear Drop F	893	Barb Ear Drop G	650										0
+Amazon Ear Drop A			1						9tk	911	9ta	799	9bk	508	9b8	393	9ja	2526	9pi	1016	9s9	786	9gl	915	9ts	884	8sb	1263				0
+Amazon Ear Drop B			1						8hb	1542	8lb	1352	8cb	860	8s8	747	8l8	774	8sw	748	8lw	1184	8lx	1352	8mx	665	8hx	774				0
+Amazon Ear Drop C			1						8rx	785	7tk	861	7ta	1120	7bk	398	7b8	591	7ja	1571	7pi	1434	7s7	1577	7gl	1182	7ts	482				0
+Amazon Ear Drop D			1						6sb	1381	6hb	1321	6lb	884	6cb	1273	6s7	972	6l7	491	6sw	728	6lw	297	6lx	1381	6mx	1273				0
+Amazon Ear Drop E			1						6hx	1282	6rx	668	am6	1141	am7	1027	ama	1794	amb	1571	amc	796	amf	1722								0
+Amazon Ear Drop			1						Amazon Ear Drop A	2583	Amazon Ear Drop B	1526	Amazon Ear Drop C	2300	Amazon Ear Drop D	1866	Amazon Ear Drop E	1725														0
+Assassin Ear Drop A			1						9ha	1245	9ax	1456	92a	926	9mp	805	9wa	834	9la	1456	9ba	926	9bt	716	9ga	834	9gi	806				0
+Assassin Ear Drop B			1						9cl	640	9sc	923	9qs	796	9ws	895	9sp	1384	9ma	1618	9mt	1029	9fl	895	9wh	927	9m9	895				0
+Assassin Ear Drop C			1						9gm	1060	9ss	1914	9sm	669	9sb	1211	9fc	1027	9cr	513	9bs	794	9ls	892	9wd	893	92h	1027				0
+Assassin Ear Drop D			1						9cm	829	9gs	932	9b9	965	9fb	933	9gd	1476	9dg	961	9di	843	9kr	415	9bl	724	9sr	1922				0
+Assassin Ear Drop E			1						9tr	1356	9br	667	9st	750	9p9	777	9b7	1546	9vo	862	9s8	667	9pa	1356	9h9	751	9wc	1269				0
+Assassin Ear Drop F			1						9ar	1693	9wb	1221	9xf	1071	9cs	527	9lw	592	9tw	593	9qr	937	7ar	1279	7wb	856	7xf	1233				0
+Assassin Ear Drop G			1						7cs	935	7lw	387	7tw	575	7qr	234	7ha	1146	7ax	1395	72a	1534	7mp	1149	7wa	468	7la	2178				0
+Assassin Ear Drop H			1						7ba	1620	7bt	1809	7ga	942	7gi	453	7cl	370	7sc	675	7qs	749	7ws	453	7sp	1580	7ma	1349				0
+Assassin Ear Drop I			1						7mt	1246	7fl	629	7wh	791	7m7	1632	7gm	285	7ss	1327	7sm	850	7sb	850	7fc	1632	7cr	760				0
+Assassin Ear Drop J			1						7bs	708	7ls	890	7wd	428	72h	1905	7cm	1530	7gs	1402	7b7	708	7fb	1050	7gd	428	7dg	952				0
+Assassin Ear Drop K			1						7di	617	7kr	392	7bl	282	7sr	1676	7tr	1347	7br	1504	7st	783	7p7	377	7o7	1676	7vo	1347				0
+Assassin Ear Drop L			1						7s8	2083	7pa	1561	7h7	1323	7wc	477	am8	982	am9	984	amd	1421	ame	1170								0
+Assassin Ear Drop M			1						Assassin Ear Drop A	1105	Assassin Ear Drop B	993	Assassin Ear Drop C	996	Assassin Ear Drop D	954	Assassin Ear Drop E	1186	Assassin Ear Drop F	751	Assassin Ear Drop G	921	Assassin Ear Drop H	952	Assassin Ear Drop I	1134	Assassin Ear Drop J	1008				0
+Assassin Ear Drop N			1						Assassin Ear Drop K	6281	Assassin Ear Drop L	3719																				0
+Assassin Ear Drop			1						Assassin Ear Drop M	8457	Assassin Ear Drop N	1543																				0
+Druid Ear Amazon			1						am6	922	am7	876	am8	853	am9	911	ama	1271	amb	1004	amc	670	amd	1125	ame	899	amf	1468				0
+Druid Ear Assassin A			1						9ar	1217	9wb	838	9xf	814	9cs	463	9lw	546	9tw	583	9qr	643	7ar	1016	7wb	721	7xf	959				0
+Druid Ear Assassin B			1						7cs	926	7lw	429	7tw	576	7qr	268																0
+Druid Ear Assassin			1						Druid Ear Assassin A	7800	Druid Ear Assassin B	2199																				0
+Druid Ear Barbarian			1						ba6	2220	ba7	886	ba8	699	ba9	544	baa	783	bab	1152	bac	1226	bad	1141	bae	876	baf	472				0
+Druid Ear Druid			1						dr6	1601	dr7	848	dr8	1751	dr9	614	dra	1500	drb	908	drc	823	drd	718	dre	704	drf	532				0
+Druid Ear Necromancer			1						ne6	2315	ne7	924	ne8	728	ne9	568	nea	817	neb	1201	neg	761	ned	1279	nee	914	nef	492				0
+Druid Ear Paladin			1						pa6	1475	pa7	781	pa8	1613	pa9	566	paa	1381	pab	836	pac	1022	pad	1186	pae	649	paf	490				0
+Druid Ear Sorceress			1						ob6	1243	ob7	877	ob8	687	ob9	832	oba	866	obb	1507	obc	1422	obd	1374	obe	793	obf	398				0
+Druid Ear Drop			1						Druid Ear Amazon	1	Druid Ear Assassin	1	Druid Ear Barbarian	1	Druid Ear Druid	1	Druid Ear Necromancer	1	Druid Ear Paladin	1	Druid Ear Sorceress	1										0
+SoE SPECIFIC DROPS START																																
 Dungeon 1 (N) Bow A	33	92	1						bow12	1	bow15	2	bow18	5	bow21	7	bow24	8	bow27	7	bow30	4	bow33	2	Act 1 (H) Junk	630						0
 Dungeon 1 (N) Bow B	33	92	1						bow15	1	bow18	2	bow21	5	bow24	7	bow27	8	bow30	7	bow33	4	bow36	2	Dungeon 1 (N) Bow A	770						0
 Dungeon 2 (N) Bow A	33	92	1						bow18	1	bow21	2	bow24	5	bow27	7	bow30	8	bow33	7	bow36	4	bow39	2	Dungeon 1 (N) Bow B	920						0
@@ -1119,7 +1181,7 @@ Dungeon 5 (H) Equip A	34	92	1						weap75	2	armo75	1	weap78	6	armo78	3	weap81	14
 Dungeon 5 (H) Equip B	34	92	1						weap78	2	armo78	1	weap81	6	armo81	3	weap84	14	armo84	7	weap87	2	armo87	1	Dungeon 5 (H) Equip A	1530						0
 Dungeon 5 (H) Equip C	34	92	1						weap81	2	armo81	1	weap84	6	armo84	3	weap87	14	armo87	7	weap87	1	armo87	1	Dungeon 5 (H) Equip B	1530						0
 Dungeon Cpot		92	2					0	rvl	1	Hpotion 4	2	Hpotion 5	4	Hpotion 6	8																0
-Dungeon Mythic or Charms		92	1					0	mjw	1	cm4	1																				0
+Dungeon Mythic or Charms		92	1					0	cm4	1	mywn	1	mywz	1	mywp	1																0
 Dungeon Terrors		92	1					6	troe	1	tror	1	troa	1																		0
 Dungeon Scarabs		92	1					0	scnm	2	scas	2	sccn	1																		0
 Dungeon Chisels		92	1					0	ccsa	3	ccpr	2																				0
@@ -1143,21 +1205,21 @@ Map Boss T2		88	5	983	983	983	1024	0	Act 5 (H) Equip C	55	Map Good t2	3	T2 Map D
 Map Boss T3 Key		89						1	sfoa	1	sfod	1	sfob	1	sfor	1																0
 Map Boss T3 Items		89	5	983	983	983	1024	0	Act 5 (H) Equip C	55	Map Good t3	3	T3 Map Drop	3	dcbl	8	Uncut Pristine Jewel T3	1														0
 Map Boss T3			-2						Map Boss T3 Items	1	Map Boss T3 Key	1																				0
-Runes 3 terror			1						r05s	3	r06s	2																				0
-Runes 4 terror			1						r07s	3	r08s	2	Runes 3 terror	1																		0
-Runes 5 terror			1						r09s	3	r10s	2	Runes 4 terror	4																		0
-Runes 6 terror			1						r11s	3	r12s	2	Runes 5 terror	6																		0
-Runes 7 terror			1						r13s	3	r14s	2	Runes 6 terror	8																		0
-Runes 8 terror			1						r15s	3	r16s	2	Runes 7 terror	18																		0
-Runes 9 terror			1						r17s	3	r18s	2	Runes 8 terror	36																		0
-Runes 10 terror			1						r19s	3	r20s	2	Runes 9 terror	72																		0
-Runes 11 terror			1						r21s	3	r22s	2	Runes 10 terror	144																		0
-Runes 12 terror			1						r23s	3	r24s	2	Runes 11 terror	212																		0
-Runes 13 terror			1						r25s	3	r26s	2	Runes 12 terror	302																		0
-Runes 14 terror			1						r27s	3	r28s	2	Runes 13 terror	434																		0
-Runes 15 terror			1						r29s	3	r30s	2	Runes 14 terror	588																		0
-Runes 16 terror			1						r31s	3	r32s	2	Runes 15 terror	790																		0
-Runes 17 terror			1						r33s	1	Runes 16 terror	1034																				0
+Runes 3 terror			1						r05	3	r06	2																				0
+Runes 4 terror			1						r07	3	r08	2	Runes 3 terror	1																		0
+Runes 5 terror			1						r09	3	r10	2	Runes 4 terror	4																		0
+Runes 6 terror			1						r11	3	r12	2	Runes 5 terror	6																		0
+Runes 7 terror			1						r13	3	r14	2	Runes 6 terror	8																		0
+Runes 8 terror			1						r15	3	r16	2	Runes 7 terror	18																		0
+Runes 9 terror			1						r17	3	r18	2	Runes 8 terror	36																		0
+Runes 10 terror			1						r19	3	r20	2	Runes 9 terror	72																		0
+Runes 11 terror			1						r21	3	r22	2	Runes 10 terror	144																		0
+Runes 12 terror			1						r23	3	r24	2	Runes 11 terror	212																		0
+Runes 13 terror			1						r25	3	r26	2	Runes 12 terror	302																		0
+Runes 14 terror			1						r27	3	r28	2	Runes 13 terror	434																		0
+Runes 15 terror			1						r29	3	r30	2	Runes 14 terror	588																		0
+Runes 16 terror			1						r31	3	r32	2	Runes 15 terror	790																		0
+Runes 17 terror			1						r33	1	Runes 16 terror	1034																				0
 Terror currency		87	1					0	csor	22	ooal	33	etor	1																		0
 Terror scarab		87	1					0	scnm	2	scas	2	sccn	1																		0
 Terror chisel		87	1					0	ccsa	2	ccpr	2																				0
@@ -1169,7 +1231,7 @@ Ethereal Terror T1		87	1					0	Runes 17 terror	1																						0
 Ethereal Terror T2		88	2					1	Runes 17 terror	1																						0
 Ethereal Terror T3		89	3					1	Runes 17 terror	1																						0
 Ethereal Terror T4		90	4					1	Runes 17 terror	1																						0
-Terror Jewelry		87	1					0	rin	8	amu	4	jew	2	cm3	2	cm2	2	cm1	2	cm4	1	mjw	1								0
+Terror Jewelry		87	1					0	Rings	8	Amulets	4	jew	2	cm3	2	cm2	2	cm1	2	cm4	1	mywn	1	mywz	1	mywp	1				0
 Resplendence Terror T1		87	2	1200	0	0	0	0	Act 5 (H) Equip C	5	Act 5 (H) Bow B	5	Terror Jewelry	1																		0
 Resplendence Terror T2		88	3	1200	0	0	0	1	Act 5 (H) Equip C	5	Act 5 (H) Bow B	5	Terror Jewelry	1																		0
 Resplendence Terror T3		89	4	1200	0	0	0	1	Act 5 (H) Equip C	5	Act 5 (H) Bow B	5	Terror Jewelry	1																		0
@@ -1177,25 +1239,22 @@ Resplendence Terror T4		90	5	1200	0	0	0	1	Act 5 (H) Equip C	5	Act 5 (H) Bow B	5	
 Zhar Terrors			1					0	troe	1	tror	1	troa	1																		0
 Zhar (H)		85	-2					0	Zhar Terrors	1	Map Boss T3	1																				0
 Ureh Boss		85	-2					0	Map Boss T3	1																						0
-Lazarus Card			1					39	fa11	1																						
-Lazarus Uniq			1					0	Mark of Fate	3	Temporalis	4	Indigon	6	Tides	8	Sanctuarys Demise	16	Lachdanans Sacrifice	20	Amalgamation	46										
-UberLazarus			-3					0	Lazarus Uniq	1	Lazarus Card	1	Ascendancy Tier 4	1																		0
 Haphesto Quest Items (H)			5	800	800	900	1024	3	"gld,mul=2048"	340	Act 5 (H) Equip A	461	Act 5 (H) Junk	121	Act 5 (H) Good	70																0
 Haphesto Quest (H)			-2						hffd	1	Haphesto Quest Items (H)	1																				0
-BELOW ADD OR REMOVE ROW																																0
-Larzuk Puzzlebox N HAS TO BE ON																																0
-ROW NUMBER 1762 OR EVERYTHING																																0
-WILL GO TO SHIT																																0
+Superior H2H Cinder			1					95	hfcr	5																						
+Superior Champ Cinder			1					90	hfmx	2	hfcr	8																				
+Superior Unique Cinder			1					80	hfmx	5	hfcr	15																				
 Cinder or Cluster Unique		87	1					0	hfmx	1	hfcr	4																				0
 Cinder or Cluster Champion		87	1					0	hfmx	1	hfcr	7																				0
 Cinder or Cluster H2H		87	1					0	hfmx	1	hfcr	10																				0
 Superior Abyss Cpot		87	2					0	rvl	1	Hpotion 4	2	Hpotion 5	4	Hpotion 6	8																0
-Superior Abyss Citem		87	1	900	830	850	1024	0	gld	55	Act 5 (H) Equip C	36	Map Good t3	4	Cinder or Cluster Champion	8																0
+Superior Abyss Citem		87	1	900	830	850	1024	0	gld	55	Act 5 (H) Equip C	36	Map Good t3	4																		0
 Superior Abyss Uitem		87	1	960	830	850	1024	0	Act 5 (H) Equip C	50	Map Good t3	4	Cinder or Cluster Unique	8																		0
 Superior Abyss Sacred		87	1					3	sror	1																						0
-Superior Horde H2H		87	1					70	gld	297	Act 5 (H) Equip C	226	Act 1 (H) Junk	275	Map Good t3	50	Cinder or Cluster H2H	25	Superior Abyss Sacred	1												0
-Superior Horde Champ		87	-2					0	Superior Abyss Citem	1	Superior Abyss Cpot	3																				0
-Superior Horde Unique		87	-3					0	Superior Abyss Uitem	1	Superior Abyss Cpot	2																				0
+Superior Horde H2H Items		87	1					70	gld	297	Act 5 (H) Equip C	226	Act 1 (H) Junk	275	Map Good t3	50	Superior Abyss Sacred	1														0
+Superior Horde H2H		87	-2					0	Superior Horde H2H Items	1	Superior H2H Cinder	1																				
+Superior Horde Champ		87	-3					0	Superior Abyss Citem	1	Superior Abyss Cpot	1	Superior Champ Cinder	1																		0
+Superior Horde Unique		87	-3					0	Superior Abyss Uitem	1	Superior Abyss Cpot	1	Superior Unique Cinder	1																		0
 LS Horde Uitem t1		87	1	800	800	800	1024	0	Act 5 (H) Equip C	58	Map Good t1	4	Cinder or Cluster Unique	3																		0
 LS Horde Uitem t2		88	1	800	800	800	1024	0	Act 5 (H) Equip C	58	Map Good t2	4	Cinder or Cluster Unique	3																		0
 LS Horde Uitem t3		89	1	800	800	800	1024	0	Act 5 (H) Equip C	58	Map Good t3	4	Cinder or Cluster Unique	3																		0
@@ -1270,6 +1329,27 @@ Horde Act 2 (H) Unique		72	-3					0	Horde Act 2 (H) UItem	1	Act 2 (H) Cpot C	2		
 Horde Act 3 (H) Unique		77	-3					0	Horde Act 3 (H) UItem	1	Act 3 (H) Cpot C	2																				0
 Horde Act 4 (H) Unique		80	-3					0	Horde Act 4 (H) UItem	1	Act 4 (H) Cpot B	2																				0
 Horde Act 5 (H) Unique		85	-3					0	Horde Act 5 (H) UItem	1	Act 5 (H) Cpot C	2																				0
+Herald Uitem t1		87	1	800	800	800	1024	0	Act 5 (H) Equip C	58	Map Good t1	4																				0
+Herald Uitem t2		88	1	800	800	800	1024	0	Act 5 (H) Equip C	58	Map Good t2	4																				0
+Herald Uitem t3		89	1	800	800	800	1024	0	Act 5 (H) Equip C	58	Map Good t3	4																				0
+Herald Uitem t4		92	1	800	800	800	1024	0	Act 5 (H) Equip C	58	Map Good t3	4																				0
+Herald Citem t1		87	1	800	800	800	1024	0	"gld,mul=1280"	60	Act 5 (H) Equip C	37	Map Good t1	4																		0
+Herald Citem t2		88	1	800	800	800	1024	0	"gld,mul=1280"	60	Act 5 (H) Equip C	37	Map Good t2	4																		0
+Herald Citem t3		89	1	800	800	800	1024	0	"gld,mul=1280"	60	Act 5 (H) Equip C	37	Map Good t3	4																		0
+Herald Citem t4		92	1	800	800	800	1024	0	"gld,mul=1280"	60	Act 5 (H) Equip C	37	Map Good t3	4																		0
+Herald T1 H2H	35	87	1					94	gld	316	Act 5 (H) Equip C	241	Act 1 (H) Junk	316	Map Good t1	31																0
+Herald T2 H2H	36	88	1					94	gld	316	Act 5 (H) Equip C	241	Act 1 (H) Junk	316	Map Good t2	31																0
+Herald T3 H2H	37	89	1					94	gld	316	Act 5 (H) Equip C	241	Act 1 (H) Junk	316	Map Good t3	31																0
+Herald T4 H2H	37	92	1					94	gld	316	Act 5 (H) Equip C	241	Act 1 (H) Junk	316	Map Good t3	31																0
+Herald Champ T1	38	87	-2					0	Herald Citem t1	1	Act 5 (H) Cpot C	3																				0
+Herald Champ T2	39	88	-2					0	Herald Citem t2	1	Act 5 (H) Cpot C	3																				0
+Herald Champ T3	40	89	-2					0	Herald Citem t3	1	Act 5 (H) Cpot C	3																				0
+Herald Champ T4	40	89	-2					0	Herald Citem t4	1	Act 5 (H) Cpot C	3																				0
+Herald Unique T1	41	87	-3					0	Herald Uitem t1	1	Act 5 (H) Cpot C	2																				0
+Herald Unique T2	42	88	-3					0	Herald Uitem t2	1	Act 5 (H) Cpot C	2																				0
+Herald Unique T3	43	89	-3					0	Herald Uitem t3	1	Act 5 (H) Cpot C	2																				0
+Herald Unique T4	43	89	-3					0	Herald Uitem t4	1	Act 5 (H) Cpot C	2																				0
+SoE SPECIFIC DROPS END																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
@@ -1626,140 +1706,60 @@ REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
 REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-REMOVE IF YOU ADD ROW ABOVE																																0
-Hatred Runes 1			1						r01s	3	r02s	2																				0
-Hatred Runes 2			1						r03s	3	r04s	2	Hatred Runes 1	2																		0
-Hatred Runes 3			1						r05s	3	r06s	2	Hatred Runes 2	4																		0
-Hatred Runes 4			1						r07s	3	r08s	2	Hatred Runes 3	5																		0
-Hatred Runes 5			1						r09s	3	r10s	2	Hatred Runes 4	6																		0
-Hatred Runes 6			1						r11s	3	r12s	2	Hatred Runes 5	11																		0
-Hatred Runes 7			1						r13s	3	r14s	2	Hatred Runes 6	22																		0
-Hatred Runes 8			1						r15s	3	r16s	2	Hatred Runes 7	45																		0
-Hatred Runes 9			1						r17s	3	r18s	2	Hatred Runes 8	90																		0
-Hatred Runes 10			1						r19s	3	r20s	2	Hatred Runes 9	180																		0
-Hatred Runes 11			1						r21s	3	r22s	2	Hatred Runes 10	360																		0
-Hatred Runes 12			1						r23s	3	r24s	2	Hatred Runes 11	533																		0
-Hatred Runes 13			1						r25s	3	r26s	2	Hatred Runes 12	759																		0
-Hatred Runes 14			1						r27s	3	r28s	2	Hatred Runes 13	1085																		0
-Hatred Runes 15			1						r29s	3	r30s	2	Hatred Runes 14	1470																		0
-Hatred Runes 16			1						r31s	3	r32s	2	Hatred Runes 15	1978																		0
-Hatred Runes 17			1						r33s	1	Hatred Runes 16	2585																				0
-Larzuk Puzzlebox N				0																												0
+UBER BOSSES HARDCODED TCs																																0
+START																																0
+Asc Drop T4			1					0	Ascendancy Tier 4	1																						0
+Normal Eye TC			1					75	Terrors Eye	25																						0
+Diablo Clone N Card			1					99	fa02	1																						0
+Diablo Clone N Uniques			1					0	Overlords Helm	10	Dark Abyss	20	Aidans Scar	25	Itheraels Path	45																0
+Diablo Clone N			-4					0	Diablo Clone N Uniques	1	Diablo Clone N Card	1	Annihilus	1	Normal Eye TC	1																0
+Uber Eye TC			1					75	Uber Terrors Eye	25																						0
+Diablo Clone U Card			1					99	fa02	1																						0
+Diablo Clone U Uniques			1					0	Progenesis	6	Hateforge	13	Abyssus	21	Hadriels Hand	25	Hellward	35														0
+Diablo Clone U			-4					0	Diablo Clone U Uniques	1	Diablo Clone U Card	1	Annihilus	1	Uber Eye TC	1																0
+Rathma Items N			1					0	Band of Skulls	8	The Third Eye	12	Rathmas Hand	20	Melding of the flesh	25	Cage of the Unsullied	35														0
+Rathma N			-3					0	Rathma Items N	1	cwss	1																				0
+Rathma Singularity U			1					85	Singularity	15																						0
+Rathma Items U			1					0	The Eternity Shroud	8	Gaze of the Abyss	12	Indigon	18	Grip of Mendeln	25	Linarians Touch	37														0
+Rathma U			-3					0	Rathma Items U	1	Rathma Singularity U	1	cwss	1																		0
+Lucion Card N			1					99	fa05	1																						0
+Lucion Screams N			1					0	Screams Single Def	8	Screams Single Off	4	Screams Double	1																		0
+Lucion Voices N			1					0	Voices 2	125	Voices 3	25	Voices 4	5																		0
+Lucion Uniques N			1					0	Lucion Screams N	85	Hatewrought	10	Lucion Voices N	5																		0
+Lucion N			-2					0	Lucion Uniques N	1	Lucion Card N	1																				0
+Lucion Card U			1					97	fa05	3																						0
+Lucion Screams U			1					0	Screams Single Def	8	Screams Single Off	4	Screams Double	2																		0
+Lucion Voices U			1					0	Voices 2	125	Voices 3	25	Voices 4	5																		0
+Lucion Uniques U			1					0	Lucion Screams U	90	Lucion Voices U	10																				0
+Lucion U			-2					0	Lucion Uniques U	1	Lucion Card U	1																				0
+Lazarus Scripture			1					85	orsc	15																						0
+Lazarus Card N			1					39	fa11	1																						0
+Lazarus Uniq N			1					0	Temporalis	5	Tides	10	Sanctuarys Demise	18	Lachdanans Sacrifice	22	Amalgamation	45														0
+Lazarus N			-2					0	Lazarus Uniq N	1	Lazarus Card N	1																				0
+Lazarus Awakened			1					88	Awakened Enlighten	2	Awakened Enhance	6	Awakened Empower	4																		0
+Lazarus Card U			1					24	fa11	1																						0
+Lazarus Uniq U			1					0	Original Sin	4	The Shattered Eye	10	Soul Ascension	18	Bonemeld	26	Frostvein	42														0
+Lazarus U			-3					0	Lazarus Uniq U	1	Lazarus Card U	1	Lazarus Awakened	1																		0
+UBER BOSSES HARDCODED TCs END																																0
+Hatred Runes 1			1						r01	3	r02	2																				0
+Hatred Runes 2			1						r03	3	r04	2	Hatred Runes 1	2																		0
+Hatred Runes 3			1						r05	3	r06	2	Hatred Runes 2	4																		0
+Hatred Runes 4			1						r07	3	r08	2	Hatred Runes 3	5																		0
+Hatred Runes 5			1						r09	3	r10	2	Hatred Runes 4	6																		0
+Hatred Runes 6			1						r11	3	r12	2	Hatred Runes 5	11																		0
+Hatred Runes 7			1						r13	3	r14	2	Hatred Runes 6	22																		0
+Hatred Runes 8			1						r15	3	r16	2	Hatred Runes 7	45																		0
+Hatred Runes 9			1						r17	3	r18	2	Hatred Runes 8	90																		0
+Hatred Runes 10			1						r19	3	r20	2	Hatred Runes 9	180																		0
+Hatred Runes 11			1						r21	3	r22	2	Hatred Runes 10	360																		0
+Hatred Runes 12			1						r23	3	r24	2	Hatred Runes 11	533																		0
+Hatred Runes 13			1						r25	3	r26	2	Hatred Runes 12	759																		0
+Hatred Runes 14			1						r27	3	r28	2	Hatred Runes 13	1085																		0
+Hatred Runes 15			1						r29	3	r30	2	Hatred Runes 14	1470																		0
+Hatred Runes 16			1						r31	3	r32	2	Hatred Runes 15	1978																		0
+Hatred Runes 17			1						r33	1	Hatred Runes 16	2585																				0
+OTHER HARDCODED TCs START																																0
+Larzuk Pbox N row 1762 				0																												0
 Larzuk Puzzlebox NM				2000	10																											0
 Larzuk Puzzlebox H				1000	10																											0
 Orb of Extraction N				0																												0
@@ -1780,7 +1780,7 @@ Lillith Mirror H				15000	100																											0
 Vial of Lightsong N				22500	100																											0
 Vial of Lightsong NM				11250	100																											0
 Vial of Lightsong H				3000	100																											0
-Corrupted Zone WSS				75																												0
+Corrupted Zone WSS				150																												0
 Unique Map Monsters				7500	10																											0
 Unique Map MapBoss				4500																												0
 Rathma Jawbone N				0	100																											0
@@ -1805,11 +1805,19 @@ Demonic Cube NM				2000	10																											0
 Demonic Cube H				1000	10																											0
 Corrupted Zone T1 Maps				150	1																											0
 UberAncients		90	6	980	985	990	1024	0	Act 5 (H) Equip C	800	Jewelry C	100	Runes 17 equiv	30	T3 Map Drop	10	T2 Map Drop	10	New orbs T3	5	Mythic or Charms	8	Fate Card T3 Map	20	Hatred Orbs T3 Map	20	unpj	3				0
-ShadowOfMendeln		90	6	970	980	990	1024	0	Act 5 (H) Equip C	787	Act 5 (H) Good	45	Act 5 (H) Junk	75	Runes 17 equiv	10	wss	15	Jewelry C	30	rtmv	30	Fate Card T3 Map	8								0
-Hatred Orb Accessories			1						rin	2	amu	2	jew	3	cm4	1	cm3	2	cm2	2	cm1	2	mjw	1								0
+ShadowOfMendeln		90	6	970	980	990	1024	0	Act 5 (H) Equip C	787	Act 5 (H) Good	45	Act 5 (H) Junk	75	Runes 17 equiv	10	wss	15	Jewelry C	30	Fate Card T3 Map	6										0
+Hatred Orb Accessories			1						Rings	2	Amulets	2	jew	3	cm4	1	cm3	2	cm2	2	cm1	2	mywn	1	mywz	1	mywp	1				0
 Hatred Orb Equipment			1						Act 5 (H) Weap C	1	Act 5 (H) Armo C	1																				0
 Hatred Orb Essences			1						Perfect Tier Essences	15	Greater Tier Essences	35	Base Tier Essences	50																		0
 Hatred Orb Currency			1						etor	1	imrn	25	lbox	50	csor	200	ooal	259	Chisels	270	Scarabs	270										0
 Hatred Orb Runes			1						Hatred Runes 17	1																						0
 Unused Mapstat			1						wss	1																						0
 Hatred Orb Fate Cards			1						Fate Card Tier 0	1	Fate Card Tier 1	6	Fate Card Tier 2	14	Fate Card Tier 3	22	Fate Card Tier 4	26	Fate Card Tier 5	31												0
+Emotions T0			1					0	le13	10	le12	30	le11	60																		0
+Emotions T1			1					0	le10	20	le09	35	le08	45																		0
+Emotions T2			1					0	le07	25	le06	25	le05	25	le04	25																0
+Emotions T3			1					0	le03	33	le02	33	le01	33																		0
+Emotions			1					0	Emotions T0	2	Emotions T1	16	Emotions T2	31	Emotions T3	51																0
+T3 Frag Terror or Resurrection			1					0	frtr	1	frrt	1																				0
+T3 Frag Decay or Void			1					0	frde	1	frvd	1																				0
+T4 All Frags			1					0	frtr	1	frrt	1	frvd	1	frde	1																0

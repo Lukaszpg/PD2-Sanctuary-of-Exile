@@ -157,7 +157,7 @@ The Gavel of Pain	100	1		1	1	53	45	9gm	Martel de Fer			5	5000				inv9gmu				hit-
 Bloodletter	100	1		1	1	38	30	9ss	Gladius			5	5000	cred	cred						dmg-norm		12	45	att		90	90	lifesteal		8	8	stamdrain		10	10	swing2		-40	-40	dmg%		280	340	skill	128	2	4	skill	151	2	3	dur		30	30									splash	358	100	1			0
 Coldsteel Eye	100	1		1	1	39	31	9sm	Cutlass			5	5000	dgry			invscmu				stupidity		1	1	freeze		1	1	melee-crit-chance		75	100	dur		50	50	dmg%		225	275	swing2		20	20	manasteal		6	6	dmg-cold	50	50	80	melee-crit-multiplier		10	10									splash	358	100	1			0
 Hexfire	100	1		1	1	41	33	9sb	Shamshir			5	5000				invsbru				cast2		25	25	ignore-ac		1	1	res-fire		25	25	res-fire-max		5	5	dmg-norm		35	40	dmg%		180	200	fireskill		2	3																	splash	358	100	1			0
-Blade of Ali Baba	100	1		1	1	43	35	9fc	Tulwar			5	5000	cred	cred						sock		2	3	mag%/lvl	8			mana		15	15	dmg%		60	120	dex		5	15																									splash	358	100	1			0
+Blade of Ali Baba	100	1		1	1	43	35	9fc	Tulwar			5	5000	cred	cred						sock		2	3	mag%		50	100	mana		15	15	dmg%		60	120	dex		5	15																									splash	358	100	1			0
 Ginther's Rift	100	1		1	1	45	37	9cr	Dimensional Blade			5	5000	cblu			inv9cru				red-mag		7	12	swing2		30	30	rep-dur	20			dur		40	40	dmg-mag		75	180	dmg%		150	250																					splash	358	100	1			0
 Headstriker	100	1		1	1	47	39	9bs	Battle Sword			5	5000	bwht	bwht						noheal		1	1	str		15	15	melee-crit-chance		100	125	dmg/lvl	8			dmg%		150	200	swing2		20	20	melee-crit-multiplier		20	25																	splash	358	100	1			0
 Plague Bearer	100	1		1	1	49	41	9ls	Rune Sword			5	5000				inv9lsu				hit-skill	92	5	14	dmg-pois	75	1024	1024	dmg-norm		10	45	dmg%		150	250	res-pois		45	45	skill	238	4	5	swing1		30	30																	splash	358	100	1			0
@@ -187,7 +187,7 @@ Razorswitch	100	1		1	1	36	28	8ss	Jo Stalf			5	5000	lpur							cast3		40	40	thorn
 Ribcracker	100	1		1	1	39	31	8ls	Quarterstaff			5	5000	lblu	lblu						dmg-norm		30	65	dmg%		200	300	crush		50	50	dex		15	15	crush-efficiency		30	40	ac%		100	100	balance2		50	50	swing2		50	50	dur		100	100									splash	358	100	1			0
 Chromatic Ire	100	1		1	1	43	35	8cs	Cedar Staff			5	5000				invcstu				allskills		3	3	res-all		25	40	cast1		45	45	light-thorns		20	20	hp%		20	25	skill	61	1	2	skill	63	1	2	skill	65	1	2	cast-skill	17	10	6									splash	358	100	1			0
 Warpspear	100	1		1	1	47	39	8bs	Gothic Staff			5	5000	cblu	cblu						allskills		3	3	ignore-ac		1	1	skill	54	3	3	cast-skill	55	25	10	skill	58	3	3	ac-miss		250	250	skill	369	2	3	cast3		55	55													splash	358	100	1			0
-Skullcollector	100	1		1	1	49	41	8ws	Rune Staff			5	5000	blac	blac		inv8wsu				mana%		20	20	mana-kill		10	15	allskills		2	3	mag%/lvl	8			nec		2	2	cast3		60	60	cast-skill	68	3	25																	splash	358	100	1			0
+Skullcollector	100	1		1	1	49	41	8ws	Rune Staff			5	5000	blac	blac		inv8wsu				mana%		20	20	mana-kill		10	15	allskills		2	3	mag%		50	100	nec		2	2	cast3		60	60	cast-skill	68	3	25																	splash	358	100	1			0
 Skystrike	100	1		1	1	36	28	8sb	Edge Bow			5	5000								dmg-ltng		1	250	att		100	100	enr		10	10	swing3		30	30	dmg%		150	200	crit-skill	56	4	8	ama		1	2																							0
 Riphook	100	1		1	1	39	31	8hb	Razor Bow			5	5000	cred	cred						openwounds		30	30	dmg%		220	260	slow		10	10	mana		35	35	swing2		50	50	lifesteal		7	10	Deep-Wounds		50	50																							0
 Kuko Shakaku	100	1		1	1	41	33	8lb	CedarBow			5	5000	lpur	lpur		inv8lbu				explosivearrow		7	7	dmg%		150	180	pierce		50	50	dmg-fire		40	180	skilltab	0	3	3	mana-kill		2	2																											0
@@ -217,7 +217,7 @@ Spiritforge	100	1		1	1	43	35	xng	Linked Mail			3	5000								light		4	4	hp/lvl	1
 Crow Caw	100	1		1	1	45	37	xcl	Tigulated Mail			3	5000								openwounds		35	35	ac%		150	180	dex		20	30	Deep-Wounds		70	70	swing2		20	20	dmg%		50	80	pierce		30	30																							0
 Shaftstop	100	1		1	1	46	38	xhn	Mesh Armor			3	5000	dgry							ac-miss		250	250	red-dmg%		20	30	hp		100	140	ac%		180	220																																			0
 Duriel's Shell	100	1		1	1	49	41	xrs	Cuirass			3	5000	oran	oran						str		15	15	ac/lvl	10			hp/lvl		8	12	ac%		160	200	res-fire		20	20	res-ltng		20	20	res-pois		20	20	res-cold		50	50	nofreeze		1	1	dur		100	100											0
-Skullder's Ire	100	1		1	1	50	42	xpl	Russet Armor			3	5000								allskills		1	1	mag%/lvl		8	12	ac%		160	200	dur		60	60	red-mag		10	15	rep-dur	20			*vit		-10	-10	*enr		-10	-10																			0
+Skullder's Ire	100	1		1	1	50	42	xpl	Russet Armor			3	5000								allskills		1	1	mag%		100	150	ac%		160	200	dur		60	60	red-mag		10	15	rep-dur	20																													0
 Guardian Angel	100	1		1	1	53	45	xlt	Templar Coat			3	5000	lgry	lgry						light		4	4	allskills		1	2	ac%		180	200	block2		30	30	block		20	20	att-dem/lvl	28			res-fire-max		4	6	res-cold-max		4	6	res-ltng-max		4	6	res-pois-max		4	6											0
 Toothrow	100	1		1	1	56	48	xld	Sharktooth Armor			3	5000	bwht	whit						Deep-Wounds		300	350	ac		40	60	str		20	20	openwounds		40	40	res-fire		15	15	ac%		160	220	dur		15	15	melee-crit-chance		50	75																			0
 Atma's Wail	100	1		1	1	59	51	xth	Embossed Plate			3	5000								dex		15	15	regen		20	30	mana%		20	30	balance2		30	30	ac/lvl	16			dur		50	50	ac%		120	160	mag%		25	25	allskills		1	1	cast2		20	20											0
@@ -365,7 +365,7 @@ Halaberd's Reign	100	1		1	1	85	77	bae	conqueror crown			3	5000	blac							ac%		1
 Warriv's Warder	100	1		1		49	41	uuc	heater			3	5000	dred			invwarrivwarder				ac		100	150	oskill	dodge	6	8	regen-stam		75	75	move2		20	30	block		-100	-100	res-all		35	35	crush		20	20	abs-ltng		5	5																			0
 Spike Thorn	100	1		1	1	78	70	upk	blade barrier			5	5000	dyel	dyel		invspku				ac%		120	150	thorns/lvl	240			dur		250	250	balance2		30	30	red-dmg%		15	25	dmg-norm		50	80																											0
 Dracul's Grasp	100	1		1	1	84	76	uvg	vampirebone gloves			5	5000	dred	dred						ac%		90	120	lifesteal		8	12	openwounds		25	25	Deep-Wounds		240	320	heal-kill		5	10	str		20	30																											0
-Frostwind	100	1		1	1	78	70	7fc	hydra edge			5	5000	cblu	cblu		invlsdu				dmg%		220	270	freeze		4	4	half-freeze		1	1	dmg-cold	150	237	486	swing2		25	25	aura	resist cold	6	6	oskill	230	8	10	coldskill		2	3													splash	358	100	1			0
+Frostwind	100	1		1	1	78	70	7ls	cryptic sword			5	5000	cblu	cblu		invlsdu				dmg%		220	270	freeze		4	4	half-freeze		1	1	dmg-cold	150	237	486	swing2		25	25	aura	resist cold	6	6	oskill	230	8	10	coldskill		2	3													splash	358	100	1			0
 Templar's Might	100	1		8	1	82	74	uar	sacred armor			5	5000	cgrn	cgrn		invaaru				ac%		170	220	balance2		20	20	ac-miss		250	300	stam		40	50	str		20	30	vit		20	30	curse-effectiveness		20	20	aura	98	6	8	skill-buff-duration		20	25															0
 Eschuta's temper	100	1		1	1	80	72	obc	eldritch orb			5	5000	cred							allskills		2	3	cast2		40	40	extra-fire		10	20	extra-ltng		10	20	enr		20	30	cast-skill	blaze	18	25	skill	teleport	4	5																							0
 Firelizard's Talons	100	1		1	1	75	67	7lw	feral claws			5	5000								dmg%		230	270	swing2		15	15	dmg-fire		236	480	res-fire		30	50	fireskill		3	4	pierce-fire		10	15	block-skill	Blaze	25	40																	splash	358	100	1			0
@@ -401,10 +401,10 @@ Rainbow Facet	100	1		1	1	85	49	jew	jewel			3	5000								dmg-cold	3	24	38	pierce
 Rainbow Facet	100	1		1	1	85	49	jew	jewel			3	5000								dmg-fire		17	45	pierce-fire		3	5	extra-fire		3	5																																							0
 Rainbow Facet	100	1		1	1	85	49	jew	jewel			3	5000								dmg-pois	50	187	187	pierce-pois		3	5	extra-pois		3	5																																							0
 Hellfire Torch	100	1		255		120	75	cm2	charm			3	5000			flptrch	invtrch	item_gem	12	item_gem	randclassskill2		0	6	vit		30	60	enr		10	20	res-all		10	20	light		4	8																															0
-Itheraels Path	100	1		0	1	131	85	utb	mirrored boots			5	5000				dcloneboots				ac		40	60	cast2		20	20	move2		20	20	dex		10	15	vit		10	15	balance2		20	20	faster-open-wounds		10	15																					1	Secret1Hint	0
-Overlords Helm	100	1		0	1	131	85	uhl	Giant Conch			3	5000	cred			dclonehelm				pierce-phys		15	15	lifesteal		5	8	ac		460	680	str		20	30	curse-effectiveness		-20	-20	vit		15	15	dex		15	15	attack-strikes		1	1																	1	Secret1Hint	0
-Dark Abyss	100	1		0	1	131	85	uth	Lacquered Plate			5	5000	blac			dclonearmor				ac%		150	250	heal-kill		4	6	mana-kill		4	6	res-cold		60	60	res-fire		-30	-30	cast2		50	50	allskills		1	1	ease		-20	-20																	1	Secret1Hint	0
-Aidans Scar	100	1		0	1	131	85	7qr	Scissors Suwayyah			5	5000	blac			dcloneclaw				dmg%		440	480	swing2		40	40	skilltab	19	4	4	dmg-min		30	30	indestruct		1	1	hit-skill	442	25	31	vit		-20	-30	att/lvl	12			curse-effect		8	10									splash	358	100	1	1	Secret1Hint	0
+Itheraels Path	100	1		0	1	131	85	utb	mirrored boots			5	5000				dcloneboots				ac		40	60	cast2		20	20	move2		20	20	dex		10	15	vit		10	15	balance2		20	20	faster-open-wounds		10	15																							0
+Overlords Helm	100	1		0	1	131	85	uhl	Giant Conch			3	5000	cred			dclonehelm				pierce-phys		15	15	lifesteal		5	8	ac		460	680	str		20	30	curse-effectiveness		-20	-20	vit		15	15	dex		15	15	attack-strikes		1	1																			0
+Dark Abyss	100	1		0	1	131	85	uth	Lacquered Plate			5	5000	blac			dclonearmor				ac%		150	250	heal-kill		4	6	mana-kill		4	6	res-cold		60	60	res-fire		-30	-30	cast2		50	50	allskills		1	1	ease		-20	-20																			0
+Aidans Scar	100	1		0	1	131	85	7qr	Scissors Suwayyah			5	5000	blac			dcloneclaw				dmg%		440	480	swing2		40	40	skilltab	19	4	4	dmg-min		30	30	indestruct		1	1	hit-skill	442	25	31	vit		-20	-30	att/lvl	12			curse-effect		8	10									splash	358	100	1			0
 Hadriels Hand	100	1		0	1	131	85	7bs	Conquest Sword			5	5000	cred			dclonesword				dmg%		450	500	swing2		30	30	hit-skill	447	25	30	dmg-fire		400	750	dex		20	30	indestruct		1	1	dmg-max		50	50	curse-effect		8	10													splash	358	100	1	1	Secret1Hint	0
 True Silver	100	1		1	1	24	20	am5	Maiden Javelin			3	5000	bwht			truesilver				dmg%		80	120	mag%		25	45	swing2		40	40	crush		10	15	dmg/lvl	18																											splash	358	100	1			0
 Quetzalcoatl	100	1		1	1	35	29	dr2	Hawk Helm			3	5000	cred			Quetzalcoatl				ac%		50	80	dru		1	2	cast2		10	10	heal-kill		2	4	res-cold		10	25	cooldown-reduction		15	25																											0
@@ -416,9 +416,9 @@ Tempest	100	1		1	1	28	25	ob6	Glowing Orb			3	5000	dgld			sorcorb				allskills		1
 Dclone Trophy	100	0		0		130	1	cm1	charm			3	5000			flpflag	invflag	item_charm	12	item_charm	hp		20	20	state	dcloneset	1	1	dclone-clout		1	1																																							0
 Maxlevel Trophy	100	0		0		130	1	cm1	charm			3	5000			flpflag	invflag	item_charm	12	item_charm	hp		20	20	state	maxlevelset	1	1	maxlevel-clout		1	1																																							0
 Dev Charm	100	0		0		130	1	cm1	charm			3	5000			flpcap	devcharm	item_cap	12	item_cap	hp		20	20	state	devaura	1	1	dev-clout		1	1																																							0
-Band of Skulls	100	1		0	1	131	90	rbe	Troll Belt			5	5000				invbsk				ac%		100	150	gethit-skill	Bone Armor	8	28	res-mag		10	15	red-dmg%		10	10	sock		1	1	phys-taken-as-mag		5	10																									1	Secret2Hint	0
-Cage of the Unsullied	100	1		0	1	131	90	rar	Boneweave			5	5000	lgry			invuns				ac%		200	300	res-all		15	20	sock		6	6	curse-effect		10	15																																	1	Secret2Hint	0
-The Third Eye	100	1		0	1	131	90	ram	Amulet			5	5000	oran	oran		invamu				allskills		1	1	cast2		20	20	spell-projectiles		1	1	cast-skill	706	35	25	enr		40	50	sock		1	1	light		-4	-4																					1	Secret2Hint	0
+Band of Skulls	100	1		0	1	131	90	rbe	Troll Belt			5	5000				invbsk				ac%		100	150	gethit-skill	Bone Armor	8	28	res-mag		10	15	red-dmg%		10	10	sock		1	1	phys-taken-as-mag		5	10																											0
+Cage of the Unsullied	100	1		0	1	131	90	rar	Boneweave			5	5000	lgry			invuns				ac%		200	300	res-all		15	20	sock		6	6	curse-effect		10	15																																			0
+The Third Eye	100	1		0	1	131	90	ram	Amulet			5	5000	oran	oran		invamu				allskills		1	1	cast2		20	20	spell-projectiles		1	1	cast-skill	706	35	25	enr		40	50	sock		1	1	light		-4	-4																							0
 Magefist	100	1		1	1	31	23	tgl	Light Gauntlets			5	5000	lgry	lgry						cast3		20	20	regen-mana		10	25	poisskill		1	1	dmg-pois	75	204	204	ac		10	10	ac%		20	30																											0
 Magefist	100	1		1	1	31	23	tgl	Light Gauntlets			5	5000	lgry	lgry						cast3		20	20	regen-mana		10	25	ltngskill		1	1	dmg-ltng		1	45	ac		10	10	ac%		20	30																											0
 Magefist	100	1		1	1	31	23	tgl	Light Gauntlets			5	5000	lgry	lgry						cast3		20	20	regen-mana		10	25	coldskill		1	1	dmg-cold		10	18	ac		10	10	ac%		20	30																											0
@@ -432,7 +432,7 @@ Stalkers Cull	100	1		1	1	87	65	7tw	Runic Talons			5	5000	dgry			stalkerscull				
 Purgatory	100	1		4	1	87	75	utp	Archon Plate			3	5000	cred			purgatory				block		20	20	block2		20	20	red-mag		16	24	dmg%/eth		60	60	mag%		40	65	rep-dur	25			ac%		220	260																							0
 Raekors Virtue	100	1		3	1	87	78	baf	Guardian Crown			5	5000	lgld			raekorsvirtue				bar		2	2	skill	Double Throw	2	3	ac%		140	180	skill	133	2	3	manasteal		5	8	dex		20	30	maxcurse		1	1	curse-effectiveness		25	25	dmg%		40	60															0
 Nightmares Feast	100	1		1	1	50	42	drf	Dream Spirit			5	5000	cred			nightmarefeast				noheal		1	1	skilltab	16	2	4	ac%		130	160	balance2		40	40	hp%		30	35	regen		-30	-30	splash%/missinghp%		2	2	lifesteal-cap		25	25	attack-strikes		1	1															0
-Zhar the Mad Map	100	1		0	1	80	80	t51	t51			5	5000				invmapzhar				map-glob-density		100	120	map-play-addxp		10	20	map-play-mag-gold%		50	100	map-mon-dropcharms		4	6	map-mon-hp%		40	50	map-mon-phys-as-extra-pois	125	50	100	map-play-res-all		-10	-10	map-play-regen		-100	-50	map-play-balance1		-30	-20	static-modifier-display	1304	1	1	map-mon-ed%		20	20							0
+Zhar the Mad Map	100	1		0	1	80	80	t51	t51			5	5000				invmapzhar				map-glob-density		100	120	map-play-addxp		10	20	map-play-mag-gold%		50	100	map-mon-dropcharms		4	6	map-mon-hp%		40	50	map-mon-phys-as-extra-pois	125	50	100	map-play-res-all		-10	-10	map-play-regen		-100	-50	map-play-balance1		-30	-20	static-modifier-display	1405	1	1	map-mon-ed%		20	20							0
 Warlord of Blood Map	100	1		0	1	80	80	t52	t52			5	5000				invmaphellcaves				map-glob-density		100	120	map-play-addxp		20	30	map-play-mag-gold%		25	50	map-mon-hp%		20	30	map-mon-phys-as-extra-fire		50	100	map-mon-velocity%		20	30	map-mon-crush		5	10	map-play-block		-10	-5	map-glob-add-monsters	1398	1354	1354															0
 Akarats Devotion	100	1		1	1	87	74	7qs	Seraph Rod			5	5000	whit			akaratdevotion				pal		2	2	dmg%		240	270	swing2		40	40	skill	112	3	4	mag%		25	25	regen		10	15	hit-skill	112	25	35																	splash	358	100	1			0
 Cyclopean Roar	100	1		1	1	34	28	ba6	Jawbone Visor			3	5000	lgld			Cyclopean				ac%		90	145	leapspeed		20	20	move2		20	20	cast-skill	Battle Cry	8	6	skilltab	14	2	3	crush		20	20																											0
@@ -517,7 +517,7 @@ Reserved for vanilla PD2																																																								
 Reserved for vanilla PD2																																																																							0
 Reserved for vanilla PD2																																																																							0
 Reserved for vanilla PD2																																																																							0
-Cains	100	0		0	1	131	1	cm1	charm			3	5000			flpmss	invcnws	item_gem	12	item_gem	addxp		250	400	mag%/lvl	4																																													0
+Cains	100	0		0	1	131	1	cm1	charm			3	5000			flpmss	invcnws	item_gem	12	item_gem	addxp		250	400																																															0
 Original Sin	100	1		0	1	131	90	atrg	Ring	1		5	5000				invsin				aura-hidden	626	1	1	static-modifier-display	1378	1	1																																											0
 Kratos Fury	100	1		34	1	87	75	mgb	Mythic Belt	1		5	5000				invlrzg				ac%		100	120	kill-skill	659	15	1	max-rage		2	4	str-and-vit		15	20																																			0
 Mageblood Base	100	1		3	1	87	90	mgb	Mythic Belt	1		5	5000				invmgb				ac%		150	200	res-all-max		3	3	res-all		25	25	red-dmg		15	15	red-dmg%		15	15	res-phys-max		3	3																											0
@@ -537,13 +537,13 @@ Voices 2	100	1		0	1	131	1	jew	jewel	1		3	5000				invvoices				voices-slots		2	2	
 Arma Blade Replica	100	1		0	1	99	54	7cr2	Two Hand Phase Blade			5	5000	oran			invarmageddonblade				crit-skill	225	4	50	equipped-skill	593	30	30	allskills		1	2	block		20	30	dmg%		280	320	pierce-fire		20	30	res-fire-max		5	10	all-stats		6	6																			0
 Widespread Destruction	100	1		2	1	87	1	mywn	mythical nephrite	1		5	5000				invwsds				inc-splash-radius		15	20	jewel-limit		2	2																																											0
 Whispering Skull	100	1		1	1	87	80	nef	bloodlord skull	1		5	5000	dgry			invwhsk				nec		2	3	noheal		1	1	pierce		20	25	extra-magi		20	25	ac%		140	190	slow		25	25	skill-aoe		10	15																							0
-Deaths Poise	100	1		1	1	87	75	irin	Ring	1		5	5000				invdhpo				aura-hidden	637	1	1	crush		10	20	dmg%		25	30	static-modifier-display	1382	1	1																																			0
+Deaths Poise	100	1		1	1	87	75	irin	Iron Ring	1		5	5000				invdhpo				aura-hidden	637	1	1	crush		10	20	static-modifier-display	1382	1	1																																							0
 The Veinpiercer	100	1		1	1	87	80	baf	Guardian Crown			5	5000	dred			invthvp				bar		1	2	ac%		160	180	dmg%		50	60	attack-strikes		1	1	att/lvl	12			skill	139	2	3																											0
 Rainbow Facet Mag	100	1		1	1	85	49	jew	jewel			3	5000								dmg-mag		20	50	pierce-mag		3	5	extra-magi		3	5																																							0
 Magefist	100	1		1	1	31	23	tgl	Light Gauntlets			5	5000	lgry	lgry						cast3		20	20	regen-mana		10	25	magskill		1	1	dmg-pois	75	204	204	ac		10	10	ac%		20	30																											0
 Tempered Flesh	100	1		3	1	87	1	mywp	mythical pyrope	1		3	5000								aura-hidden	629	1	1	static-modifier-display	1383	1	1	jewel-limit		1	1																																							0
 One With Nothing	100	1		3	1	87	1	mywn	mythical nephrite	1		3	5000								aura-hidden	630	1	1	static-modifier-display	1384	1	1	jewel-limit		1	1																																							0
-Empowered Spirit	100	1		3	1	87	1	mywn	mythical nephrite	1		3	5000								aura-hidden	631	1	1	static-modifier-display	1385	1	1																																											0
+Empowered Spirit	100	1		3	1	87	1	mywn	mythical nephrite	1		3	5000								aura-hidden	631	1	1	static-modifier-display	1385	1	1	jewel-limit		1	1																																							0
 Headhunter	100	1		1	1	87	90	uhc	Colossus Girdle	1		5	5000				invheha				kill-skill	639	3	1	kill-skill	640	3	1	hp%		10	15	str		40	55	dex		40	55																															0
 Halo of the Justicar	100	1		1	1	87	85	ph3	Pious Helmet	1		5	5000				invhotj				attack-strikes		1	1	extra-magi		10	15	ac		350	450	pal		2	3	indestruct		1	1	magskill		1	2																											0
 Halo of the Justicar	100	1		1	1	87	85	ph3	Pious Helmet	1		5	5000				invhotj				cooldown-reduction		15	20	dmg%		60	80	ac		350	450	pal		2	3	indestruct		1	1	inc-splash-radius		20	25																											0
@@ -610,7 +610,7 @@ Screams Double	100	1		1	1	131	80	utbe	Utility Belt	1		5	5000				invsotd				rando
 Baals Pass	100	1		1	1	87	65	rbrg	Ring	1		5	5000				invpass				res-cold		10	15	fireskill		1	1	extra-fire		5	10																																							0
 Baals Respite	100	1		2	1	87	65	tprg	Ring	1		5	5000				invrespite				res-fire		10	15	ltngskill		1	1	extra-ltng		5	10																																							0
 Baals Grip	100	1		1	1	87	65	sprg	Ring	1		5	5000				invgrip				res-ltng		10	15	coldskill		1	1	extra-cold		5	10																																							0
-The Taming	100	1		0	1	131	85	prrg	Ring	1		5	5000				invttam				aura-hidden	694	1	1	static-modifier-display	1994	1	1	res-all		10	15	allskills		1	1																																			0
+The Taming	100	1		0	1	131	85	prrg	Ring	1		5	5000				invttam				aura-hidden	694	1	1	static-modifier-display	1994	1	1	res-all		10	15	allskills		1	1																																	1	TamingHint	0
 Rathpith Globe	100	1		1	1	87	70	uuc	Heater			3	5000	dred			invrath				aura-hidden	690	1	1	static-modifier-display	1987	1	1	block		25	30	allskills		1	1	cast3		15	20	ac%		150	200																											0
 Svalinn	100	1		1	1	87	80	uts	Ward	1		3	5000	dblu			invsva				ac%		180	220	block		10	20	aura-hidden	691	1	1	static-modifier-display	1988	1	1	ac-miss		350	400																															0
 Ascendancy Cairn	100	1		1	1	0	1	ascc	charm	1	1	3	5000				invascc																																																						0
@@ -674,7 +674,7 @@ The Archon	100	1		1	1	87	55	utrg	Unset Ring	1		5	5000				invpowring				random-po
 The Titan	100	1		1	1	87	55	utrg	Unset Ring	1		5	5000				invendring				random-pool	5	3	3																																															0
 The Unchained	100	1		1	1	87	55	utrg	Unset Ring	1		5	5000				invfrenzring				random-pool	6	3	3																																															0
 Mentors Gift	100	1		5	1	42	23	lsam	Lapis Amulet			5	5000				invmentors				addxp		50	60	allskills		1	1																																											0
-Tabula Rasa	100	1		1	1	45	1	smer	Simple Robe			5	5000	whit			invtabula				sock		6	6	add-xp-per-socket		5	5	static-modifier-display	2190	1	1																																							0
+Tabula Rasa	100	1		1	1	45	1	smer	Simple Robe			5	5000	whit			invtabula				sock		6	6	add-xp-per-socket		5	5	static-modifier-display	2196	1	1																																							0
 Moreinas Gaze	100	1		1	1	87	1	mywn	mythic nephrite			3	5000				invmoreina				dmg%		40	40	swing3		15	15	projectile-crit-chance		20	25	jewel-limit	9	4	4																																			0
 Horazons Epiphany	100	1		1	1	87	1	mywz	mythic pyrope			3	5000				invhorep				cast3		10	10	spell-crit-chance		10	15	spell-crit-multiplier		3	5	jewel-limit		4	4																																			0
 Combat Focus	100	1		3	1	87	1	mywp	mythical pyrope	1		3	5000				invcombatf				aura-hidden	872	1	1	static-modifier-display	2189	1	1	jewel-limit		1	1																																							0
@@ -683,3 +683,4 @@ Bonemeld	100	1		0	1	131	75	pram	Pearlescent Amulet	1		5	5000				invbonemeld				a
 Soul Ascension	100	1		0	1	131	80	ulg	Bramble Mitts	1		5	5000				invsoulasc				cast-skill-hidden	875	100	1	static-modifier-display	2191	1	1	cast3		20	25	ac%		120	150	max-consumed-souls		0	10																													1	secretHintLazarus	0
 The Eternity Shroud	100	1		0	1	131	80	tro2	Silk Robe	1		5	5000				invetersh				max-power-charge		1	1	skill-aoe		15	20	cast-skill-hidden	876	100	1	hit-skill-hidden	876	100	1	static-modifier-display	2192	1	1	charge-duration		20	30	ac		150	200																					1	Secret2Hint	0
 Frostvein	100	1		0	1	131	65	6l7	crusader bow	1		5	5000				invshatcov				explode-cold	12	50	10	crit-skill	369	4	40	crit-skill	64	4	35	pierce-cold		10	15	dmg-cold	50	350	700	projectile-crit-chance		75	125																											0
+Blackheart	100	1		6	1	12	1	irin	Iron Ring	1		5	5000				invblackheart				dmg-mag		15	25	regen		3	6	slow		5	10																																							0

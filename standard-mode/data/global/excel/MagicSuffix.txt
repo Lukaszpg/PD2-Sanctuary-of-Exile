@@ -800,11 +800,11 @@ of Defending	797	100	1	1	45		20				30	251	red-dmg%		8	14											tors	shld				
 of Defending	798	101	1	1	65		40				20	251	red-dmg%		5	10											belt	helm													10000
 of Protecting	799	102	1	1	65		40				20	251	red-dmg%		14	20											tors	shld													15000
 of Guardianship	800	104	1	1	70		56				10	251	red-dmg%		20	25											tors	shld													20000
-of Savagery	801	100	1	1	18	58	15				20	252	melee-crit-chance		15	25											weap							staf	wand	orb					0
-of Devastation	802	100	1	1	28	68	25				20	252	melee-crit-chance		26	35											weap							staf	wand	orb					0
-of Havoc	803	100	1	1	38		35				20	252	melee-crit-chance		36	50											weap							staf	wand	orb					0
-of Destruction	804	102	1	1	48		45				20	252	melee-crit-chance		51	75											weap							staf	wand	orb					0
-of Desolation	805	102	1	1	58		55				20	252	melee-crit-chance		76	100											weap							staf	wand	orb					0
+of Savagery	801	100	1	1	18	58	15				20	252	melee-crit-chance		15	25											mele							staf	wand	orb	miss				0
+of Devastation	802	100	1	1	28	68	25				20	252	melee-crit-chance		26	35											mele							staf	wand	orb	miss				0
+of Havoc	803	100	1	1	38		35				20	252	melee-crit-chance		36	50											mele							staf	wand	orb	miss				0
+of Destruction	804	102	1	1	48		45				20	252	melee-crit-chance		51	75											mele							staf	wand	orb	miss				0
+of Desolation	805	102	1	1	58		55				20	252	melee-crit-chance		76	100											mele							staf	wand	orb	miss				0
 of Bleeding	806	100	1	1	18	58	15				20	252	openwounds		10	10	Deep-Wounds		8	12							weap	misl						staf	wand	orb					0
 of Siphoning	807	100	1	1	28	68	25				20	252	openwounds		10	10	Deep-Wounds		15	20							weap	misl						staf	wand	orb					0
 of Gory	808	100	1	1	38		35				20	252	openwounds		10	10	Deep-Wounds		33	46							weap	misl						staf	wand	orb					0
@@ -836,18 +836,18 @@ Maxlevel Clout	833	100	0																						1	dgrn															0
 of the Bear	834	1	1	1	30		24				20	24	knock		1	1											misl														0
 of the Lamprey	835	101	1	1	55		43				70	27	lifesteal		6	9									1	cred	misl							orb							0
 of the Vampire	836	100	1	1	56		48				70	28	manasteal		6	9									1	cred	misl														0
-Dummy	837				1		1				50	318	map-mon-dropjewelry		1	2											t1m	t2m													0
-of the Jeweler	838				1		1				50	318	map-mon-dropjewelry		2	3											t2m	t3m													0
-of the Jeweler	839				1		1				50	318	map-mon-dropjewelry		3	4											t3m														0
-of the Smith	840	1	1	1	1		1				90	318	map-mon-dropweapons		3	4											t1m	t2m													0
-of the Smith	841	1	1	1	1		1				90	318	map-mon-dropweapons		4	5											t2m	t3m													0
-of the Smith	842	1	1	1	1		1				90	318	map-mon-dropweapons		5	6											t3m														0
-of the Armorer	843	1	1	1	1		1				90	318	map-mon-droparmor		2	3											t1m	t2m													0
-of the Armorer	844	1	1	1	1		1				90	318	map-mon-droparmor		4	5											t2m	t3m													0
-of the Armorer	845	1	1	1	1		1				90	318	map-mon-droparmor		6	7											t3m														0
-of the Crafter	846	1	1	1	1		1				50	318	map-mon-dropcrafting		2	3											t1m	t2m													0
-of the Crafter	847	1	1	1	1		1				50	318	map-mon-dropcrafting		3	4											t2m	t3m													0
-of the Crafter	848	1	1	1	1		1				50	318	map-mon-dropcrafting		4	5											t3m														0
+Dummy	837				1		1				0	318	map-mon-dropjewelry		1	2											t1m	t2m													0
+of the Jeweler	838				1		1				0	318	map-mon-dropjewelry		2	3											t2m	t3m													0
+of the Jeweler	839				1		1				0	318	map-mon-dropjewelry		3	4											t3m														0
+of the Smith	840	1	0	1	1		1				0	318	map-mon-dropweapons		3	4											t1m	t2m													0
+of the Smith	841	1	0	1	1		1				0	318	map-mon-dropweapons		4	5											t2m	t3m													0
+of the Smith	842	1	0	1	1		1				0	318	map-mon-dropweapons		5	6											t3m														0
+of the Armorer	843	1	0	1	1		1				0	318	map-mon-droparmor		2	3											t1m	t2m													0
+of the Armorer	844	1	0	1	1		1				0	318	map-mon-droparmor		4	5											t2m	t3m													0
+of the Armorer	845	1	0	1	1		1				0	318	map-mon-droparmor		6	7											t3m														0
+of the Crafter	846	1	0	1	1		1				0	318	map-mon-dropcrafting		2	3											t1m	t2m													0
+of the Crafter	847	1	0	1	1		1				0	318	map-mon-dropcrafting		3	4											t2m	t3m													0
+of the Crafter	848	1	0	1	1		1				0	318	map-mon-dropcrafting		4	5											t3m														0
 of the Adventurer	849			1	1		1				0	320	map-glob-arealevel		1	1											t1m	t2m	t3m	t4m											0
 of Radiance	850	1	1	1	15	55	11				10	25	light		3	3	att		30	60							rod	miss	helm	tors	misl			wand	staf						0
 of the Fox	851	1	1	1	17		13				30	26	hp		6	10											ring														0
@@ -968,15 +968,15 @@ of Disintegration	965	1	1		1		1				180	165	map-play-ac%		-75	-60	map-glob-densit
 of Fumbling	966	1	1		1		1				180	314	map-play-block		-30	-15	map-glob-density		26	36	map-play-mag-gold%		30	40			t1m	t2m													0
 of Bumbling	967	1	1		1		1				180	314	map-play-block		-45	-30	map-glob-density		36	46	map-play-mag-gold%		60	70			t2m	t3m													0
 of Blundering	968	1	1		1		1				180	314	map-play-block		-60	-45	map-glob-density		46	50	map-play-mag-gold%		80	100			t3m	t4m													0
-of the Smith	969	1	1		1		1				180	318	map-mon-dropweapons		4	5											t1m	t2m													0
-of the Smith	970	1	1		1		1				180	318	map-mon-dropweapons		6	7											t2m	t3m													0
-of the Smith	971	1	1		1		1				180	318	map-mon-dropweapons		8	10											t3m														0
-of the Armorer	972	1	1		1		1				180	318	map-mon-droparmor		4	5											t1m	t2m													0
-of the Armorer	973	1	1		1		1				180	318	map-mon-droparmor		6	7											t2m	t3m													0
-of the Armorer	974	1	1		1		1				180	318	map-mon-droparmor		8	10											t3m														0
-of the Crafter	975	1	1		1		1				180	318	map-mon-dropcrafting		3	4											t1m	t2m													0
-of the Crafter	976	1	1		1		1				180	318	map-mon-dropcrafting		4	5											t2m	t3m													0
-of the Crafter	977	1	1		1		1				180	318	map-mon-dropcrafting		6	7											t3m														0
+of the Smith	969	1	0		1		1				0	318	map-mon-dropweapons		4	5											t1m	t2m													0
+of the Smith	970	1	0		1		1				0	318	map-mon-dropweapons		6	7											t2m	t3m													0
+of the Smith	971	1	0		1		1				0	318	map-mon-dropweapons		8	10											t3m														0
+of the Armorer	972	1	0		1		1				0	318	map-mon-droparmor		4	5											t1m	t2m													0
+of the Armorer	973	1	0		1		1				0	318	map-mon-droparmor		6	7											t2m	t3m													0
+of the Armorer	974	1	0		1		1				0	318	map-mon-droparmor		8	10											t3m														0
+of the Crafter	975	1	0		1		1				0	318	map-mon-dropcrafting		3	4											t1m	t2m													0
+of the Crafter	976	1	0		1		1				0	318	map-mon-dropcrafting		4	5											t2m	t3m													0
+of the Crafter	977	1	0		1		1				0	318	map-mon-dropcrafting		6	7											t3m														0
 of the Archmage	978	101	1	1	49		41				20	9	cast3		30	30											rod	orb	club					staf							0
 of Life Everlasting	979	102	1	1	45		37				40	1	red-dmg		10	25											shld	tors													0
 of Fortification	980	100	1		61		53				30	2	red-mag		12	16											tors	shld													0
@@ -1026,90 +1026,95 @@ of Tranquility	1023	100	1	1	52		47				20	320	regen-mana		20	30											orb	wan
 of Insight	1024	100	1	1	14		14				40	320	regen-mana		10	20											staf														0
 of Focus	1025	100	1	1	30		28				40	320	regen-mana		20	30											staf														0
 of Tranquility	1026	101	1	1	52		47				20	320	regen-mana		30	40											staf														0
-of Regeneration	1021	100	1	1	14		14				40	320	regen		5	10											orb	wand													0
-of Regeneration	1022	100	1	1	30		28				40	320	regen		10	20											orb	wand													0
-of Regeneration	1023	100	1	1	52		47				20	320	regen		20	30											orb	wand													0
-of Regeneration	1024	100	1	1	14		14				40	320	regen		10	20											staf														0
-of Regeneration	1025	100	1	1	30		28				40	320	regen		20	30											staf														0
-of Regeneration	1026	101	1	1	52		47				20	320	regen		30	40											staf														0
-of Control	1027	1	1	1	21		19				20	321	block		6	12											glov														0
-of Discipline	1028	1	1	1	41		37				20	321	block		12	16											glov														0
-of Momentum	1027	1	1	1	21		19				20	321	block2		10	10											glov														0
-of Evasion	1028	102	1	1	41		37				20	321	block2		20	20											glov														0
-of Protecting	1029	102	1	1	65		40				20	251	red-dmg%		10	15											helm							circ							15000
-of Evisceration	1030	104	1	3	45		37				25	14	dmg-max		41	63									1	blac	weap							staf	wand	orb					0
-of the Squid	1031	104	1	3	40		30				20	26	hp		61	80									1	cred	amul														0
-of Acceleration	1032	104	1	3	51		43				10	35	move3		40	40											boot														0
-of the Archmage	1033	104	1	3	49		41				10	9	cast3		30	30											tors	shld													0
-of Frostward	1034	104	1	3	52		47				5	11	nofreeze		1	1											tors	shld													0
-of the Magus	1035	104	1	3	49		41				25	9	cast3		20	20											belt	amul	glov												0
-																																									0
-of Infamy		100	1	1	89		85				10	7	swing1		20	20											mjwn	mjwd													0
-of Temper		100	1	1	89		85				10	14	dmg-max		16	20									1	blac	mjwn	mjwd													0
-of Razor-sharpness		100	1	1	89		85				10	15	dmg-min		11	16									1	whit	mjwn	mjwd													0
-of Wind		100	1	1	87		85				10	17	dex		14	16											mjwn	mjwd													0
-of Crusade		100	1	1	87		85				10	18	balance1		15	15											mjwp	mjwd													0
-of the Phoenix		100	1	1	87		85				10	19	regen		9	13											mjwp	mjwd													0
-of the Genius		100	1	1	87		85				10	23	enr		14	16											mjwz	mjwd													0
-of Prime		100	1	1	89		85				10	26	hp		21	30											mjwp	mjwd													0
-of the Titan		100	1	1	87		85				10	31	str		14	16											mjwp	mjwd													0
-of Crystalising		100	1	1	89		85				10	10	cold-min		7	8	cold-max		21	25	cold-len		50	50	1	dblu	mjwn	mjwd													0
-of Carbonising		100	1	1	89		85				10	12	fire-min		41	55	fire-max		71	90					1	dred	mjwn	mjwd													0
-of Electrocuting		100	1	1	89		85				10	13	ltng-min		1	1	ltng-max		141	180					1	dyel	mjwn	mjwd													0
-of Finesse		100	1	1	90		85				10	400	cast3		3	5											mjwz	mjwd													0
-of Nirvana		100	1	1	87		85				10	401	regen-mana		5	10											mjwz	mjwd													0
-of Chalybeous		100	1	1	87		85				10	402	mana%		3	8											mjwz	mjwd													0
-of Puncture		100	1	1	89		85				10	403	pierce		3	5											mjwn	mjwd													0
-of Occultism		100	1	1	90		85				10	408	curse-effect		1	2											mjwz	mjwd													0
-of Influence		100	1	1	90		85				10	408	aura-effect		1	2											mjwz	mjwd													0
-of Grandmaster		100	1	1	90		85				10	413	skill-aoe		1	2											mjwz	mjwd													0
-																																									0
-of Potency		100	1	1	90		85				10	414	spell-crit-multiplier		12	14											mjwz	mjwd													0
-of the Leadership		100	1	1	90		85				10	414	summon-crit-multiplier		12	14											mjwz	mjwd													0
-of Archery		100	1	1	90		85				10	414	projectile-crit-multiplier		12	14											mjwn	mjwd													0
-of Demolishing		100	1	1	90		85				10	414	melee-crit-multiplier		12	14											mjwp	mjwn	mjwd												0
-of the Apocalypse		100	1	1	90		85				10	415	crit-strike-multiplier		8	10											mjwd														0
-																																									0
-of Annihilation		100	1	1	90		85				10	416	spell-crit-chance		10	14											mjwz	mjwd													0
-of the Hordes		100	1	1	90		85				10	416	summon-crit-chance		10	14											mjwz	mjwd													0
-of Archery		100	1	1	90		85				10	416	projectile-crit-chance		10	14											mjwn	mjwd													0
-of Weight		100	1	1	90		85				10	416	melee-crit-chance		10	14											mjwp	mjwn	mjwd												0
-of Menace		100	1	1	90		85				10	417	crit-strike-chance		8	12											mjwd														0
-																																									0
-																																									0
-of Wind		100	1	1	87		85				20	31	dex		7	10											ocha														0
-of Crusade		100	1	1	87		85				10	18	balance3		15	15											ocha														0
-of Prime		100	1	1	92		85				30	26	hp		46	50											ocha														0
-of the Titan		100	1	1	87		85				20	31	str		7	10											ocha														0
-of the Cheetah		100	1	1	87		85				10	35	move3		10	10											ocha														0
-of Temper		100	1	1	89		85				30	14	dmg-max		4	5											ocha														0
-of Crystalising		100	1	1	89		85				10	10	cold-min		20	24	cold-max		36	44	cold-len		25	25	1	dblu	ocha														0
-of Carbonising		100	1	1	89		85				10	12	fire-min		23	29	fire-max		42	56					1	dred	ocha														0
-of Electrocuting		100	1	1	89		85				10	13	ltng-min		1	1	ltng-max		69	91					1	dyel	ocha														0
-of the Genius		100	1	1	87		85				20	31	enr		7	10											ocha														0
-																																									0
-of Incidence		100	1	1	30	89	28				30	404	skill-frequency		1	5											belt														0
-of Occurrence		100	1	1	70		65				20	404	skill-frequency		6	10											belt														0
-of Prevalence		100	1	1	89		85				10	404	skill-frequency		11	20											belt														0
-																																									
-of Expertise		100	1	1	30	89	28				30	407	skill-aoe		3	5											glov														0
-of Mastery		100	1	1	70		65				20	407	skill-aoe		6	8											glov														0
-of Grandmastery		100	1	1	89		85				10	407	skill-aoe		9	12											glov														0
-																																									0
-of Occultism		100	1	1	89		85				10	405	curse-effect		3	5											ring														0
-of Influence		100	1	1	89		85				10	406	aura-effect		5	7											amul														0
-																																									
-of the Nimbleness		1	1	1	17		20				40	9	cast1		5	5											tors	shld	ashd	belt	glov										5000
-																																									
-of Reinforcement		100	1	1	1		1				20	322	map-mon-pdr%		10	14	map-glob-density		18	20	map-play-addxp		20	25			t1m	t2m													0
-of Fortification		100	1	1	1		1				20	322	map-mon-pdr%		15	20	map-glob-density		22	25	map-play-addxp		30	35			t2m	t3m													0
-of Invulnerability		100	1	1	1		1				20	322	map-mon-pdr%		21	25	map-glob-density		26	30	map-play-addxp		45	50			t3m	t4m													0
-																																									
-of Cleansing		100	1	1	1		1				20	323	map-mon-pois-length		15	20	map-glob-density		14	16	map-play-addxp		20	24			t1m	t2m													
-of Purging		100	1	1	1		1				20	323	map-mon-pois-length		21	25	map-glob-density		18	20	map-play-addxp		25	30			t2m	t3m													
-of Purification		100	1	1	1		1				20	323	map-mon-pois-length		26	30	map-glob-density		21	25	map-play-addxp		31	35			t3m	t4m													
-of Savagery		100	1	1	18	58	15				20	252	projectile-crit-chance		10	14											misl														0
-of Devastation		100	1	1	28	68	25				20	252	projectile-crit-chance		15	25											misl														0
-of Havoc		100	1	1	38		35				20	252	projectile-crit-chance		26	35											misl														0
-of Destruction		102	1	1	48		45				20	252	projectile-crit-chance		36	50											misl														0
-of Desolation		102	1	1	58		55				20	252	projectile-crit-chance		51	75											misl														0
+of Regeneration	1027	100	1	1	14		14				40	320	regen		5	10											orb	wand													0
+of Regeneration	1028	100	1	1	30		28				40	320	regen		10	20											orb	wand													0
+of Regeneration	1029	100	1	1	52		47				20	320	regen		20	30											orb	wand													0
+of Regeneration	1030	100	1	1	14		14				40	320	regen		10	20											staf														0
+of Regeneration	1031	100	1	1	30		28				40	320	regen		20	30											staf														0
+of Regeneration	1032	101	1	1	52		47				20	320	regen		30	40											staf														0
+of Control	1033	1	1	1	21		19				20	321	block		6	12											glov														0
+of Discipline	1034	1	1	1	41		37				20	321	block		12	16											glov														0
+of Momentum	1035	1	1	1	21		19				20	321	block2		10	10											glov														0
+of Evasion	1036	102	1	1	41		37				20	321	block2		20	20											glov														0
+of Protecting	1037	102	1	1	65		40				20	251	red-dmg%		10	15											helm							circ							15000
+of Evisceration	1038	104	1	3	45		37				25	14	dmg-max		41	63									1	blac	weap							staf	wand	orb					0
+of the Squid	1039	104	1	3	40		30				20	26	hp		61	80									1	cred	amul														0
+of Acceleration	1040	104	1	3	51		43				10	35	move3		40	40											boot														0
+of the Archmage	1041	104	1	3	49		41				10	9	cast3		30	30											tors	shld													0
+of Frostward	1042	104	1	3	52		47				5	11	nofreeze		1	1											tors	shld													0
+of the Magus	1043	104	1	3	49		41				25	9	cast3		20	20											belt	amul	glov												0
+	1044																																								0
+of Infamy	1045	100	1	1	89		85				10	7	swing1		20	20											mjwn	mjwd													0
+of Temper	1046	100	1	1	89		85				10	14	dmg-max		16	20									1	blac	mjwn	mjwd													0
+of Razor-sharpness	1047	100	1	1	89		85				10	15	dmg-min		11	16									1	whit	mjwn	mjwd													0
+of Wind	1048	100	1	1	87		85				10	17	dex		14	16											mjwn	mjwd													0
+of Crusade	1049	100	1	1	87		85				10	18	balance1		15	15											mjwp	mjwd													0
+of the Phoenix	1050	100	1	1	87		85				10	19	regen		9	13											mjwp	mjwd													0
+of the Genius	1051	100	1	1	87		85				10	23	enr		14	16											mjwz	mjwd													0
+of Prime	1052	100	1	1	89		85				10	26	hp		21	30											mjwp	mjwd													0
+of the Titan	1053	100	1	1	87		85				10	31	str		14	16											mjwp	mjwd													0
+of Crystalising	1054	100	1	1	89		85				10	10	cold-min		7	8	cold-max		21	25	cold-len		50	50	1	dblu	mjwn	mjwd													0
+of Carbonising	1055	100	1	1	89		85				10	12	fire-min		41	55	fire-max		71	90					1	dred	mjwn	mjwd													0
+of Electrocuting	1056	100	1	1	89		85				10	13	ltng-min		1	1	ltng-max		141	180					1	dyel	mjwn	mjwd													0
+of Finesse	1057	100	1	1	90		85				10	400	cast3		3	5											mjwz	mjwd													0
+of Nirvana	1058	100	1	1	87		85				10	401	regen-mana		5	10											mjwz	mjwd													0
+of Chalybeous	1059	100	1	1	87		85				10	402	mana%		3	8											mjwz	mjwd													0
+of Puncture	1060	100	1	1	89		85				10	403	pierce		3	5											mjwn	mjwd													0
+of Occultism	1061	100	1	1	90		85				10	408	curse-effect		1	2											mjwz	mjwd													0
+of Influence	1062	100	1	1	90		85				10	408	aura-effect		1	2											mjwz	mjwd													0
+of Grandmaster	1063	100	1	1	90		85				10	413	skill-aoe		1	2											mjwz	mjwd													0
+	1064																																								0
+of Potency	1065	100	1	1	90		85				10	414	spell-crit-multiplier		12	14											mjwz	mjwd													0
+of the Leadership	1066	100	1	1	90		85				10	414	summon-crit-multiplier		12	14											mjwz	mjwd													0
+of Archery	1067	100	1	1	90		85				10	414	projectile-crit-multiplier		12	14											mjwn	mjwd													0
+of Demolishing	1068	100	1	1	90		85				10	414	melee-crit-multiplier		12	14											mjwp	mjwn	mjwd												0
+of the Apocalypse	1069	100	1	1	90		85				10	415	crit-strike-multiplier		8	10											mjwd														0
+	1070																																								0
+of Annihilation	1071	100	1	1	90		85				10	416	spell-crit-chance		10	14											mjwz	mjwd													0
+of the Hordes	1072	100	1	1	90		85				10	416	summon-crit-chance		10	14											mjwz	mjwd													0
+of Archery	1073	100	1	1	90		85				10	416	projectile-crit-chance		10	14											mjwn	mjwd													0
+of Weight	1074	100	1	1	90		85				10	416	melee-crit-chance		10	14											mjwp	mjwn	mjwd												0
+of Menace	1075	100	1	1	90		85				10	417	crit-strike-chance		8	12											mjwd														0
+	1076																																								0
+	1077																																								0
+of Wind	1078	100	1	1	87		85				20	31	dex		7	10											ocha														0
+of Crusade	1079	100	1	1	87		85				10	18	balance3		15	15											ocha														0
+of Prime	1080	100	1	1	92		85				30	26	hp		46	50											ocha														0
+of the Titan	1081	100	1	1	87		85				20	31	str		7	10											ocha														0
+of the Cheetah	1082	100	1	1	87		85				10	35	move3		10	10											ocha														0
+of Temper	1083	100	1	1	89		85				30	14	dmg-max		4	5											ocha														0
+of Crystalising	1084	100	1	1	89		85				10	10	cold-min		20	24	cold-max		36	44	cold-len		25	25	1	dblu	ocha														0
+of Carbonising	1085	100	1	1	89		85				10	12	fire-min		23	29	fire-max		42	56					1	dred	ocha														0
+of Electrocuting	1086	100	1	1	89		85				10	13	ltng-min		1	1	ltng-max		69	91					1	dyel	ocha														0
+of the Genius	1087	100	1	1	87		85				20	31	enr		7	10											ocha														0
+	1088																																								0
+of Incidence	1089	100	1	1	30	89	28				30	404	skill-frequency		1	5											belt														0
+of Occurrence	1090	100	1	1	70		65				20	404	skill-frequency		6	10											belt														0
+of Prevalence	1091	100	1	1	89		85				10	404	skill-frequency		11	20											belt														0
+	1092																																								
+of Expertise	1093	100	1	1	30	89	28				30	407	skill-aoe		3	5											glov														0
+of Mastery	1094	100	1	1	70		65				20	407	skill-aoe		6	8											glov														0
+of Grandmastery	1095	100	1	1	89		85				10	407	skill-aoe		9	12											glov														0
+	1096																																								0
+of Occultism	1097	100	1	1	89		85				10	405	curse-effect		3	5											ring														0
+of Influence	1098	100	1	1	89		85				10	406	aura-effect		5	7											amul														0
+	1099																																								
+of the Nimbleness	1100	1	1	1	17		20				40	9	cast1		5	5											tors	shld	ashd	belt	glov										5000
+	1101																																								
+of Reinforcement	1102	100	1	1	1		1				20	322	map-mon-pdr%		10	14	map-glob-density		18	20	map-play-addxp		20	25			t1m	t2m													0
+of Fortification	1103	100	1	1	1		1				20	322	map-mon-pdr%		15	20	map-glob-density		22	25	map-play-addxp		30	35			t2m	t3m													0
+of Invulnerability	1104	100	1	1	1		1				20	322	map-mon-pdr%		21	25	map-glob-density		26	30	map-play-addxp		45	50			t3m	t4m													0
+	1105																																								
+of Cleansing	1106	100	1	1	1		1				20	323	map-mon-pois-length		15	20	map-glob-density		14	16	map-play-addxp		20	24			t1m	t2m													
+of Purging	1107	100	1	1	1		1				20	323	map-mon-pois-length		21	25	map-glob-density		18	20	map-play-addxp		25	30			t2m	t3m													
+of Purification	1108	100	1	1	1		1				20	323	map-mon-pois-length		26	30	map-glob-density		21	25	map-play-addxp		31	35			t3m	t4m													
+of Savagery	1109	100	1	1	18	58	15				20	252	projectile-crit-chance		5	10											misl														0
+of Devastation	1110	100	1	1	28	68	25				20	252	projectile-crit-chance		11	15											misl														0
+of Havoc	1111	100	1	1	38		35				20	252	projectile-crit-chance		16	20											misl														0
+of Destruction	1112	102	1	1	48		45				20	252	projectile-crit-chance		21	30											misl														0
+of Desolation	1113	102	1	1	58		55				20	252	projectile-crit-chance		31	40											misl														0
+of Savagery	1114	100	1	1	18	58	15				20	252	projectile-crit-chance		10	14											miss														0
+of Devastation	1115	100	1	1	28	68	25				20	252	projectile-crit-chance		15	25											miss														0
+of Havoc	1116	100	1	1	38		35				20	252	projectile-crit-chance		26	35											miss														0
+of Destruction	1117	102	1	1	48		45				20	252	projectile-crit-chance		36	50											miss														0
+of Desolation	1118	102	1	1	58		55				20	252	projectile-crit-chance		51	75											miss														0

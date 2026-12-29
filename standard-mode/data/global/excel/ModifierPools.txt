@@ -158,7 +158,7 @@ Frenzy Charge	6	6	Gain Onslaught on hit for 4 seconds while at Maximum Frenzy Ch
 Frenzy Charge	6	7	Gain +5% Magic Mastery per Frenzy Charge	100	aura-hidden	868	1	1	static-modifier-display	2186	1	1																					0
 Frenzy Charge	6	8	Gain 1% Increased Run/Walk Speed per Frenzy Charge	100	aura-hidden	869	1	1	static-modifier-display	2187	1	1																					0
 Frenzy Charge	6	9	Gain 1% Physical Damage Reduction per Frenzy Charge	90	aura-hidden	870	1	1	static-modifier-display	2188	1	1																					0
-Frenzy Charge	6	10	Gain 1% Projectile Attack Damage Multiplier Per Frenzy Charge	70	aura-hidden	871	1	1	static-modifier-display	2189	1	1																					0
+Frenzy Charge	6	10	Gain 1% Projectile Attack Damage Multiplier Per Frenzy Charge	70	aura-hidden	871	1	1	static-modifier-display	2197	1	1																					0
 Screams Defensive	7	1		8	aura-hidden	688	1	1	static-modifier-display	1985	1	1																					0
 Screams Defensive	7	2		1	res-all		35	35	res-all-max		5	5																					0
 Screams Defensive	7	3		5	hp%		35	35	skill-aoe		30	30																					0
